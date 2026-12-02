@@ -573,14 +573,15 @@
 
         // Completions strip
         // Both strips show at once with skeletons (so nothing below jumps when they fill) and
-        // hide again if they have nothing to show
+        // hide again if they have nothing to show. Phones never see them (CSS), so they load only
+        // once the screen is 768px or wider: their per-game files are a megabyte on a phone
         if (p.completions?.visible !== false) {
           document.getElementById('completions-strip').style.display = '';
-          loadCompletionsStrip();
+          whenWide(loadCompletionsStrip);
         }
         if (p.analytics?.visible !== false) {
           document.getElementById('analytics-strip').style.display = '';
-          loadAnalyticsStrip();
+          whenWide(loadAnalyticsStrip);
         }
         // Playing and Series start loading before the config arrives (their skeletons show at once);
         // switched off in the admin, they're hidden again here
@@ -901,6 +902,15 @@
       }
     }
 
+    // Runs fn now on a screen 768px or wider (where the desktop-only strips show), else the first
+    // time the screen becomes that wide (a tablet turned sideways)
+    function whenWide(fn) {
+      const wide = window.matchMedia('(min-width: 768px)');
+      if (wide.matches) { fn(); return; }
+      const once = e => { if (e.matches) { wide.removeEventListener('change', once); fn(); } };
+      wide.addEventListener('change', once);
+    }
+
     async function loadCompletionsStrip() {
       try {
         const [ra, steam, xbox] = (await Promise.all(['ra', 'steam', 'xbox'].map(p => fetchJsonOnce(`./data/${p}/profile.json`)))).map(d => d ?? {});
@@ -910,54 +920,12 @@
         const raBeaten = awards.filter(a => a.awardType === 'Game Beaten' && a.awardDataExtra === 1).length;
         const perfect  = (steam.perfectGames ?? []).length + (xbox.perfectGames ?? []).length;
 
-        // Count beaten Steam games from win conditions (exclude already-perfect games)
-        let steamBeatenCount = 0;
-        try {
-          const wcRes = await fetch('./data/steam/win-conditions.json');
-          if (wcRes.ok) {
-            const winConds = await wcRes.json();
-            const perfectAppIds = new Set((steam.perfectGames ?? []).map(g => String(g.appId)));
-            const wcEntries = Object.entries(winConds).filter(([id]) => !perfectAppIds.has(id));
-            if (wcEntries.length) {
-              const checks = await Promise.all(wcEntries.map(async ([appId, wc]) => {
-                try {
-                  const isArr = Array.isArray(wc);
-                  const mode  = isArr ? 'or' : (wc.mode || 'or');
-                  const names = isArr ? wc : (wc.achievements || []);
-                  const game = await fetch(`./data/steam/games/${appId}.json`).then(r => r.json());
-                  const achs = game.achievements || [];
-                  if (mode === 'and') return names.every(n => achs.some(a => a.apiName === n && a.unlocked));
-                  return achs.some(a => names.includes(a.apiName) && a.unlocked);
-                } catch { return false; }
-              }));
-              steamBeatenCount = checks.filter(Boolean).length;
-            }
-          }
-        } catch { /* ignore, steamBeatenCount stays 0 */ }
-
-        let xboxBeatenCount = 0;
-        try {
-          const wcRes = await fetch('./data/xbox/win-conditions.json');
-          if (wcRes.ok) {
-            const winConds = await wcRes.json();
-            const perfectIds = new Set((xbox.perfectGames ?? []).map(g => String(g.titleId)));
-            const wcEntries = Object.entries(winConds).filter(([id]) => !perfectIds.has(id));
-            if (wcEntries.length) {
-              const checks = await Promise.all(wcEntries.map(async ([titleId, wc]) => {
-                try {
-                  const isArr = Array.isArray(wc);
-                  const mode  = isArr ? 'or' : (wc.mode || 'or');
-                  const names = isArr ? wc : (wc.achievements || []);
-                  const game = await fetch(`./data/xbox/games/${titleId}.json`).then(r => r.json());
-                  const achs = game.achievements || [];
-                  if (mode === 'and') return names.every(n => achs.some(a => a.apiName === n && a.unlocked));
-                  return achs.some(a => names.includes(a.apiName) && a.unlocked);
-                } catch { return false; }
-              }));
-              xboxBeatenCount = checks.filter(Boolean).length;
-            }
-          }
-        } catch { /* ignore, xboxBeatenCount stays 0 */ }
+        // Beaten Steam / Xbox games (win conditions, built at deploy by scripts/build-beaten.js), perfect ones left out
+        const [steamBeaten, xboxBeaten] = await Promise.all(['steam', 'xbox'].map(p => fetchJsonOnce(`./data/${p}/beaten.json`)));
+        const perfectAppIds = new Set((steam.perfectGames ?? []).map(g => String(g.appId)));
+        const perfectIds    = new Set((xbox.perfectGames ?? []).map(g => String(g.titleId)));
+        const steamBeatenCount = (steamBeaten?.games ?? []).filter(g => !perfectAppIds.has(String(g.appId))).length;
+        const xboxBeatenCount  = (xboxBeaten?.games ?? []).filter(g => !perfectIds.has(String(g.titleId))).length;
 
         const beaten = raBeaten + steamBeatenCount + xboxBeatenCount;
         const completed = mastered + perfect;

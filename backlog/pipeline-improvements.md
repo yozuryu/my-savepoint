@@ -92,7 +92,10 @@ Done with the external scheduler: cron-job.org dispatches the merged `fetch-data
 
 ---
 
-## F. Precompute beaten games in the pipelines
+## F. Precompute beaten games in the pipelines — done 2026-12-02, at deploy instead
+
+> **As built:** not in the pipelines but in `deploy.yml` (`scripts/build-beaten.js` → `data/{steam,xbox}/beaten.json`, rule in `scripts/lib/win-conditions.js`), like `build-series.js`. Every data run and every push to main deploys, so it's never stale, which settles the open point below without the admin recompute. By then win conditions covered 250 Steam games: the hub fetched 233 files (~5 MB) on every open, phones included.
+
 
 Added 2026-09-26. Beaten status comes from hand-edited win conditions (`data/{steam,xbox}/win-conditions.json`), and every page works it out in the browser by fetching **each** win-condition game's full file (10–40 KB each). With 40 Steam + 15 Xbox win conditions that's ~55 extra requests (~1 MB) per page load, and it grows with every win condition added.
 

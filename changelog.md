@@ -2,7 +2,26 @@
 
 ## v26.12.02
 
-Swipe between the Activity views on your phone
+Swipe between the Activity views on your phone, and much lighter pages for beaten games
+
+### Steam
+
+- improved: **Profile** opens without downloading every beaten game's file
+  The Completions panel now reads one small list of beaten games.
+
+### Xbox
+
+- improved: **Profile** opens without downloading every beaten game's file
+
+### Hub
+
+- improved: **Opens much lighter on your phone**
+  It no longer loads the desktop-only Completions and Analytics strips there: about 30 requests instead of over 200, and a fraction of the data.
+
+### Completions
+
+- improved: **Loads in a moment** instead of fetching hundreds of game files
+  Beaten games come from one small list worked out when the site is published.
 
 ### Activity
 

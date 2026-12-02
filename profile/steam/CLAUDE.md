@@ -8,7 +8,7 @@
 
 ## Completions
 - The shared `CompletionsPanel` (`assets/completions.js`, see the root CLAUDE.md "Profile tabs"), `shape="wd"`: store banners (`header.jpg`), 3 per row; Latest's art is `library_hero.jpg`, falling back to the banner
-- `completionItems`: Perfect games (`profileData.perfectGames`, fact = the last achievement and its rarity) then beaten-only games (win conditions, fact = the win-condition achievement). Skeleton until the win-condition files are in (`beatenLoaded`). Tapping a game opens it through `openGameById` (the games index, like `?game=`)
+- `completionItems`: Perfect games (`profileData.perfectGames`, fact = the last achievement and its rarity) then beaten-only games (win conditions, fact = the win-condition achievement). Beaten games come from `../../data/steam/beaten.json` (built at deploy, see Beaten games in the root CLAUDE.md). Skeleton until it's in (`beatenLoaded`). Tapping a game opens it through `openGameById` (the games index, like `?game=`)
 
 ## Tabs
 Five tabs: **Overview** (User, the default) · **Recent** (Clock) · **Progress** (BarChart2) · **Series** (Layers, only with a series of 3+ owned games) · **Activity** (Activity), in the shared `TabBar` (`assets/tabs.js`)

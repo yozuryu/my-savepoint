@@ -5,7 +5,7 @@
 - Rarest achievement of a completed game (`loadRarest`, only for games on screen): Steam / Xbox from `../data/{steam,xbox}/games/{id}.json` (lowest `globalPct`, with its icon); RA from the award's `rarest`, falling back to `../data/ra/history/{YYYY}.json` (no icon) for awards written before the field existed
 - `../data/steam/profile.json` — `perfectGames` array
 - `../data/xbox/profile.json` — `perfectGames` array (100% gamerscore)
-- `../data/{steam,xbox}/win-conditions.json` + per-game files — beaten games (`loadWinConditionBeaten()` for Xbox; Steam has its own loader)
+- `../data/{steam,xbox}/beaten.json` — beaten games (`loadBeaten()`; win conditions worked out at deploy by `scripts/build-beaten.js`)
 
 ## Normalization
 Two normalizers in `app.js`:

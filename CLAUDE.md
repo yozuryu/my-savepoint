@@ -102,9 +102,11 @@ gaming-hub/
 │   ├── backfill-playtime.js        # One-off: rebuilds data/{steam,ra}/playtime/ from git history (snapshots up to 2026-11-01, on backup/main-2026-11-01)
 │   ├── data-paths.json             # The generated paths that live on the `data` branch (+ pipeline-only caches never deployed)
 │   ├── data-pull.js                # `npm run data:pull`: data branch → data/ (+ .data-snapshot/ for the admin Data Diff)
+│   ├── build-beaten.js             # Win conditions → data/{steam,xbox}/beaten.json at deploy; see Beaten games
 │   └── lib/
 │       ├── playtime.js             # Playtime diff + file writer shared by RA, Steam and the backfill
-│       └── history.js              # Unlock history writer shared by all three pipelines
+│       ├── history.js              # Unlock history writer shared by all three pipelines
+│       └── win-conditions.js       # The beaten rule (beatenBy), shared by build-beaten, build-series and build-recap
 │
 └── .github/workflows/
     ├── fetch-data.yml               # All three pipelines in sequence, output committed to the `data` branch; dispatched by cron-job.org every 30 min + midnight, 6h fallback schedule
@@ -126,7 +128,8 @@ Vanilla JS, no React. Reads `data/hub/config.json`, `data/ra/profile.json`, `dat
 - Steam: Hours (blue) · Perfect (gold) · Unlocks (blue)
 - Xbox: Gamerscore (gold) · Completed (gold) · Unlocks (blue)
 
-**Completions strip** (desktop only, hidden on mobile via CSS):
+**Completions strip** (desktop only, hidden on mobile via CSS; it and the Analytics strip load only from 768px wide (`whenWide()`), so a phone never downloads their data):
+- Steam / Xbox beaten from `data/{steam,xbox}/beaten.json` (see Beaten games), perfect / completed games left out
 - Shows: N total · N Completed (gold) · N Beaten (silver)
 - "Completed" = RA Mastered + Steam Perfect + Xbox Completed merged — they are the same concept
 - Most recent completion shown with icon, name, and time ago
@@ -244,7 +247,7 @@ Steam and RA only (Xbox has no playtime). Each run compares lifetime playtime pe
 - `scripts/backfill-playtime.js [--ref origin/backup/main-2026-11-01] [--platform steam|ra] [--dry-run]` replays the hourly snapshots in git through the same diff and replaces the playtime files. History starts 2026-03-25 (Steam) / 2026-03-27 (RA) and ends 2026-11-01: since then data lives on the `data` branch, squashed daily, so the backup branch (and the local bundle in `~/projects/personal/gaming-hub-backups/`) holds the only snapshots
 
 ### Playing (`assets/playing.js`)
-Games in rotation, so games played in parallel don't get lost. Computed in the browser (no pipeline file), so "3d ago" is never stale. `loadPlaying(fetchJson, base)` reads play sessions, achievement chunk 1, RA awards and progress from `ra/profile.json`, and the per-game file + `win-conditions.json` of each Steam candidate. **RA and Steam only:** rotation is measured in play time, which Xbox doesn't report (judging Xbox by unlocks misses games played without unlocking anything).
+Games in rotation, so games played in parallel don't get lost. Computed in the browser (no pipeline file), so "3d ago" is never stale. `loadPlaying(fetchJson, base)` reads play sessions, achievement chunk 1, RA awards and progress from `ra/profile.json`, and the per-game file of each Steam candidate and `data/steam/beaten.json`. **RA and Steam only:** rotation is measured in play time, which Xbox doesn't report (judging Xbox by unlocks misses games played without unlocking anything).
 - **Window** 13 weeks (91 days), so the weekly strip and the session stats cover the same days. **Groups** by local days since the last session end or unlock: Playing ≤14, or ≤45 with 5h+ in the window (a long game you come back to); On hold ≤45; Drifting ≤91
 - **Counts only with real time:** 60+ minutes of sessions in the window (RA, Steam), 30 for a game touched in the last 14 days (one you just started). Drops tryouts, demos and RA hash checks
 - **Per game:** `sessions`, `minutes` and `weeks` (13 week cells of minutes, oldest first, 7-day blocks back from today) over the window; `progress` (Steam/Xbox per-game file, RA `gameAwardsAndProgress`); `totalMinutes` lifetime (Steam `playtimeForever`, RA `playtime` that the RA pipeline adds to each `gameAwardsAndProgress` entry); `cover` (Steam header from the CDN; RA: the banner from `data/ra/art.json` if picked, else none)
@@ -277,9 +280,15 @@ Series across platforms, made by hand in the admin (General → Shared Series) i
 - Built in `deploy.yml` (after the site is assembled, so every data run and every push rebuilds it), by `npm run data:pull`, and by the admin server whenever the series file is saved. The output is gitignored
 - A series shows with 3+ games the platform data knows; games missing from it (unplayed Steam games aren't in the index) are left out
 
+## Beaten games
+Steam and Xbox have no beaten award: the owner picks the ending achievements per game in the admin (Win Conditions) into `data/{steam,xbox}/win-conditions.json` (on main): `{ id: { mode: 'or' | 'and', achievements: [apiName] } }`. **`or`**: beaten by the first of them unlocked, dated by that unlock; **`and`**: once all are unlocked, dated by the last. The rule lives only in `scripts/lib/win-conditions.js` (`beatenBy`).
+- `scripts/build-beaten.js [siteRoot]` checks every win condition against the game's own file and writes `data/{steam,xbox}/beaten.json` (`{ metadata, games: [...] }`, newest first, ~10 KB): every beaten game, perfect / completed ones too (each page filters as it needs). Steam entries: `appId, gameName, iconUrl, total, beatenAt, winConditionName, winCondGlobalPct, headerUrl, playtimeForever, winCondIconHash`; Xbox: `titleId, …, heroUrl, winCondIconUrl`
+- Built in `deploy.yml` after `build-series.js` (every data run and every push deploys, so a new unlock or an edited win condition shows on the next deploy), by `npm run data:pull`, and by the admin server when a win-conditions file is saved (then `build-series.js` again). Gitignored, not on the data branch
+- Read by the hub's Completions strip, Completions, the Steam / Xbox profiles, the game sheet and Playing. Before (until 2026-12-02) each page fetched every win-condition game's file: 233 Steam files, ~5 MB of JSON, on every hub open, phones included. `build-series.js` and `build-recap.js` use `beatenBy` on the files directly; Analytics checks the conditions against the unlock history it already loads (same result)
+
 ## Game sheet
 **Every game opens a sheet; the links to RetroAchievements, Steam and Xbox are only inside it.** Nothing else on any page links a game out (the profile and user links in the headers and footers aren't games). Memory Card is the exception: a public showcase outside the app, its rows still link out.
-- **`assets/game-sheet.js`** (no JSX, so the hub loads it natively; React from the import map, which the hub now has too): `openGame({ p, id, title?, icon?, … })` mounts the sheet on top of any page (its own React root in `#game-sheet`). What the caller passes shows at once; the rest comes from the game's own file (`data/{p}/games/{id}.json`): counts, points / gamerscore, RA progression, playtime, last played, art (RA `art.json` hero → banner → screenshot; Steam `library_hero` → banner; Xbox hero), Mastered / Perfect / Completed, Beaten (RA's Game Beaten award, Steam / Xbox win conditions), and the achievement list (All / Unlocked / Locked). An RA want-to-play game with no file uses its `watchlist.json` entry: header only, a Want to play tag, no bar. The info line has the platform's link (RetroAchievements / Store page / Xbox.com) and "Full details ›" to the profile sheet
+- **`assets/game-sheet.js`** (no JSX, so the hub loads it natively; React from the import map, which the hub now has too): `openGame({ p, id, title?, icon?, … })` mounts the sheet on top of any page (its own React root in `#game-sheet`). What the caller passes shows at once; the rest comes from the game's own file (`data/{p}/games/{id}.json`): counts, points / gamerscore, RA progression, playtime, last played, art (RA `art.json` hero → banner → screenshot; Steam `library_hero` → banner; Xbox hero), Mastered / Perfect / Completed, Beaten (RA's Game Beaten award, Steam / Xbox `beaten.json`), and the achievement list (All / Unlocked / Locked). An RA want-to-play game with no file uses its `watchlist.json` entry: header only, a Want to play tag, no bar. The info line has the platform's link (RetroAchievements / Store page / Xbox.com) and "Full details ›" to the profile sheet
 - **Links:** `gameProps(p, id, hint)` on React pages and `[data-game="p:id"]` (+ `data-game-title`, `data-game-icon`) on the hub (one delegated listener in `index.html`, which imports the module on the first tap). The `href` is the game on its profile (`profile/{p}/?game=<id>`), so a new tab or long press still lands on it; a plain tap opens the sheet in place
 - **Profile pages keep their own, fuller sheets.** `tapProps(p, id, open)` makes a link that calls the page's own opener: RA `openGameById` (module level, set by App: its sheet, or the shared sheet for want-to-play games), Steam / Xbox `openGameById` in App (also the Completions panel's), handed out as `openGameOut` for components outside App (Activity tab). `RunCard` takes `link` (those props); `UnlockRow` has no link
 - **Used by:** hub (Recent activity, Playing), Activity (run cards, playtime rows, Playing tiles), Completions (cards, beaten rows), Analytics (every game list via `BarList` `game`, rarest unlocks, completed games), Series (`GameSheet` with a back pill to the series), the profiles (unlock rows, Activity tab, RA want-to-play list, RA series rows without a set, latest unlock)
