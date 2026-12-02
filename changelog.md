@@ -15,6 +15,8 @@ Swipe between the Activity views on your phone, and much lighter pages for beate
 
 ### Hub
 
+- improved: **Recent activity** ends with the 7-day bar on your phone too
+  Your last 7 days at a glance and All activity ›, like the Playing and Series sections, instead of Show more.
 - improved: **Opens much lighter on your phone**
   It no longer loads the desktop-only Completions and Analytics strips there: about 30 requests instead of over 200, and a fraction of the data.
 
