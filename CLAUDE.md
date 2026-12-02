@@ -32,7 +32,7 @@ gaming-hub/
 │   ├── playing.js                  # "Playing" games in rotation (ES module), used by the hub and Activity; see Playing
 │   ├── game-sheet.js               # One game's sheet for any page (openGame, gameProps, tapProps; no JSX); see Game sheet
 │   ├── sheet.js                    # Achievement modal behaviour for the profile pages: sheet on phone, dialog on desktop, drag to close, art fallback chain, the shared sheet header `SheetHead` (ES module)
-│   ├── tabs.js                     # Profile tab bar (sticky, sideways scroll, sliding underline) + swipe between tabs (ES module)
+│   ├── tabs.js                     # Profile tab bar (sticky, sideways scroll, sliding underline) + swipe between tabs, also Activity's views (ES module)
 │   ├── art-fallback.js             # Offsets the shared art-fallback mosaic per game (classic script, every page with art); see Game art behind things
 │   ├── ra-icon.js                  # raIcon(): RA's placeholder icon → the square picked in the admin (ES module); see RA icon stand-ins
 │   ├── art-fallback.webp           # Library icon mosaic behind games with no art (scripts/build-fallback-art.js)
