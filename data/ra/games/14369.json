@@ -578,8 +578,8 @@
             "trueRatio": 24,
             "type": null,
             "badgeName": "464822",
-            "numAwarded": 110,
-            "numAwardedHardcore": 81,
+            "numAwarded": 111,
+            "numAwardedHardcore": 82,
             "displayOrder": 678
         },
         "410285": {
@@ -1463,11 +1463,11 @@
             "title": "She Lives With A Corpse!",
             "description": "Defeat all enemies in Forbidden Ruins - Basement Floor 50 without temporarily improving any of your stats or KOs.",
             "points": 10,
-            "trueRatio": 52,
+            "trueRatio": 51,
             "type": "missable",
             "badgeName": "464896",
-            "numAwarded": 108,
-            "numAwardedHardcore": 77,
+            "numAwarded": 109,
+            "numAwardedHardcore": 78,
             "displayOrder": 677
         },
         "410359": {
@@ -1550,8 +1550,8 @@
             "trueRatio": 41,
             "type": null,
             "badgeName": "464903",
-            "numAwarded": 133,
-            "numAwardedHardcore": 100,
+            "numAwarded": 134,
+            "numAwardedHardcore": 101,
             "displayOrder": 1016
         },
         "410366": {
@@ -1967,11 +1967,11 @@
             "title": "Can't Stop The Romance",
             "description": "Equip the combo that makes all abilities cost 0 MP.",
             "points": 25,
-            "trueRatio": 123,
+            "trueRatio": 121,
             "type": "missable",
             "badgeName": "464938",
-            "numAwarded": 104,
-            "numAwardedHardcore": 82,
+            "numAwarded": 105,
+            "numAwardedHardcore": 83,
             "displayOrder": 6002
         },
         "410401": {
@@ -2075,11 +2075,11 @@
             "title": "Guess What? Choko Wants To Be Friends!",
             "description": "Gain Choko's Guardian Force.",
             "points": 50,
-            "trueRatio": 203,
+            "trueRatio": 202,
             "type": null,
             "badgeName": "464947",
-            "numAwarded": 160,
-            "numAwardedHardcore": 102,
+            "numAwarded": 161,
+            "numAwardedHardcore": 103,
             "displayOrder": 679
         },
         "410410": {

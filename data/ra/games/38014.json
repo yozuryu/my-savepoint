@@ -4,8 +4,8 @@
     "consoleId": 6,
     "consoleName": "Game Boy Color",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 709,
-    "numDistinctPlayersHardcore": 709,
+    "numDistinctPlayersCasual": 711,
+    "numDistinctPlayersHardcore": 711,
     "numAchievements": 31,
     "numAwardedToUser": 2,
     "numAwardedToUserHardcore": 2,
@@ -26,8 +26,8 @@
             "trueRatio": 2,
             "type": "progression",
             "badgeName": "662982",
-            "numAwarded": 686,
-            "numAwardedHardcore": 490,
+            "numAwarded": 687,
+            "numAwardedHardcore": 491,
             "displayOrder": 0,
             "dateEarned": "2026-05-14 12:52:43",
             "dateEarnedHardcore": "2026-05-14 12:52:43"
@@ -40,8 +40,8 @@
             "trueRatio": 2,
             "type": "progression",
             "badgeName": "662983",
-            "numAwarded": 658,
-            "numAwardedHardcore": 475,
+            "numAwarded": 659,
+            "numAwardedHardcore": 476,
             "displayOrder": 0,
             "dateEarned": "2026-05-14 12:55:50",
             "dateEarnedHardcore": "2026-05-14 12:55:50"
@@ -54,8 +54,8 @@
             "trueRatio": 3,
             "type": "progression",
             "badgeName": "662984",
-            "numAwarded": 550,
-            "numAwardedHardcore": 421,
+            "numAwarded": 552,
+            "numAwardedHardcore": 422,
             "displayOrder": 0
         },
         "584515": {

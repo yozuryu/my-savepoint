@@ -239,11 +239,11 @@
             "title": "Physics Lecture",
             "description": "Reach Son of Sun in Dark Vortex Practice Mode. The game must be started from the Gauntlet Mode menu",
             "points": 5,
-            "trueRatio": 387,
+            "trueRatio": 291,
             "type": null,
             "badgeName": "658025",
-            "numAwarded": 4,
-            "numAwardedHardcore": 3,
+            "numAwarded": 5,
+            "numAwardedHardcore": 4,
             "displayOrder": 21
         },
         "564657": {
@@ -325,11 +325,11 @@
             "title": "Pranayama",
             "description": "Reach Son of Sun in Breath of Ehecatl Practice Mode. The game must be started from the Gauntlet Mode menu",
             "points": 5,
-            "trueRatio": 387,
+            "trueRatio": 291,
             "type": null,
             "badgeName": "658024",
-            "numAwarded": 5,
-            "numAwardedHardcore": 3,
+            "numAwarded": 6,
+            "numAwardedHardcore": 4,
             "displayOrder": 20
         },
         "564680": {

@@ -1,5 +1,5 @@
 {
-    "total": 966,
+    "total": 967,
     "results": [
         {
             "id": 27,
@@ -7956,6 +7956,15 @@
             "imageIcon": "/Images/088605.png",
             "pointsTotal": 160,
             "achievementsPublished": 49
+        },
+        {
+            "id": 28798,
+            "title": "Tales of Symphonia [Subset - Gung Ho Run]",
+            "consoleId": 16,
+            "consoleName": "GameCube",
+            "imageIcon": "/Images/092334.png",
+            "pointsTotal": 255,
+            "achievementsPublished": 24
         },
         {
             "id": 28836,
