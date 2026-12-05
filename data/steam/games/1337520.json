@@ -36,7 +36,7 @@
             "iconUrl": "012b5f31941bf4497be19309cc5105134fc803d2.jpg",
             "iconGrayUrl": "74b003fdf5f0dd98967e103aa13969b18e389093.jpg",
             "hidden": false,
-            "globalPct": 43.4
+            "globalPct": 43.3
         },
         {
             "apiName": "unlock_mocha",
@@ -135,7 +135,7 @@
             "iconUrl": "fb2fb961ca9576702fb7cba0a44631bbc4097ce9.jpg",
             "iconGrayUrl": "e014a49f9a7f0204e9a898423a9aabdfc8b85ec2.jpg",
             "hidden": false,
-            "globalPct": 74.9
+            "globalPct": 74.8
         },
         {
             "apiName": "unlock_bandit",
@@ -146,7 +146,7 @@
             "iconUrl": "0c7ae9ba596785081c634d5fb11a98a17253d30c.jpg",
             "iconGrayUrl": "1084f2c291cb095e8f193d78f826cfca7e535ef2.jpg",
             "hidden": false,
-            "globalPct": 76
+            "globalPct": 75.9
         },
         {
             "apiName": "unlock_clover",
@@ -300,7 +300,7 @@
             "iconUrl": "46b3dbf060521c57bacb43ce0b8ee513c4074990.jpg",
             "iconGrayUrl": "e26248f6946088c493f4eae9111d39b261b4ea79.jpg",
             "hidden": false,
-            "globalPct": 6.6
+            "globalPct": 6.5
         },
         {
             "apiName": "unlock_pilot",
@@ -322,7 +322,7 @@
             "iconUrl": "0a64eb269a8e1cc44d66f95788fe2f6cce063126.jpg",
             "iconGrayUrl": "78831fb364edf550ca0a3f20c142a555b8abd0f8.jpg",
             "hidden": false,
-            "globalPct": 48.2
+            "globalPct": 48.1
         },
         {
             "apiName": "unlock_sticky_bomb",
@@ -366,7 +366,7 @@
             "iconUrl": "a5af89884eb953baf60fd36be01f88d0bacecd10.jpg",
             "iconGrayUrl": "77b2c12e8995b9e774948f10af747e55e23635e6.jpg",
             "hidden": false,
-            "globalPct": 19.1
+            "globalPct": 19
         },
         {
             "apiName": "unlock_justice",
@@ -421,7 +421,7 @@
             "iconUrl": "784e5e065e78f9c089ee3aec6a4b913e2e27c715.jpg",
             "iconGrayUrl": "2868d7986d196abd2a25231f2ac471a6564e1a6f.jpg",
             "hidden": false,
-            "globalPct": 57.3
+            "globalPct": 57.2
         },
         {
             "apiName": "unlock_centipede",
@@ -509,7 +509,7 @@
             "iconUrl": "789b8ceb83c0aee193a4bf0379e4adbcc7aaa528.jpg",
             "iconGrayUrl": "1b92920d1b5eb383dccfbeb368f70ecb76dcf320.jpg",
             "hidden": false,
-            "globalPct": 21
+            "globalPct": 20.9
         },
         {
             "apiName": "unlock_meteorite",
@@ -597,7 +597,7 @@
             "iconUrl": "43ab010a12f532fdc7dac358c428891a79804d6b.jpg",
             "iconGrayUrl": "33e0580ce62618279d5e3866706bd6edfd3f5230.jpg",
             "hidden": false,
-            "globalPct": 20
+            "globalPct": 19.9
         },
         {
             "apiName": "unlock_chargefield",
@@ -685,7 +685,7 @@
             "iconUrl": "51070fb91d4121579eb69c21ee9dc7118471c3f3.jpg",
             "iconGrayUrl": "326924e1181b0fd5703d0482bb04ce2b306a15fd.jpg",
             "hidden": false,
-            "globalPct": 6
+            "globalPct": 5.9
         },
         {
             "apiName": "unlock_acrid_z2",
@@ -1026,7 +1026,7 @@
             "iconUrl": "eb8c9696422be4a9808a9a5b296d466f51304b40.jpg",
             "iconGrayUrl": "72aea49b693bda092c4f717e3ac8af446a1ec382.jpg",
             "hidden": false,
-            "globalPct": 16.9
+            "globalPct": 16.8
         },
         {
             "apiName": "unlock_acrid_x2",
@@ -1147,7 +1147,7 @@
             "iconUrl": "1d87f5934a796e3917fcdd3467029d483d941c5b.jpg",
             "iconGrayUrl": "e43630cda2c80b3b86ddc686cbd91eefa96974ca.jpg",
             "hidden": false,
-            "globalPct": 13.9
+            "globalPct": 13.8
         },
         {
             "apiName": "unlock_orbiter",
@@ -1257,7 +1257,7 @@
             "iconUrl": "643680da6372fb35068c9c5d7b301cbae63e8eb3.jpg",
             "iconGrayUrl": "ac471a901f0aa92e0712d142b74f38ec3e38af27.jpg",
             "hidden": false,
-            "globalPct": 25.1
+            "globalPct": 25
         },
         {
             "apiName": "unlock_sniper_x2",
@@ -1367,7 +1367,7 @@
             "iconUrl": "0cfb54213d36ef254ed3dac5b3088da9df2cff10.jpg",
             "iconGrayUrl": "902724a5fc2d7367a15817a572cdb67393ecc0d7.jpg",
             "hidden": false,
-            "globalPct": 19.6
+            "globalPct": 19.5
         },
         {
             "apiName": "unlock_pilot_skin_a",
@@ -1742,7 +1742,7 @@
             "unlockedAt": null,
             "iconUrl": "012b5f31941bf4497be19309cc5105134fc803d2.jpg",
             "iconGrayUrl": "74b003fdf5f0dd98967e103aa13969b18e389093.jpg",
-            "globalPct": 43.4
+            "globalPct": 43.3
         },
         {
             "apiName": "unlock_mocha",

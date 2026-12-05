@@ -1,5 +1,5 @@
 {
-"metadata": {"generatedAt":"2026-12-05T00:11:27.554Z","year":2026,"count":150},
+"metadata": {"generatedAt":"2026-12-05T09:47:06.632Z","year":2026,"count":152},
 "unlocks": [
 {"t":"2026-01-16T09:44:02Z","g":2235440,"a":"3","n":"Zipp","r":26.1},
 {"t":"2026-01-16T10:25:15Z","g":2235440,"a":"4","n":"Misty","r":24.1},
@@ -150,5 +150,7 @@
 {"t":"2026-11-28T06:38:00Z","g":2322380,"a":"ach009","n":"Squirrel Appreciation Day","r":25.6},
 {"t":"2026-11-28T08:22:41Z","g":2322380,"a":"ach016","n":"Back to Sleep","r":47.9},
 {"t":"2026-12-02T14:02:36Z","g":1337520,"a":"unlock_gasoline","n":"Lizard Bait","r":93},
-{"t":"2026-12-02T14:14:49Z","g":1337520,"a":"unlock_watch","n":"Never Look Back","r":68.2}
+{"t":"2026-12-02T14:14:49Z","g":1337520,"a":"unlock_watch","n":"Never Look Back","r":68.2},
+{"t":"2026-12-05T09:18:23Z","g":1658290,"a":"ACHIEVEMENT012","n":"The Go-To Girl","r":38.1},
+{"t":"2026-12-05T09:43:51Z","g":1658290,"a":"ACHIEVEMENT027","n":"Natural Born Monster-Killer","r":37.8}
 ]}

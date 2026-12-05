@@ -37806,7 +37806,7 @@
                     "unlockedAt": null,
                     "iconUrl": "012b5f31941bf4497be19309cc5105134fc803d2.jpg",
                     "iconGrayUrl": "74b003fdf5f0dd98967e103aa13969b18e389093.jpg",
-                    "globalPct": 43.4
+                    "globalPct": 43.3
                 },
                 {
                     "apiName": "unlock_mocha",
@@ -38317,14 +38317,32 @@
             "appId": 1658290,
             "hasAchievements": true,
             "total": 50,
-            "unlocked": 14,
+            "unlocked": 16,
             "gameName": "Eiyuden Chronicle: Rising",
-            "playtimeForever": 493,
-            "lastPlayedTs": "2026-12-05T08:52:46.000Z",
+            "playtimeForever": 546,
+            "lastPlayedTs": "2026-12-05T09:46:08.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
-            "lastUnlockedAt": "2026-11-22T14:31:33.000Z",
-            "lastUnlockName": "The Lords of the Snowpeak",
+            "lastUnlockedAt": "2026-12-05T09:43:51.000Z",
+            "lastUnlockName": "Natural Born Monster-Killer",
             "preview": [
+                {
+                    "apiName": "ACHIEVEMENT027",
+                    "displayName": "Natural Born Monster-Killer",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-05T09:43:51.000Z",
+                    "iconUrl": "4a22d3a128dab7a52a760ed487aa8e33f8fe5a25.jpg",
+                    "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
+                    "globalPct": 37.8
+                },
+                {
+                    "apiName": "ACHIEVEMENT012",
+                    "displayName": "The Go-To Girl",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-05T09:18:23.000Z",
+                    "iconUrl": "7ee44f4f38adbbeba85cb6c51adb6ba3dd99d8a7.jpg",
+                    "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
+                    "globalPct": 38.1
+                },
                 {
                     "apiName": "ACHIEVEMENT006",
                     "displayName": "The Lords of the Snowpeak",
@@ -38360,24 +38378,6 @@
                     "iconUrl": "f2af147aaed3f2a2beb1d38f9c55681fd0c87684.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
                     "globalPct": 52.9
-                },
-                {
-                    "apiName": "ACHIEVEMENT011",
-                    "displayName": "A Girl About the Town",
-                    "unlocked": true,
-                    "unlockedAt": "2026-11-14T16:16:35.000Z",
-                    "iconUrl": "bc11c15166e008e553b0479f2bb9216443b564e7.jpg",
-                    "iconGrayUrl": "c52f0941e8a0fa43a6e36a9bbb333928d9d03acc.jpg",
-                    "globalPct": 49.6
-                },
-                {
-                    "apiName": "ACHIEVEMENT036",
-                    "displayName": "First Time Hunting",
-                    "unlocked": true,
-                    "unlockedAt": "2026-11-14T16:01:18.000Z",
-                    "iconUrl": "b7385ca669141c4f3445b9c79366cdb95ea74a2c.jpg",
-                    "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 48.9
                 }
             ]
         },

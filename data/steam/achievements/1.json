@@ -1,6 +1,26 @@
 {
     "recentAchievements": [
         {
+            "appId": 1658290,
+            "gameName": "Eiyuden Chronicle: Rising",
+            "apiName": "ACHIEVEMENT027",
+            "displayName": "Natural Born Monster-Killer",
+            "description": "Defeated all types of enemies",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/4a22d3a128dab7a52a760ed487aa8e33f8fe5a25.jpg",
+            "unlockedAt": "2026-12-05T09:43:51.000Z",
+            "globalPct": 37.8
+        },
+        {
+            "appId": 1658290,
+            "gameName": "Eiyuden Chronicle: Rising",
+            "apiName": "ACHIEVEMENT012",
+            "displayName": "The Go-To Girl",
+            "description": "Completed the gold stamp card",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/7ee44f4f38adbbeba85cb6c51adb6ba3dd99d8a7.jpg",
+            "unlockedAt": "2026-12-05T09:18:23.000Z",
+            "globalPct": 38.1
+        },
+        {
             "appId": 1337520,
             "gameName": "Risk of Rain Returns",
             "apiName": "unlock_watch",

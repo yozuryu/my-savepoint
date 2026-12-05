@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-05T09:16:47.473Z"
+        "extractionTimestamp": "2026-12-05T09:46:55.137Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,11 +13,11 @@
     },
     "stats": {
         "totalGames": 1296,
-        "totalPlaytimeMin": 353483,
-        "totalPlaytimeHrs": 5891,
+        "totalPlaytimeMin": 353536,
+        "totalPlaytimeHrs": 5892,
         "gamesWithPlaytime": 825,
         "totalAchievements": 10415,
-        "unlockedAchievements": 2885,
+        "unlockedAchievements": 2887,
         "gamesWithAchievements": 175,
         "perfectCount": 17,
         "completionPct": 27,
@@ -27,12 +27,12 @@
         {
             "appId": 1658290,
             "name": "Eiyuden Chronicle: Rising",
-            "playtime2Weeks": 155,
-            "playtimeForever": 493,
+            "playtime2Weeks": 208,
+            "playtimeForever": 546,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
             "storeUrl": "https://store.steampowered.com/app/1658290",
-            "lastPlayedTs": "2026-12-05T08:52:46.000Z",
-            "achUnlocked": 14,
+            "lastPlayedTs": "2026-12-05T09:46:08.000Z",
+            "achUnlocked": 16,
             "achTotal": 50
         },
         {
@@ -72,21 +72,21 @@
     "mostRecentGame": {
         "appId": 1658290,
         "name": "Eiyuden Chronicle: Rising",
-        "playtime2Weeks": 155,
-        "playtimeForever": 493,
+        "playtime2Weeks": 208,
+        "playtimeForever": 546,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
         "storeUrl": "https://store.steampowered.com/app/1658290",
-        "lastPlayedTs": "2026-12-05T08:52:46.000Z"
+        "lastPlayedTs": "2026-12-05T09:46:08.000Z"
     },
     "mostRecentUnlock": {
-        "appId": 1337520,
-        "gameName": "Risk of Rain Returns",
-        "apiName": "unlock_watch",
-        "displayName": "Never Look Back",
-        "description": "Complete the 1st stage in under 5 minutes.",
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1337520/942df89ed8bab81fc22e8b292f78db71ec94de1d.jpg",
-        "unlockedAt": "2026-12-02T14:14:49.000Z",
-        "globalPct": 68.2
+        "appId": 1658290,
+        "gameName": "Eiyuden Chronicle: Rising",
+        "apiName": "ACHIEVEMENT027",
+        "displayName": "Natural Born Monster-Killer",
+        "description": "Defeated all types of enemies",
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/4a22d3a128dab7a52a760ed487aa8e33f8fe5a25.jpg",
+        "unlockedAt": "2026-12-05T09:43:51.000Z",
+        "globalPct": 37.8
     },
     "perfectGames": [
         {
