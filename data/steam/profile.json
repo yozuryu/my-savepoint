@@ -1,14 +1,14 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-05T00:05:33.293Z"
+        "extractionTimestamp": "2026-12-05T09:16:47.473Z"
     },
     "profile": {
         "steamId": "76561198188939413",
         "displayName": "Yozuryu",
         "avatar": "https://avatars.steamstatic.com/3f5e9daea59216d7fe13df4e031d3537580e5e21_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/yozuryu/",
-        "status": 0,
-        "lastOnline": "2026-12-02T14:51:34.000Z",
+        "status": 1,
+        "lastOnline": "2026-12-05T08:50:43.000Z",
         "countryCode": "ID"
     },
     "stats": {
@@ -31,7 +31,7 @@
             "playtimeForever": 493,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
             "storeUrl": "https://store.steampowered.com/app/1658290",
-            "lastPlayedTs": "2026-12-02T14:49:00.000Z",
+            "lastPlayedTs": "2026-12-05T08:52:46.000Z",
             "achUnlocked": 14,
             "achTotal": 50
         },
@@ -60,7 +60,7 @@
         {
             "appId": 1451810,
             "name": "LEGO® 2K Drive",
-            "playtime2Weeks": 255,
+            "playtime2Weeks": 1,
             "playtimeForever": 898,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1451810/8310e788a7972d6ae815c157a58207b5bb50f369.jpg",
             "storeUrl": "https://store.steampowered.com/app/1451810",
@@ -76,7 +76,7 @@
         "playtimeForever": 493,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
         "storeUrl": "https://store.steampowered.com/app/1658290",
-        "lastPlayedTs": "2026-12-02T14:49:00.000Z"
+        "lastPlayedTs": "2026-12-05T08:52:46.000Z"
     },
     "mostRecentUnlock": {
         "appId": 1337520,
