@@ -7,9 +7,9 @@
     "numDistinctPlayersCasual": 121,
     "numDistinctPlayersHardcore": 121,
     "numAchievements": 76,
-    "numAwardedToUser": 9,
-    "numAwardedToUserHardcore": 9,
-    "userTotalPlaytime": 15476,
+    "numAwardedToUser": 10,
+    "numAwardedToUserHardcore": 10,
+    "userTotalPlaytime": 16523,
     "imageIcon": "/Images/116299.png",
     "imageTitle": "/Images/117313.png",
     "imageIngame": "/Images/117312.png",
@@ -124,9 +124,11 @@
             "trueRatio": 14,
             "type": "progression",
             "badgeName": "614935",
-            "numAwarded": 47,
-            "numAwardedHardcore": 38,
-            "displayOrder": 8
+            "numAwarded": 48,
+            "numAwardedHardcore": 39,
+            "displayOrder": 8,
+            "dateEarned": "2026-12-05 10:44:23",
+            "dateEarnedHardcore": "2026-12-05 10:44:23"
         },
         "540655": {
             "id": 540655,

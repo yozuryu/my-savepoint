@@ -517,11 +517,11 @@
             "title": "Earthbreaking Resurrection",
             "description": "Unlock access to the Healer EX Skills",
             "points": 4,
-            "trueRatio": 43,
+            "trueRatio": 40,
             "type": null,
             "badgeName": "589892",
-            "numAwarded": 16,
-            "numAwardedHardcore": 15,
+            "numAwarded": 17,
+            "numAwardedHardcore": 16,
             "displayOrder": 68
         },
         "515767": {
@@ -541,11 +541,11 @@
             "title": "Traveler's Intuition",
             "description": "Unlock the three Travel party skills",
             "points": 5,
-            "trueRatio": 51,
+            "trueRatio": 48,
             "type": null,
             "badgeName": "589894",
-            "numAwarded": 17,
-            "numAwardedHardcore": 16,
+            "numAwarded": 18,
+            "numAwardedHardcore": 17,
             "displayOrder": 70
         },
         "515769": {

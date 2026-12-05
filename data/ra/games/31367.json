@@ -107,11 +107,11 @@
             "title": "Line Pusher",
             "description": "Complete a level by pushing the balls off-screen",
             "points": 10,
-            "trueRatio": 390,
+            "trueRatio": 335,
             "type": null,
             "badgeName": "658018",
-            "numAwarded": 7,
-            "numAwardedHardcore": 6,
+            "numAwarded": 8,
+            "numAwardedHardcore": 7,
             "displayOrder": 12
         },
         "563992": {
@@ -251,11 +251,11 @@
             "title": "Chance of Survival",
             "description": "Reach Son of Sun in Random Survival Mode. The game must be started from the Gauntlet Mode menu",
             "points": 5,
-            "trueRatio": 167,
+            "trueRatio": 147,
             "type": null,
             "badgeName": "642374",
-            "numAwarded": 8,
-            "numAwardedHardcore": 7,
+            "numAwarded": 9,
+            "numAwardedHardcore": 8,
             "displayOrder": 39
         },
         "564658": {
@@ -301,11 +301,11 @@
             "title": "The Birds of America",
             "description": "Reach Son of Sun in Osprey Talon Practice Mode. The game must be started from the Gauntlet Mode menu",
             "points": 5,
-            "trueRatio": 233,
+            "trueRatio": 195,
             "type": null,
             "badgeName": "658022",
-            "numAwarded": 7,
-            "numAwardedHardcore": 5,
+            "numAwarded": 8,
+            "numAwardedHardcore": 6,
             "displayOrder": 18
         },
         "564678": {
@@ -313,11 +313,11 @@
             "title": "Antoni Gaudi",
             "description": "Reach Son of Sun in Riverbed Mosaic Practice Mode. The game must be started from the Gauntlet Mode menu",
             "points": 5,
-            "trueRatio": 291,
+            "trueRatio": 233,
             "type": null,
             "badgeName": "658023",
-            "numAwarded": 6,
-            "numAwardedHardcore": 4,
+            "numAwarded": 7,
+            "numAwardedHardcore": 5,
             "displayOrder": 19
         },
         "564679": {
@@ -745,11 +745,11 @@
             "title": "Serpent God",
             "description": "Reach Son of Sun in Mirror Serpent Survival Mode. The game must be started from the Gauntlet Mode menu",
             "points": 5,
-            "trueRatio": 291,
+            "trueRatio": 233,
             "type": null,
             "badgeName": "658060",
-            "numAwarded": 4,
-            "numAwardedHardcore": 4,
+            "numAwarded": 5,
+            "numAwardedHardcore": 5,
             "displayOrder": 58
         },
         "564728": {
@@ -757,11 +757,11 @@
             "title": "Red as the Evening Sun",
             "description": "Reach Son of Sun in Sun Stone Survival Mode. The game must be started from the Gauntlet Mode menu",
             "points": 5,
-            "trueRatio": 233,
+            "trueRatio": 195,
             "type": null,
             "badgeName": "658061",
-            "numAwarded": 5,
-            "numAwardedHardcore": 5,
+            "numAwarded": 6,
+            "numAwardedHardcore": 6,
             "displayOrder": 59
         },
         "564729": {
@@ -769,11 +769,11 @@
             "title": "Exodus 16:21",
             "description": "Reach Son of Sun in Zumaic Exodus Survival Mode. The game must be started from the Gauntlet Mode menu",
             "points": 5,
-            "trueRatio": 291,
+            "trueRatio": 233,
             "type": null,
             "badgeName": "658062",
-            "numAwarded": 4,
-            "numAwardedHardcore": 4,
+            "numAwarded": 5,
+            "numAwardedHardcore": 5,
             "displayOrder": 60
         },
         "564730": {
@@ -793,11 +793,11 @@
             "title": "Zappy Zukulkan",
             "description": "Complete the Temple of Zukulkan in Adventure Mode from the start getting five or more Ace Times in a single session. You may not load a saved game or exit back to the title screen",
             "points": 5,
-            "trueRatio": 147,
+            "trueRatio": 131,
             "type": null,
             "badgeName": "642403",
-            "numAwarded": 12,
-            "numAwardedHardcore": 8,
+            "numAwarded": 13,
+            "numAwardedHardcore": 9,
             "displayOrder": 65
         },
         "580439": {

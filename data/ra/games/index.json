@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-05T00:01:23.117Z"
+        "extractionTimestamp": "2026-12-05T10:45:53.640Z"
     },
     "games": {
         "449": {
@@ -1242,8 +1242,8 @@
             "consoleId": 5,
             "consoleName": "Game Boy Advance",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 2157,
-            "numDistinctPlayersHardcore": 2157,
+            "numDistinctPlayersCasual": 2160,
+            "numDistinctPlayersHardcore": 2160,
             "numAchievements": 63,
             "numAwardedToUser": 4,
             "numAwardedToUserHardcore": 4,
@@ -2502,9 +2502,9 @@
             "numDistinctPlayersCasual": 121,
             "numDistinctPlayersHardcore": 121,
             "numAchievements": 76,
-            "numAwardedToUser": 9,
-            "numAwardedToUserHardcore": 9,
-            "userTotalPlaytime": 15476,
+            "numAwardedToUser": 10,
+            "numAwardedToUserHardcore": 10,
+            "userTotalPlaytime": 16523,
             "imageIcon": "/Images/116299.png",
             "imageTitle": "/Images/117313.png",
             "imageIngame": "/Images/117312.png",
@@ -2514,16 +2514,16 @@
             "released": "2007-08-23",
             "summary": {
                 "count": 76,
-                "earned": 9,
+                "earned": 10,
                 "points": 686,
-                "pointsEarned": 49,
+                "pointsEarned": 52,
                 "prog": 22,
-                "progEarned": 7,
+                "progEarned": 8,
                 "lastUnlock": {
-                    "id": 540653,
-                    "title": "Corrupted Companion Freed",
-                    "badgeName": "614934",
-                    "date": "2026-11-08 15:49:28"
+                    "id": 540654,
+                    "title": "Airhead Selkie",
+                    "badgeName": "614935",
+                    "date": "2026-12-05 10:44:23"
                 }
             }
         },
@@ -3407,8 +3407,8 @@
             "consoleId": 102,
             "consoleName": "Standalone",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 3422,
-            "numDistinctPlayersHardcore": 3422,
+            "numDistinctPlayersCasual": 3425,
+            "numDistinctPlayersHardcore": 3425,
             "numAchievements": 156,
             "numAwardedToUser": 61,
             "numAwardedToUserHardcore": 61,
