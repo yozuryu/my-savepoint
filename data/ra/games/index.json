@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-05T10:45:53.640Z"
+        "extractionTimestamp": "2026-12-05T11:15:55.212Z"
     },
     "games": {
         "449": {
@@ -2504,7 +2504,7 @@
             "numAchievements": 76,
             "numAwardedToUser": 10,
             "numAwardedToUserHardcore": 10,
-            "userTotalPlaytime": 16523,
+            "userTotalPlaytime": 17243,
             "imageIcon": "/Images/116299.png",
             "imageTitle": "/Images/117313.png",
             "imageIngame": "/Images/117312.png",
