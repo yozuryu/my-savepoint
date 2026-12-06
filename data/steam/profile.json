@@ -1,13 +1,13 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-06T00:05:35.280Z"
+        "extractionTimestamp": "2026-12-06T02:16:48.894Z"
     },
     "profile": {
         "steamId": "76561198188939413",
         "displayName": "Yozuryu",
         "avatar": "https://avatars.steamstatic.com/3f5e9daea59216d7fe13df4e031d3537580e5e21_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/yozuryu/",
-        "status": 0,
+        "status": 1,
         "lastOnline": "2026-12-05T17:22:20.000Z",
         "countryCode": "ID"
     },
@@ -75,7 +75,7 @@
         "description": "",
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/7813495782ac628cd48d32498280411ff6fbee45.jpg",
         "unlockedAt": "2026-12-05T16:55:45.000Z",
-        "globalPct": 37.2
+        "globalPct": 37.3
     },
     "perfectGames": [
         {

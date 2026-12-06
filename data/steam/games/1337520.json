@@ -1136,7 +1136,7 @@
             "iconUrl": "a23c57246d7c577f6bd6a9fbeceeb19961cafc2d.jpg",
             "iconGrayUrl": "e7eb14526b32dd0ffc63e534273633a858376b96.jpg",
             "hidden": false,
-            "globalPct": 13.7
+            "globalPct": 13.8
         },
         {
             "apiName": "unlock_hand_skin_a",
@@ -1455,7 +1455,7 @@
             "iconUrl": "31dd0821de3a767b73c197e68a4c02bfa71d41b9.jpg",
             "iconGrayUrl": "27c972efb06c1fae3716b7522eeb2e74122580c6.jpg",
             "hidden": false,
-            "globalPct": 28.6
+            "globalPct": 28.7
         },
         {
             "apiName": "unlock_artifact_sacrifice",
