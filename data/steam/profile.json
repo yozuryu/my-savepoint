@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-06T04:46:45.480Z"
+        "extractionTimestamp": "2026-12-06T05:16:50.999Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,8 +13,8 @@
     },
     "stats": {
         "totalGames": 1296,
-        "totalPlaytimeMin": 353785,
-        "totalPlaytimeHrs": 5896,
+        "totalPlaytimeMin": 353815,
+        "totalPlaytimeHrs": 5897,
         "gamesWithPlaytime": 825,
         "totalAchievements": 10415,
         "unlockedAchievements": 2895,
@@ -27,11 +27,11 @@
         {
             "appId": 1451810,
             "name": "LEGO® 2K Drive",
-            "playtime2Weeks": 150,
-            "playtimeForever": 1048,
+            "playtime2Weeks": 180,
+            "playtimeForever": 1078,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1451810/8310e788a7972d6ae815c157a58207b5bb50f369.jpg",
             "storeUrl": "https://store.steampowered.com/app/1451810",
-            "lastPlayedTs": "2026-12-06T04:39:56.000Z",
+            "lastPlayedTs": "2026-12-06T05:09:57.000Z",
             "achUnlocked": 8,
             "achTotal": 38
         },
@@ -60,7 +60,7 @@
         {
             "appId": 2322380,
             "name": "SpongeBob SquarePants™: The Patrick Star Game",
-            "playtime2Weeks": 397,
+            "playtime2Weeks": 367,
             "playtimeForever": 787,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2322380/9f8057e0ae8a626a2f48eb6227b5331db304ab82.jpg",
             "storeUrl": "https://store.steampowered.com/app/2322380",
@@ -72,11 +72,11 @@
     "mostRecentGame": {
         "appId": 1451810,
         "name": "LEGO® 2K Drive",
-        "playtime2Weeks": 150,
-        "playtimeForever": 1048,
+        "playtime2Weeks": 180,
+        "playtimeForever": 1078,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1451810/8310e788a7972d6ae815c157a58207b5bb50f369.jpg",
         "storeUrl": "https://store.steampowered.com/app/1451810",
-        "lastPlayedTs": "2026-12-06T04:39:56.000Z"
+        "lastPlayedTs": "2026-12-06T05:09:57.000Z"
     },
     "mostRecentUnlock": {
         "appId": 1658290,
@@ -86,7 +86,7 @@
         "description": "",
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/7813495782ac628cd48d32498280411ff6fbee45.jpg",
         "unlockedAt": "2026-12-05T16:55:45.000Z",
-        "globalPct": 37.3
+        "globalPct": 37.2
     },
     "perfectGames": [
         {
