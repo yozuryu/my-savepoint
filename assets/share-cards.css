@@ -101,13 +101,6 @@ h1 { font-weight: 800; letter-spacing: -.02em; line-height: 1.02; text-wrap: bal
 .road .st:last-child .tx b { color: var(--gold); }
 .s7 .foot { font-size: 36px; color: var(--ink2); margin: 44px 0 40px; } .s7 .foot b { color: #fff; font-family: var(--disp); font-size: 44px; }
 
-/* S8 Diptych: art above, a block of the state colour below */
-.s8 .art { position: absolute; left: 0; top: 0; width: 1080px; height: 830px; object-fit: cover; }
-.s8 .blk { position: absolute; left: 0; right: 0; top: 830px; bottom: 0; background: var(--c); color: #0b1118; padding: 56px 72px 0; }
-.s8 .lab { font-size: 30px; opacity: .7; } .s8 h1 { font-size: 104px; margin: 12px 0 36px; font-weight: 900; }
-.s8 .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 40px; }
-.s8 .g2 .num { font-size: 92px; display: block; } .s8 .g2 span { font-size: 30px; opacity: .72; display: block; margin-top: 10px; }
-.s8 .id { position: absolute; left: 72px; bottom: 262px; }
 
 /* S9 Week */
 .s9 .hero { font-size: 230px; margin: 26px 0 16px; } .s9 .hero small { font-size: 110px; color: var(--ink2); margin: 0 26px 0 6px; }
@@ -427,14 +420,6 @@ h1 { font-weight: 800; letter-spacing: -.02em; line-height: 1.02; text-wrap: bal
 .w14 .gm { gap: 18px; } .w14 .gm img { width: 150px; height: 70px; } .w14 .gm b { font-size: 27px; } .w14 .gm span { font-size: 22px; margin-top: 6px; }
 .w14 .tally { position: absolute; left: 640px; right: 56px; top: 50%; transform: translateY(-50%); } .w14 .tally div { padding: 18px 0 14px; } .w14 .tally span { font-size: 24px; } .w14 .tally b { font-size: 38px; } .w14 .tally .txt b { font-size: 24px; padding-left: 20px; }
 
-/* ── Diptych at post and wide (S8's missing sizes): art, then a block of the state colour ── */
-.dp .art { position: absolute; object-fit: cover; } .dp .blk { position: absolute; background: var(--c); color: #0b1118; }
-.dp .lab { opacity: .7; } .dp h1 { font-weight: 900; } .dp .g2 { display: grid; grid-template-columns: 1fr 1fr; } .dp .g2 .num { display: block; } .dp .g2 span { opacity: .72; display: block; }
-.dp .id { color: #0b1118; position: absolute; } .dp .id .av { border-color: rgba(0,0,0,.35); }
-.p15 .art { left: 0; top: 0; width: 1080px; height: 560px; } .p15 .blk { left: 0; right: 0; top: 560px; bottom: 0; padding: 46px 64px 0; }
-.p15 h1 { font-size: 92px; margin: 10px 0 30px; } .p15 .g2 { gap: 24px 40px; } .p15 .g2 .num { font-size: 84px; } .p15 .g2 span { font-size: 29px; margin-top: 8px; } .p15 .id { left: 64px; bottom: 64px; }
-.w15 .art { left: 0; top: 0; width: 560px; height: 630px; } .w15 .blk { left: 560px; right: 0; top: 0; bottom: 0; padding: 48px 56px 0 52px; }
-.w15 h1 { font-size: 60px; margin: 8px 0 26px; } .w15 .g2 { gap: 20px 30px; } .w15 .g2 .num { font-size: 58px; } .w15 .g2 span { font-size: 22px; margin-top: 6px; } .w15 .id { left: 612px; bottom: 48px; }
 
 
 /* ═════ Added in the site (6 Dec 2026), not in cards.html ═════ */

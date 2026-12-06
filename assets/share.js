@@ -73,8 +73,6 @@ export async function loadGame(p, id) {
         if (!g.t) g.t = g.end?.t || Date.now();
         if (g.state !== 'beaten' && g.latest) g.t = Math.max(g.t, g.latest.t);
         g.days = g.first ? Math.max(0, Math.round((g.t - g.first.t) / 864e5)) : null;
-        const n = g.unl.length;
-        if (n >= 5) g.marks = [0, .25, .5, .75, 1].map(f => g.unl[Math.max(0, Math.ceil(n * f) - 1)]);
     }
     return g;
 }

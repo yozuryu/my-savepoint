@@ -37,8 +37,8 @@ Share cards for any game, unlock, Analytics period, your finished games and your
   The round button beside ✕ opens the game as a picture to share or save: progress, beaten or mastered designs, or one of its unlocks with its rarity. Story, post and wide sizes, plus stickers.
 - new: **Showcase** and **Path** cards replace the RetroAchievements Wall
   Showcase puts your rarest unlock (or the ending) up big with the rest of what you earned below, and the locked ones as a small meter instead of a wall of grey badges. Path draws the story achievements as a road to the ending, with the next step marked.
-- new: **Poster** card for finished Steam and Xbox games
-  The cover full size in gold for a perfect or completed game, silver for beaten, with the date you finished it.
+- improved: **Share cards** offer the same designs for every game, playing or finished
+  Poster, Ring, Plate, Cover story, Split, Banner and the stickers now come for games in progress, beaten and completed alike, in the platform colour, silver or gold. Ending, Results, Road and Stamp still need a finish; Road now covers beaten games too, up to the ending. The Diptych design is gone.
 - fix: **Meter sticker** shows a square game icon whole instead of cropping it
 - improved: **Profile tab** shows the platform's logo and opens its menu in place
   On a profile page the bottom-nav tab shows the RetroAchievements, Steam or Xbox logo in the platform's colour, and a person icon elsewhere. A small caret marks it as a menu, turning over while it's open, and the platform list now rises from the tab itself instead of the middle of the bar.

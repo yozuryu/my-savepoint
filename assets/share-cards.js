@@ -44,42 +44,6 @@ const badge = a => im(a.img, a.px ? 'px' : '');
 const took = d => d < 60 ? [d, d === 1 ? 'day' : 'days'] : d < 730 ? [Math.round(d / 30.4), 'months'] : [Math.round(d / 365), 'years'];
 
 // ── One game ─────────────────────────────────────────────────────────────────
-const progress = (g, ctx) => {
-    const c = col(g), P = pc(g.unlocked, g.total), W = pw(g.unlocked, g.total), L = g.latest;
-    const recent = g.unl.slice(-5).reverse().slice(1);
-    const list = [];
-    if (g.art.cover) list.push({ id: 's1', name: 'Poster', kind: 'story', html: `
-        <div class="card story s1" style="--c:${c}">${im(g.art.cover, 'bg', 'left:0;top:0;width:100%;height:100%')}<div class="scrim"></div>
-          <div class="safe end"><div class="lab c">In progress · ${esc(g.plat)}</div><h1 data-fit="112,64,3">${esc(tidy(g.title))}</h1>
-            <div class="row"><div class="num">${P}<small>%</small></div><p><b>${g.unlocked} of ${g.total}</b> achievements<br>${fact2(g)}</p></div>
-            <div class="bar"><b style="width:${W}%"></b></div>${ident(ctx)}</div></div>` });
-    list.push({ id: 's10', name: 'Ring', kind: 'story', html: `
-        <div class="card story s10" style="--c:${c}">${bgBlur(g)}
-          <div class="safe ctr"><div class="lab c">In progress · ${esc(g.plat)}</div><div class="ring" style="--p:${W};--t:22px">${coverOrIcon(g)}</div>
-            <div class="num chip">${P}%</div><h1 data-fit="86,52,2">${esc(tidy(g.title))}</h1><p>${g.unlocked} of ${g.total} achievements${g.minutes ? ` · ${hm(g.minutes)} played` : ''}</p>
-            ${L ? `<div class="unl">${badge(L)}<div><span>Latest unlock · ${dm(L.t)}</span><b>${esc(L.n)}</b></div></div>` : ''}<div class="sp"></div>${ident(ctx)}</div></div>` });
-    list.push(...raStories(g, ctx));
-    list.push({ id: 'p2', name: 'Bento', kind: 'post', html: `
-        <div class="card post p2" style="--c:${c}"><div class="bento">
-          <div class="a">${im(g.art.hero, px(g))}<div class="lab c">In progress · ${esc(g.plat)}</div><h1 data-fit="64,40,2">${esc(tidy(g.title))}</h1></div>
-          <div class="b"><div class="num">${P}<small>%</small></div><div><p>${g.unlocked} of ${g.total} achievements</p><div class="bar"><b style="width:${W}%"></b></div></div></div>
-          <div class="t"><div class="lab">${g.minutes ? 'Played' : 'Gamerscore'}</div><div class="num">${g.minutes ? hm(g.minutes) : (g.gs ?? 0).toLocaleString('en')}</div></div>
-          <div class="t">${L ? `<div class="lab">Latest unlock · ${dm(L.t)}</div><div class="u">${badge(L)}${esc(L.n)}</div><div class="ic">${recent.map(a => badge(a)).join('')}</div>` : '<div class="lab">No unlocks yet</div>'}</div>
-          <div class="f">${ident(ctx)}<div class="lab">${dmy(Date.now())}</div></div></div></div>` });
-    if (g.art.cover) list.push({ id: 'w1', name: 'Split', kind: 'wide', html: `
-        <div class="card wide w1" style="--c:${c}">${bgBlur(g)}${im(g.art.cover, 'cv')}
-          <div class="safe"><div class="lab c">In progress · ${esc(g.plat)}</div><h1 data-fit="68,40,2">${esc(tidy(g.title))}</h1><div class="sp"></div>
-            <div class="row"><div class="num">${P}<small>%</small></div><p><b>${g.unlocked} of ${g.total}</b> achievements<br>${fact2(g)}</p></div>
-            <div class="bar"><b style="width:${W}%"></b></div>${ident(ctx)}</div></div>` });
-    list.push(...raWides(g, ctx));
-    list.push({ id: 'o1', name: 'Ring', kind: 'sticker', w: 200, h: 200, html: `
-        <div class="ov o1" style="--c:${c}"><div class="ring" style="--p:${W}">${coverOrIcon(g)}</div><div class="t">${esc(tidy(g.title))}</div><p>${P}%<span>${g.unlocked} of ${g.total}</span></p></div>` });
-    list.push({ id: 'o6', name: 'Meter', kind: 'sticker', w: 320, h: 160, html: `
-        <div class="ov o6" style="--c:${c}"><div class="hd">${coverOrIcon(g)}<div><div class="lab c">In progress · ${esc(g.plat)}</div><div class="t" style="font-size:16px;margin-top:3px">${esc(tidy(g.title))}</div></div></div>
-          ${segs(24, Math.round(24 * g.unlocked / Math.max(1, g.total)))}<div class="ft"><b>${P}%</b><span>${g.unlocked} of ${g.total}${g.minutes ? ` · ${hm(g.minutes)}` : g.gsTotal ? ` · ${g.gs} G` : ''}</span></div></div>` });
-    return list.filter(Boolean);
-};
-
 // RA only (backlog/share-card/wall-v2, Fable): Showcase replaced the old Wall of every badge, locked ones grey.
 // Showcase: one unlock big (rarest so far / the ending / rarest of the set), the rest of what you earned at whole
 // multiples of the 64px badge, the set as a meter. Path: the progression achievements in order up to the win
@@ -144,7 +108,7 @@ const path = (g, ctx, wide) => {
 const raStories = (g, ctx) => g.p === 'ra' ? [showcase(g, ctx, false), path(g, ctx, false)] : [];
 const raWides = (g, ctx) => g.p === 'ra' ? [showcase(g, ctx, true), path(g, ctx, true)] : [];
 
-// Finished: Ending (the unlock that ended it), Results (the run tallied), Diptych, and the older Plate / Cover story / Banner / Road
+// Finished only: Ending (the unlock that ended it) and Results (the run tallied)
 const kick = g => g.state === 'beaten' ? 'The ending' : 'The last one';
 const ofLine = g => `<div class="of"><b>${esc(tidy(g.title))}</b><span>${g.state === 'beaten' ? 'beaten' : `${ST[g.state].word.toLowerCase()}, <u>${g.unlocked} of ${g.total}</u>`} on ${dmy(g.t)}${g.minutes ? ` · ${hm(g.minutes)} played` : ''}${g.end.r != null ? ` · ${rr(g.end.r)}% of players have this one` : ''}</span></div>`;
 const ending = (g, kind, cls, ctx) => `<div class="card ${kind} en ${cls}" style="--c:${col(g)}">${bgBlur(g)}<div class="scrim"></div>
@@ -166,78 +130,102 @@ const results = (g, kind, cls, max, ctx) => `<div class="card ${kind} rs ${cls}"
   ${kind === 'wide'
     ? `<div class="l"><div class="lab c">${lab(g)}</div>${word(g, 520, 124)}<div class="gm">${thumb(g)}<b>${esc(tidy(g.title))}</b></div><div class="sp"></div>${ident(ctx)}</div>${tally(g, max)}`
     : `<div class="safe"><div class="lab c">${lab(g)}</div>${word(g, kind === 'story' ? 936 : 952, 210)}<div class="gm">${thumb(g)}<b>${esc(tidy(g.title))}</b></div>${tally(g, max)}<div class="sp"></div>${ident(ctx)}</div>`}</div>`;
-const dip = (g, kind, cls, ctx) => { const [n, u] = took(g.days ?? 0); return `<div class="card ${kind} dp ${cls}" style="--c:${col(g)}">${im(kind === 'wide' && g.art.cover ? g.art.cover : g.art.hero, `art ${kind === 'wide' && g.art.cover ? '' : px(g)}`)}
-  <div class="blk"><div class="lab">${ST[g.state].lab} · ${dmy(g.t)}</div><h1>${esc(tidy(g.title))}</h1>
-    <div class="g2"><div><b class="num">${g.minutes ? hm(g.minutes) : `${g.gs}G`}</b><span>${g.minutes ? 'played' : 'gamerscore'}</span></div><div><b class="num">${g.unlocked}/${g.total}</b><span>achievements</span></div>
-      ${g.end.r != null ? `<div><b class="num">${rr(g.end.r)}%</b><span>of players got this far</span></div>` : ''}${g.days != null ? `<div><b class="num">${n}</b><span>${u} from the first unlock</span></div>` : ''}</div></div>${ident(ctx, 'dark')}</div>`; };
-
-const road = (g, ctx, wide) => { const m = g.marks; if (!m) return null; const days = g.days ?? 0;
-    const words = wide ? ['First', '25%', '50%', '75%', `★ ${ST[g.state].word}`] : ['First unlock', 'A quarter', 'Halfway', 'Three quarters', `★ ${ST[g.state].word}`];
+// Road: five unlocks from the first to the finish (a quarter of the way each); beaten games stop at the win condition
+const road = (g, ctx, wide) => {
+    if (g.state === 'progress') return null;
+    const u = g.state === 'beaten' && g.end?.t ? g.unl.filter(a => a.t <= g.end.t) : g.unl;
+    if (u.length < 5) return null;
+    const m = [0, .25, .5, .75, 1].map(f => u[Math.max(0, Math.ceil(u.length * f) - 1)]);
+    if (g.state === 'beaten') m[4] = g.end;
+    const days = g.days ?? 0, last = `${TOP.has(g.state) ? '★' : '✓'} ${ST[g.state].word}`, c = col(g);
+    const head = g.state === 'beaten' ? 'The road to the ending' : `The road to ${ST[g.state].word.toLowerCase()}`;
+    const words = wide ? ['First', '25%', '50%', '75%', last] : ['First unlock', 'A quarter', 'Halfway', 'Three quarters', last];
+    const foot = `<b>${days}</b> days${g.minutes ? ` · <b>${hm(g.minutes)}</b> played` : ''}${g.points ? ` · <b>${g.points}</b> points` : ''}`;
     return wide
         ? { id: 'w5', name: 'Road', kind: 'wide', html: `
-        <div class="card wide w5" style="--c:var(--gold)">${bgBlur(g)}
+        <div class="card wide w5" style="--c:${c};--gold:${c}">${bgBlur(g)}
           <div class="hroad">${m.map((a, i) => `<div><span class="dt">${dm(a.t)}</span><i class="dot"></i>${badge(a)}<b>${words[i]}</b><span>${esc(a.n)}</span></div>`).join('')}</div>
-          <div class="safe"><div class="lab gold">The road to ${ST[g.state].word.toLowerCase()}</div><h1 data-fit="56,36,1">${esc(tidy(g.title))}</h1><div class="sp"></div>
-            <div class="foot2">${ident(ctx)}<p><b>${days}</b> days${g.minutes ? ` · <b>${hm(g.minutes)}</b> played` : ''}${g.points ? ` · <b>${g.points}</b> points` : ''}</p></div></div></div>` }
+          <div class="safe"><div class="lab c">${head}</div><h1 data-fit="56,36,1">${esc(tidy(g.title))}</h1><div class="sp"></div>
+            <div class="foot2">${ident(ctx)}<p>${foot}</p></div></div></div>` }
         : { id: 's7', name: 'Road', kind: 'story', html: `
-        <div class="card story s7" style="--c:var(--gold)">${bgBlur(g)}
-          <div class="safe"><div class="lab gold">The road to ${ST[g.state].word.toLowerCase()}</div><h1 data-fit="88,52,2">${esc(tidy(g.title))}</h1>
+        <div class="card story s7" style="--c:${c};--gold:${c}">${bgBlur(g)}
+          <div class="safe"><div class="lab c">${head}</div><h1 data-fit="88,52,2">${esc(tidy(g.title))}</h1>
             <div class="road">${m.map((a, i) => `<div class="st"><div class="dt">${dm(a.t)}</div><div class="dot"></div>${badge(a)}<div class="tx"><b>${words[i]}</b><span>${esc(a.n)}</span></div></div>`).join('')}</div>
-            <div class="foot"><b>${days}</b> days${g.minutes ? ` · <b>${hm(g.minutes)}</b> played` : ''}${g.points ? ` · <b>${g.points}</b> points` : ''}</div><div class="sp"></div>${ident(ctx)}</div></div>` };
+            <div class="foot">${foot}</div><div class="sp"></div>${ident(ctx)}</div></div>` };
 };
 
-const finished = (g, ctx) => {
-    const top = TOP.has(g.state), c = col(g);
-    const list = [
-        { id: 's14', name: 'Ending', kind: 'story', html: ending(g, 'story', 's14', ctx) },
-        // Poster, finished: the cover full bleed (Steam, Xbox with a poster), in the tier's colour
+// Every design for every state where it has what it needs: a cover (Poster, Plate, Cover story, Split), a finish
+// (Ending, Results, Road, Stamp), RA story achievements (Path). One accent: col(g); designs drawn in gold take
+// --gold from it too. In progress the "date" is today's and the second fact is play time or gamerscore.
+const game = (g, ctx) => {
+    const fin = g.state !== 'progress', top = TOP.has(g.state), c = col(g), P = pc(g.unlocked, g.total), W = pw(g.unlocked, g.total);
+    const L = g.latest, recent = g.unl.slice(-5).reverse().slice(1);
+    const when = fin ? g.t : Date.now();
+    const done = fin ? `${ST[g.state].word.toLowerCase()} on ${dmy(g.t)}${g.minutes ? ` · ${hm(g.minutes)}` : ''}` : fact2(g);
+    // The unlock under the Ring: the latest while playing, the one that ended it after
+    const U = fin ? g.end : L, Uk = fin ? kick(g) : 'Latest unlock';
+    const sty = `--c:${c};--gold:${c}`;
+    return [
+        fin && { id: 's14', name: 'Ending', kind: 'story', html: ending(g, 'story', 's14', ctx) },
         g.art.cover && { id: 's1', name: 'Poster', kind: 'story', html: `
         <div class="card story s1" style="--c:${c}">${im(g.art.cover, 'bg', 'left:0;top:0;width:100%;height:100%')}<div class="scrim"></div>
           <div class="safe end"><div class="lab c">${lab(g)}</div><h1 data-fit="112,64,3">${esc(tidy(g.title))}</h1>
-            <div class="row"><div class="num">${pc(g.unlocked, g.total)}<small>%</small></div><p><b>${g.unlocked} of ${g.total}</b> achievements<br>${g.state === 'beaten' ? 'beaten' : ST[g.state].word.toLowerCase()} on ${dmy(g.t)}${g.minutes ? ` · ${hm(g.minutes)}` : ''}</p></div>
-            <div class="bar"><b style="width:${pw(g.unlocked, g.total)}%"></b></div>${ident(ctx)}</div></div>` },
-        { id: 's15', name: 'Results', kind: 'story', html: results(g, 'story', 's15', 6, ctx) },
-        { id: 's8', name: 'Diptych', kind: 'story', html: `
-        <div class="card story s8" style="--c:${c}">${im(g.art.hero, `art ${px(g)}`)}
-          <div class="blk"><div class="lab">${ST[g.state].lab} · ${esc(g.plat)}</div><h1 data-fit="104,64,2">${esc(tidy(g.title))}</h1>
-            <div class="g2"><div><b class="num">${g.unlocked}/${g.total}</b><span>achievements</span></div><div><b class="num">${g.minutes ? `${Math.round(g.minutes / 60)}h` : `${g.gs}G`}</b><span>${g.minutes ? 'played' : 'gamerscore'}</span></div>
-              <div><b class="num">${dm(g.t)}</b><span>${new Date(g.t).getFullYear()}</span></div>${g.rare?.r != null ? `<div><b class="num">${rr(g.rare.r)}%</b><span>rarest: ${esc(g.rare.n)}</span></div>` : ''}</div></div>${ident(ctx, 'dark')}</div>` },
-    ];
-    if (g.art.cover && top) list.push({ id: 's3', name: 'Plate', kind: 'story', html: `
-        <div class="card story s3" style="--c:var(--gold)">${im(g.art.cover, 'bg blur')}
-          <div class="safe ctr mid"><div class="lab gold">${ST[g.state].lab}</div><div class="frame">${im(g.art.cover)}</div>
+            <div class="row"><div class="num">${P}<small>%</small></div><p><b>${g.unlocked} of ${g.total}</b> achievements<br>${done}</p></div>
+            <div class="bar"><b style="width:${W}%"></b></div>${ident(ctx)}</div></div>` },
+        { id: 's10', name: 'Ring', kind: 'story', html: `
+        <div class="card story s10" style="--c:${c}">${bgBlur(g)}
+          <div class="safe ctr"><div class="lab c">${lab(g)}</div><div class="ring" style="--p:${W};--t:22px">${coverOrIcon(g)}</div>
+            <div class="num chip">${P}%</div><h1 data-fit="86,52,2">${esc(tidy(g.title))}</h1><p>${g.unlocked} of ${g.total} achievements${g.minutes ? ` · ${hm(g.minutes)} played` : ''}</p>
+            ${U ? `<div class="unl">${badge(U)}<div><span>${Uk} · ${dm(U.t)}</span><b>${esc(U.n)}</b></div></div>` : ''}<div class="sp"></div>${ident(ctx)}</div></div>` },
+        fin && { id: 's15', name: 'Results', kind: 'story', html: results(g, 'story', 's15', 6, ctx) },
+        g.art.cover && { id: 's3', name: 'Plate', kind: 'story', html: `
+        <div class="card story s3" style="${sty}">${im(g.art.cover, 'bg blur')}
+          <div class="safe ctr mid"><div class="lab c">${lab(g)}</div><div class="frame">${im(g.art.cover)}</div>
             <h1 data-fit="64,44,2">${esc(tidy(g.title))}</h1>
-            <div class="tri"><div><b class="num gold">${g.unlocked}/${g.total}</b><span>achievements</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}<div><b class="num">${dm(g.t)}</b><span>${new Date(g.t).getFullYear()}</span></div></div>
-            ${ident(ctx)}</div></div>` });
-    if (top) list.push(road(g, ctx, false));
-    list.push(...raStories(g, ctx));
-    list.push(
-        { id: 'p13', name: 'Ending', kind: 'post', html: ending(g, 'post', 'p13', ctx) },
-        { id: 'p14', name: 'Results', kind: 'post', html: results(g, 'post', 'p14', 5, ctx) },
-        { id: 'p15', name: 'Diptych', kind: 'post', html: dip(g, 'post', 'p15', ctx) });
-    if (g.art.cover && top) list.push({ id: 'p1', name: 'Cover story', kind: 'post', html: `
-        <div class="card post p1" style="--c:var(--gold)">${im(g.art.cover, 'bg', 'left:0;top:0;width:100%;height:100%;object-position:50% 20%')}<div class="scrim"></div>
-          <div class="safe"><div class="mast">SAVEPOINT</div><div class="strap"><span>${esc(ctx.user)}'s library</span><span>${dmy(g.t)}</span></div><div class="sp"></div>
-            <div class="lab gold">${ST[g.state].lab} · ${esc(g.plat)}</div><h1 data-fit="92,56,2">${esc(tidy(g.title))}</h1>
-            <div class="lines"><div><b class="num">${g.unlocked}/${g.total}</b><span>every achievement</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}${g.rare?.r != null ? `<div><b class="num gold">${rr(g.rare.r)}%</b><span>rarest: ${esc(g.rare.n)}</span></div>` : ''}</div>
-            ${ident(ctx)}</div></div>` });
-    list.push(
-        { id: 'w13', name: 'Ending', kind: 'wide', html: ending(g, 'wide', 'w13', ctx) },
-        { id: 'w14', name: 'Results', kind: 'wide', html: results(g, 'wide', 'w14', 5, ctx) },
-        { id: 'w15', name: 'Diptych', kind: 'wide', html: dip(g, 'wide', 'w15', ctx) },
+            <div class="tri"><div><b class="num c">${g.unlocked}/${g.total}</b><span>achievements</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}${fin
+                ? `<div><b class="num">${dm(g.t)}</b><span>${new Date(g.t).getFullYear()}</span></div>` : `<div><b class="num">${P}%</b><span>complete</span></div>`}</div>
+            ${ident(ctx)}</div></div>` },
+        road(g, ctx, false),
+        ...raStories(g, ctx),
+        fin && { id: 'p13', name: 'Ending', kind: 'post', html: ending(g, 'post', 'p13', ctx) },
+        { id: 'p2', name: 'Bento', kind: 'post', html: `
+        <div class="card post p2" style="--c:${c}"><div class="bento">
+          <div class="a">${im(g.art.hero, px(g))}<div class="lab c">${lab(g)}</div><h1 data-fit="64,40,2">${esc(tidy(g.title))}</h1></div>
+          <div class="b"><div class="num">${P}<small>%</small></div><div><p>${g.unlocked} of ${g.total} achievements</p><div class="bar"><b style="width:${W}%"></b></div></div></div>
+          <div class="t"><div class="lab">${g.minutes ? 'Played' : 'Gamerscore'}</div><div class="num">${g.minutes ? hm(g.minutes) : (g.gs ?? 0).toLocaleString('en')}</div></div>
+          <div class="t">${U ? `<div class="lab">${Uk} · ${dm(U.t)}</div><div class="u">${badge(U)}${esc(U.n)}</div><div class="ic">${recent.map(a => badge(a)).join('')}</div>` : '<div class="lab">No unlocks yet</div>'}</div>
+          <div class="f">${ident(ctx)}<div class="lab">${dmy(when)}</div></div></div></div>` },
+        fin && { id: 'p14', name: 'Results', kind: 'post', html: results(g, 'post', 'p14', 5, ctx) },
+        g.art.cover && { id: 'p1', name: 'Cover story', kind: 'post', html: `
+        <div class="card post p1" style="${sty}">${im(g.art.cover, 'bg', 'left:0;top:0;width:100%;height:100%;object-position:50% 20%')}<div class="scrim"></div>
+          <div class="safe"><div class="mast">SAVEPOINT</div><div class="strap"><span>${esc(ctx.user)}'s library</span><span>${dmy(when)}</span></div><div class="sp"></div>
+            <div class="lab c">${lab(g)}</div><h1 data-fit="92,56,2">${esc(tidy(g.title))}</h1>
+            <div class="lines"><div><b class="num">${g.unlocked}/${g.total}</b><span>${top ? 'every achievement' : 'achievements'}</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}${g.rare?.r != null ? `<div><b class="num c">${rr(g.rare.r)}%</b><span>rarest: ${esc(g.rare.n)}</span></div>` : ''}</div>
+            ${ident(ctx)}</div></div>` },
+        fin && { id: 'w13', name: 'Ending', kind: 'wide', html: ending(g, 'wide', 'w13', ctx) },
+        g.art.cover && { id: 'w1', name: 'Split', kind: 'wide', html: `
+        <div class="card wide w1" style="--c:${c}">${bgBlur(g)}${im(g.art.cover, 'cv')}
+          <div class="safe"><div class="lab c">${lab(g)}</div><h1 data-fit="68,40,2">${esc(tidy(g.title))}</h1><div class="sp"></div>
+            <div class="row"><div class="num">${P}<small>%</small></div><p><b>${g.unlocked} of ${g.total}</b> achievements<br>${done}</p></div>
+            <div class="bar"><b style="width:${W}%"></b></div>${ident(ctx)}</div></div>` },
+        fin && { id: 'w14', name: 'Results', kind: 'wide', html: results(g, 'wide', 'w14', 5, ctx) },
         { id: 'w2', name: 'Banner', kind: 'wide', html: `
-        <div class="card wide w2" style="--c:${c}">${im(g.art.hero, `bg ${px(g)}`, 'left:0;top:0;width:100%;height:100%;object-position:60% 30%')}<div class="scrim"></div>
-          <div class="safe end"><div class="lab c">${ST[g.state].lab} · ${esc(g.plat)}</div><h1 data-fit="64,40,2">${esc(tidy(g.title))}</h1>
-            <div class="lines"><div><b class="num">${g.unlocked}/${g.total}</b><span>achievements</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}${g.rare?.r != null ? `<div><b class="num gold">${rr(g.rare.r)}%</b><span>rarest unlock</span></div>` : ''}</div>${ident(ctx)}</div></div>` });
-    if (top) list.push(road(g, ctx, true));
-    list.push(...raWides(g, ctx));
-    list.push(
-        { id: 'o4', name: 'Stamp', kind: 'sticker', w: 200, h: 200, html: `
+        <div class="card wide w2" style="${sty}">${im(g.art.hero, `bg ${px(g)}`, 'left:0;top:0;width:100%;height:100%;object-position:60% 30%')}<div class="scrim"></div>
+          <div class="safe end"><div class="lab c">${lab(g)}</div><h1 data-fit="64,40,2">${esc(tidy(g.title))}</h1>
+            <div class="lines"><div><b class="num">${g.unlocked}/${g.total}</b><span>achievements</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}${g.rare?.r != null ? `<div><b class="num c">${rr(g.rare.r)}%</b><span>${fin ? 'rarest unlock' : 'rarest so far'}</span></div>` : ''}</div>${ident(ctx)}</div></div>` },
+        road(g, ctx, true),
+        ...raWides(g, ctx),
+        { id: 'o1', name: 'Ring', kind: 'sticker', w: 200, h: 200, html: `
+        <div class="ov o1" style="--c:${c}"><div class="ring" style="--p:${W}">${coverOrIcon(g)}</div><div class="t">${esc(tidy(g.title))}</div><p>${P}%<span>${g.unlocked} of ${g.total}</span></p></div>` },
+        { id: 'o6', name: 'Meter', kind: 'sticker', w: 320, h: 160, html: `
+        <div class="ov o6" style="--c:${c}"><div class="hd">${coverOrIcon(g)}<div><div class="lab c">${ST[g.state].lab} · ${esc(g.plat)}</div><div class="t" style="font-size:16px;margin-top:3px">${esc(tidy(g.title))}</div></div></div>
+          ${segs(24, Math.round(24 * g.unlocked / Math.max(1, g.total)))}<div class="ft"><b>${P}%</b><span>${g.unlocked} of ${g.total}${g.minutes ? ` · ${hm(g.minutes)}` : g.gsTotal ? ` · ${g.gs} G` : ''}</span></div></div>` },
+        fin && { id: 'o4', name: 'Stamp', kind: 'sticker', w: 200, h: 200, html: `
         <div class="ov o4"${top ? '' : ' style="--gold:var(--silver)"'}><svg viewBox="0 0 200 200"><defs><path id="arc" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text fill="${top ? '#e5b143' : '#b8c4ce'}" font-family="Oxanium, sans-serif" font-weight="700" font-size="12.5" letter-spacing="2.6"><textPath href="#arc">${esc(stampArc(g))}</textPath></text></svg>
           <div class="in"><div class="star">${top ? '★' : '✓'}</div><div class="big">${ST[g.state].word.toUpperCase()}</div><div class="dt">${dmy(g.t).toUpperCase()}</div></div></div>` },
         { id: 'o3', name: 'Counter', kind: 'sticker', w: 210, h: 150, html: `
-        <div class="ov o3" style="--c:${c}"><div class="lab">${ST[g.state].lab}</div><div class="num">${g.unlocked}<small>/${g.total}</small></div><div class="t" style="font-size:11px;-webkit-line-clamp:1">${esc(tidy(g.title))}</div></div>` });
-    return list.filter(Boolean);
+        <div class="ov o3" style="--c:${c}"><div class="lab">${ST[g.state].lab}</div><div class="num">${g.unlocked}<small>/${g.total}</small></div><div class="t" style="font-size:11px;-webkit-line-clamp:1">${esc(tidy(g.title))}</div></div>` },
+    ].filter(Boolean);
 };
 // The stamp's ring of text: title · platform · count, cut to fit the circle (~44 characters)
 const stampArc = g => { const tail = ` · ${g.plat}${g.hc ? ' · HARDCORE' : ''} · ${g.unlocked} OF ${g.total} ·`.toUpperCase(); let t = tidy(g.title).toUpperCase(); if (t.length + tail.length > 46) t = t.slice(0, Math.max(8, 45 - tail.length)).trim() + '…'; return t + tail; };
@@ -398,7 +386,7 @@ const week = (W, ctx) => {
 
 export function designsFor(s, ctx) {
     const list = s.type === 'unlock' ? unlock(s.g, s.u, ctx)
-        : s.type === 'game' ? (s.g.state === 'progress' ? progress(s.g, ctx) : finished(s.g, ctx))
+        : s.type === 'game' ? game(s.g, ctx)
         : s.r.kind === 'shelf' ? shelf(s.r, ctx) : s.r.kind === 'week' ? week(s.r, ctx)
         : s.r.kind === '30d' ? thirty(s.r, ctx) : s.r.kind === '3m' ? season(s.r, ctx) : year(s.r, ctx);
     return list.map(d => ({ ...d, w: d.w ?? SIZES[d.kind][0], h: d.h ?? SIZES[d.kind][1] }));
