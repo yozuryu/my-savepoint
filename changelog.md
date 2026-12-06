@@ -40,6 +40,9 @@ Share cards for any game, unlock, Analytics period, your finished games and your
 - improved: **Share cards** offer the same designs for every game, playing or finished
   Poster, Ring, Plate, Cover story, Split, Banner and the stickers now come for games in progress, beaten and completed alike, in the platform colour, silver or gold. Ending, Results, Road and Stamp still need a finish; Road now covers beaten games too, up to the ending. The Diptych design is gone.
 - fix: **Meter sticker** shows a square game icon whole instead of cropping it
+- improved: **Beaten** share cards carry the medal, and Plate's frame takes the status colour
+  The medal replaces the check mark on the Stamp, the Road and beaten labels. Plate's frame is gold for completed games, silver for beaten and the platform's colour while playing.
+- fix: **Completed** games' Plate, Cover story, Banner and Road show their gold again
 - improved: **Profile tab** shows the platform's logo and opens its menu in place
   On a profile page the bottom-nav tab shows the RetroAchievements, Steam or Xbox logo in the platform's colour, and a person icon elsewhere. A small caret marks it as a menu, turning over while it's open, and the platform list now rises from the tab itself instead of the middle of the bar.
 

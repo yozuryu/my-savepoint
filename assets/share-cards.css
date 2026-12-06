@@ -59,6 +59,11 @@ h1 { font-weight: 800; letter-spacing: -.02em; line-height: 1.02; text-wrap: bal
 /* S3 Plate */
 .s3 .frame { margin: 40px 0 44px; padding: 10px; background: linear-gradient(135deg, #f7dc8a, #e5b143 30%, #8a6516 55%, #f3d37a 75%, #b98a22); box-shadow: 0 0 140px rgba(229,177,67,.4), 0 30px 60px rgba(0,0,0,.5); }
 .s3 .frame img { width: 520px; height: 780px; object-fit: cover; }
+/* The frame in the status colour: gold above, silver for beaten, the platform's colour while playing */
+.s3.fr-beaten .frame { background: linear-gradient(135deg, #f2f5f7, #b8c4ce 30%, #59636d 55%, #e1e6ea 75%, #8e99a3); box-shadow: 0 0 140px rgba(184,196,206,.35), 0 30px 60px rgba(0,0,0,.5); }
+.s3.fr-steam .frame { background: linear-gradient(135deg, #d4eefd, #66c0f4 30%, #1d5a80 55%, #b2e0fa 75%, #3a8dbf); box-shadow: 0 0 140px rgba(102,192,244,.38), 0 30px 60px rgba(0,0,0,.5); }
+.s3.fr-xbox .frame { background: linear-gradient(135deg, #cdeec5, #52b043 30%, #275f1e 55%, #ade0a1 75%, #3c8a30); box-shadow: 0 0 140px rgba(82,176,67,.38), 0 30px 60px rgba(0,0,0,.5); }
+.s3.fr-ra .frame { background: linear-gradient(135deg, #f7dc8a, #e5b143 30%, #8a6516 55%, #f3d37a 75%, #b98a22); }
 .s3 h1 { font-size: 64px; max-width: 880px; }
 .tri { display: flex; gap: 0; margin: 40px 0 30px; }
 .tri div { padding: 0 36px; border-left: 2px solid var(--line); text-align: center; } .tri div:first-child { border: 0; }
@@ -488,3 +493,6 @@ h1 { font-weight: 800; letter-spacing: -.02em; line-height: 1.02; text-wrap: bal
 .vb .vtal .bar { height: 8px; border-radius: 0; } .vb .vtal .bar b { border-radius: 0; min-width: 0; }
 .vb.wide .track { margin-top: 0; } .vb.wide .vr.mid { justify-content: center; gap: 40px; } .vb.wide .rare { margin: 0 0 14px; } .vb.wide .nx { margin-top: 0; gap: 18px; } .vb.wide .nx b.hn { font-size: 28px; margin: 3px 0 4px; } .vb.wide .nx p { font-size: 18px; }
 .vb.wide .vtot p { line-height: 1.25; } .vb.wide .vtal { gap: 16px; margin-top: 18px; } .vb.wide .vtal span { font-size: 14px; } .vb.wide .vtal .num { font-size: 30px; margin: 6px 0 8px; } .vb.wide .vtal .bar { height: 5px; }
+/* Beaten's medal (MEDAL in share-cards.js): an inline icon at the size of its text */
+svg.md { width: .95em; height: .95em; vertical-align: -.12em; flex-shrink: 0; }
+.o4 svg.md { position: static; inset: auto; }

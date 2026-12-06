@@ -25,9 +25,14 @@ const ident = (ctx, cls = '') => `<div class="id ${cls}"><img class="av" src="${
 const PLAT_C = { ra: 'var(--ra)', steam: 'var(--steam)', xbox: 'var(--xbox)' };
 const TOP = new Set(['mastered', 'perfect', 'completed']);
 // The one accent per card: platform colour in progress, silver beaten, gold for the top tier
+// Beaten's mark: the medal of the site's status pills (Lucide medal, assets/sheet.js PILL_ICON), sized by its text
+const MEDAL = '<svg class="md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2"/><path d="m13 12 5.88-9.8"/><path d="M8 7h8"/><circle cx="12" cy="17" r="5"/></svg>';
+const mark = g => TOP.has(g.state) ? '★' : MEDAL;
+// The card's accent; designs drawn in gold take it as --gold too (never on the gold tier: --gold: var(--gold) is a cycle and drops both)
+const tint = g => TOP.has(g.state) ? `--c:${col(g)}` : `--c:${col(g)};--gold:${col(g)}`;
 const ST = {
     progress:  { word: 'Started',   lab: 'In progress' },
-    beaten:    { c: 'var(--silver)', word: 'Beaten',    lab: 'Beaten' },
+    beaten:    { c: 'var(--silver)', word: 'Beaten',    lab: `${MEDAL} Beaten` },
     mastered:  { c: 'var(--gold)',   word: 'Mastered',  lab: '★ Mastered' },
     perfect:   { c: 'var(--gold)',   word: 'Perfect',   lab: '★ Perfect game' },
     completed: { c: 'var(--gold)',   word: 'Completed', lab: '★ Completed' },
@@ -137,18 +142,18 @@ const road = (g, ctx, wide) => {
     if (u.length < 5) return null;
     const m = [0, .25, .5, .75, 1].map(f => u[Math.max(0, Math.ceil(u.length * f) - 1)]);
     if (g.state === 'beaten') m[4] = g.end;
-    const days = g.days ?? 0, last = `${TOP.has(g.state) ? '★' : '✓'} ${ST[g.state].word}`, c = col(g);
+    const days = g.days ?? 0, last = `${mark(g)} ${ST[g.state].word}`, c = col(g);
     const head = g.state === 'beaten' ? 'The road to the ending' : `The road to ${ST[g.state].word.toLowerCase()}`;
     const words = wide ? ['First', '25%', '50%', '75%', last] : ['First unlock', 'A quarter', 'Halfway', 'Three quarters', last];
     const foot = `<b>${days}</b> days${g.minutes ? ` · <b>${hm(g.minutes)}</b> played` : ''}${g.points ? ` · <b>${g.points}</b> points` : ''}`;
     return wide
         ? { id: 'w5', name: 'Road', kind: 'wide', html: `
-        <div class="card wide w5" style="--c:${c};--gold:${c}">${bgBlur(g)}
+        <div class="card wide w5" style="${tint(g)}">${bgBlur(g)}
           <div class="hroad">${m.map((a, i) => `<div><span class="dt">${dm(a.t)}</span><i class="dot"></i>${badge(a)}<b>${words[i]}</b><span>${esc(a.n)}</span></div>`).join('')}</div>
           <div class="safe"><div class="lab c">${head}</div><h1 data-fit="56,36,1">${esc(tidy(g.title))}</h1><div class="sp"></div>
             <div class="foot2">${ident(ctx)}<p>${foot}</p></div></div></div>` }
         : { id: 's7', name: 'Road', kind: 'story', html: `
-        <div class="card story s7" style="--c:${c};--gold:${c}">${bgBlur(g)}
+        <div class="card story s7" style="${tint(g)}">${bgBlur(g)}
           <div class="safe"><div class="lab c">${head}</div><h1 data-fit="88,52,2">${esc(tidy(g.title))}</h1>
             <div class="road">${m.map((a, i) => `<div class="st"><div class="dt">${dm(a.t)}</div><div class="dot"></div>${badge(a)}<div class="tx"><b>${words[i]}</b><span>${esc(a.n)}</span></div></div>`).join('')}</div>
             <div class="foot">${foot}</div><div class="sp"></div>${ident(ctx)}</div></div>` };
@@ -164,7 +169,7 @@ const game = (g, ctx) => {
     const done = fin ? `${ST[g.state].word.toLowerCase()} on ${dmy(g.t)}${g.minutes ? ` · ${hm(g.minutes)}` : ''}` : fact2(g);
     // The unlock under the Ring: the latest while playing, the one that ended it after
     const U = fin ? g.end : L, Uk = fin ? kick(g) : 'Latest unlock';
-    const sty = `--c:${c};--gold:${c}`;
+    const sty = tint(g);
     return [
         fin && { id: 's14', name: 'Ending', kind: 'story', html: ending(g, 'story', 's14', ctx) },
         g.art.cover && { id: 's1', name: 'Poster', kind: 'story', html: `
@@ -179,7 +184,7 @@ const game = (g, ctx) => {
             ${U ? `<div class="unl">${badge(U)}<div><span>${Uk} · ${dm(U.t)}</span><b>${esc(U.n)}</b></div></div>` : ''}<div class="sp"></div>${ident(ctx)}</div></div>` },
         fin && { id: 's15', name: 'Results', kind: 'story', html: results(g, 'story', 's15', 6, ctx) },
         g.art.cover && { id: 's3', name: 'Plate', kind: 'story', html: `
-        <div class="card story s3" style="${sty}">${im(g.art.cover, 'bg blur')}
+        <div class="card story s3 ${top ? '' : g.state === 'beaten' ? 'fr-beaten' : `fr-${g.p}`}" style="${sty}">${im(g.art.cover, 'bg blur')}
           <div class="safe ctr mid"><div class="lab c">${lab(g)}</div><div class="frame">${im(g.art.cover)}</div>
             <h1 data-fit="64,44,2">${esc(tidy(g.title))}</h1>
             <div class="tri"><div><b class="num c">${g.unlocked}/${g.total}</b><span>achievements</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}${fin
@@ -222,7 +227,7 @@ const game = (g, ctx) => {
           ${segs(24, Math.round(24 * g.unlocked / Math.max(1, g.total)))}<div class="ft"><b>${P}%</b><span>${g.unlocked} of ${g.total}${g.minutes ? ` · ${hm(g.minutes)}` : g.gsTotal ? ` · ${g.gs} G` : ''}</span></div></div>` },
         fin && { id: 'o4', name: 'Stamp', kind: 'sticker', w: 200, h: 200, html: `
         <div class="ov o4"${top ? '' : ' style="--gold:var(--silver)"'}><svg viewBox="0 0 200 200"><defs><path id="arc" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text fill="${top ? '#e5b143' : '#b8c4ce'}" font-family="Oxanium, sans-serif" font-weight="700" font-size="12.5" letter-spacing="2.6"><textPath href="#arc">${esc(stampArc(g))}</textPath></text></svg>
-          <div class="in"><div class="star">${top ? '★' : '✓'}</div><div class="big">${ST[g.state].word.toUpperCase()}</div><div class="dt">${dmy(g.t).toUpperCase()}</div></div></div>` },
+          <div class="in"><div class="star">${mark(g)}</div><div class="big">${ST[g.state].word.toUpperCase()}</div><div class="dt">${dmy(g.t).toUpperCase()}</div></div></div>` },
         { id: 'o3', name: 'Counter', kind: 'sticker', w: 210, h: 150, html: `
         <div class="ov o3" style="--c:${c}"><div class="lab">${ST[g.state].lab}</div><div class="num">${g.unlocked}<small>/${g.total}</small></div><div class="t" style="font-size:11px;-webkit-line-clamp:1">${esc(tidy(g.title))}</div></div>` },
     ].filter(Boolean);
