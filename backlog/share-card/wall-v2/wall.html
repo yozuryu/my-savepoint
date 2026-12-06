@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wall v2: three alternatives to the RA badge wall</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&display=swap">
+<style>
+/* ── Tokens and base classes copied from assets/share-cards.css (:host there = :root here) ── */
+:root {
+  --base: #080c14; --panel: #101724; --line: rgba(255,255,255,.12);
+  --ink: #fff; --ink2: #c6d4df; --ink3: #8f98a0;
+  --gold: #e5b143; --silver: #b8c4ce; --steam: #66c0f4; --ra: #e5b143; --xbox: #52b043; --hc: #ff6b6b;
+  --sans: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --disp: 'Oxanium', 'Segoe UI', system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: #05070b; font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: antialiased; }
+img { max-width: none; display: block; }
+.px { image-rendering: pixelated; }
+.num { font-family: var(--disp); font-weight: 700; font-variant-numeric: tabular-nums; line-height: .9; letter-spacing: -.01em; }
+.lab { font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .18em; }
+.c { color: var(--c); } .hc { color: #ff6b6b; }
+.card { position: relative; overflow: hidden; background: var(--base); color: var(--ink); --c: var(--steam); }
+.story { width: 1080px; height: 1920px; } .wide { width: 1200px; height: 630px; }
+.bg { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px); object-fit: cover; }
+.scrim { position: absolute; inset: 0; }
+.safe { position: absolute; left: 72px; right: 72px; top: 250px; bottom: 250px; display: flex; flex-direction: column; }
+.sp { flex: 1; }
+h1 { font-weight: 800; letter-spacing: -.02em; line-height: 1.02; text-wrap: balance; }
+.lab { font-size: 28px; }
+.id { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 600; white-space: nowrap; }
+.id .av { width: 56px; height: 56px; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); }
+.id i { width: 2px; height: 30px; background: currentColor; opacity: .3; }
+.id .mk { width: 38px; height: 38px; margin-right: -6px; }
+.id span { font-family: var(--disp); font-weight: 700; letter-spacing: .02em; }
+.bar { height: 12px; background: rgba(255,255,255,.16); border-radius: 6px; overflow: hidden; }
+.bar b { display: block; height: 100%; background: var(--c); border-radius: 6px; min-width: 12px; }
+.wide .lab { font-size: 18px; letter-spacing: .14em; line-height: 1.35; }
+.wide .id { font-size: 24px; gap: 12px; } .wide .id .av { width: 44px; height: 44px; } .wide .id .mk { width: 30px; height: 30px; margin-right: -4px; } .wide .id i { height: 24px; }
+
+/* ── Wall v2: shared pieces ── */
+.v .bg.blur { filter: blur(50px) brightness(.24) saturate(1.25); }
+.v .scrim { background: linear-gradient(rgba(8,12,20,.55), rgba(8,12,20,.15) 45%, rgba(8,12,20,.7)); }
+.story .safe { top: 262px; bottom: 250px; }                 /* Instagram's bars: content between y=262 and y=1670 */
+.wide .l { position: absolute; left: 40px; top: 40px; bottom: 40px; width: 412px; display: flex; flex-direction: column; }
+.wide .rt { position: absolute; left: 492px; right: 40px; top: 40px; bottom: 40px; display: flex; flex-direction: column; }   /* 668 × 550 */
+.v h1 { margin-top: 14px; }
+/* Badges only at whole multiples of their 64px */
+.x1 { width: 64px; height: 64px; } .x2 { width: 128px; height: 128px; } .x3 { width: 192px; height: 192px; } .x4 { width: 256px; height: 256px; }
+.v img.px { flex-shrink: 0; }
+.plus { display: grid; place-items: center; flex-shrink: 0; font-family: var(--disp); font-weight: 700; color: var(--ink2); background: rgba(255,255,255,.07); box-shadow: inset 0 0 0 2px var(--line); font-size: 22px; }
+.plus.x2 { font-size: 40px; } .plus.x3 { font-size: 56px; }
+.tot { display: flex; align-items: flex-end; gap: 28px; }
+.tot .num { font-size: 150px; color: var(--c); letter-spacing: -.03em; } .tot .num small { font-size: .46em; color: var(--ink2); letter-spacing: 0; margin-left: 4px; }
+.tot p { font-size: 30px; line-height: 1.4; color: var(--ink2); padding-bottom: 4px; } .tot p b { color: #fff; }
+.wide .tot { gap: 18px; } .wide .tot .num { font-size: 104px; } .wide .tot p { font-size: 20px; padding-bottom: 2px; white-space: nowrap; }
+/* The whole set as cells, one per achievement in set order: lit = earned, white edge = the win condition */
+.cells { display: grid; gap: 4px; margin-top: 26px; } .cells i { background: rgba(255,255,255,.15); aspect-ratio: 1; } .cells i.on { background: var(--c); }
+.cells i.w { box-shadow: inset 0 0 0 2px #fff; }
+.wide .cells { gap: 3px; margin-top: 18px; } .wide .cells i.w { box-shadow: inset 0 0 0 1.5px #fff; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; } .chips span { font-family: var(--disp); font-weight: 600; font-size: 24px; padding: 7px 14px 5px; border-radius: 6px; background: rgba(255,255,255,.09); color: var(--ink2); white-space: nowrap; }
+.chips span b { color: #fff; } .chips span.c { color: var(--c); background: color-mix(in srgb, var(--c) 16%, transparent); }
+.wide .chips { gap: 8px; } .wide .chips span { font-size: 17px; padding: 5px 10px 3px; border-radius: 4px; }
+.k { font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .16em; font-size: 24px; color: var(--c); }
+.wide .k { font-size: 16px; }
+.story .id { margin-top: 40px; } .wide .id { margin-top: 22px; }
+
+/* ── A · Case: the unlock worth showing, big; the rest of what you earned; the set as a meter ── */
+.va .sp0 { flex: .45; min-height: 40px; }
+.va .hero { display: flex; gap: 36px; align-items: center; padding: 28px; background: rgba(8,12,20,.55); box-shadow: inset 0 0 0 2px var(--line), inset 6px 0 0 var(--c); }
+.va .hero > div { min-width: 0; flex: 1; }
+.va .hero b.hn { display: block; font-size: 52px; font-weight: 800; letter-spacing: -.02em; line-height: 1.04; margin: 8px 0 10px; text-wrap: balance; }
+.va .hero p { font-size: 27px; line-height: 1.3; color: var(--ink2); margin-bottom: 18px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.va .strip { margin-top: 30px; display: flex; flex-direction: column; gap: 10px; }
+.va .strip .g { display: flex; flex-wrap: wrap; }
+.va.story .g.s3 { gap: 24px 56px; } .va.story .g.s2 { gap: 6px; } .va.story .g.s1 { gap: 3px; }
+.va.story .strip { width: 936px; }
+.va.wide .hero { margin-top: 0; gap: 22px; padding: 0; background: none; box-shadow: none; }
+.va.wide .hero b.hn { font-size: 32px; margin: 4px 0 6px; } .va.wide .hero p { font-size: 18px; margin-bottom: 10px; -webkit-line-clamp: 2; }
+.va.wide .strip { margin-top: 14px; gap: 7px; } .va.wide .g.s2 { gap: 7px; } .va.wide .g.s1 { gap: 3px; }
+.wide .rare { font-size: 19px; color: var(--ink2); line-height: 1.35; margin-top: 12px; } .wide .rare b { color: #fff; }
+
+/* ── B · Path: the progression achievements in order, as the road through the game ── */
+.vb .sub { font-size: 30px; color: var(--ink2); margin-top: 16px; } .vb .sub b { color: #fff; }
+.vb .sec { display: flex; align-items: flex-end; justify-content: space-between; margin-top: 40px; padding-bottom: 14px; border-bottom: 2px solid var(--line); }
+.vb .sec .num { font-size: 76px; color: var(--c); } .vb .sec .num small { font-size: .5em; color: var(--ink2); margin-left: 3px; }
+.vb .track { display: grid; margin-top: 30px; justify-content: start; }
+.vb .tb { position: relative; } .vb .tb img { width: 100%; height: 100%; }
+.vb .tb::before { content: ''; position: absolute; right: 100%; top: 50%; width: var(--g); height: 6px; margin-top: -3px; background: rgba(255,255,255,.16); }
+.vb .tb.on::before { background: var(--c); } .vb .tb.f::before { display: none; }
+.vb .tb.off img { opacity: .42; } .vb .tb.on { box-shadow: 0 0 0 3px var(--c); }
+.vb .tb.next { box-shadow: 0 0 0 3px #fff; } .vb .tb.next img { opacity: .8; }
+.vb .tb.win::after { content: 'END'; position: absolute; right: -8px; top: -12px; font-family: var(--disp); font-weight: 700; font-size: 20px; letter-spacing: .1em; padding: 4px 8px 2px; background: var(--c); color: #0b1118; }
+.vb .tb.win.off::after { background: #fff; }
+.vb .track.s1 .tb::before { height: 4px; margin-top: -2px; } .vb .track.s1 .tb.on, .vb .track.s1 .tb.next { box-shadow: 0 0 0 2px var(--c); } .vb .track.s1 .tb.next { box-shadow: 0 0 0 2px #fff; }
+.vb .track.s1 .tb.win::after { font-size: 13px; right: -6px; top: -9px; padding: 3px 5px 1px; }
+.vb .nx { display: flex; gap: 28px; align-items: center; margin-top: 34px; } .vb .nx > div { min-width: 0; flex: 1; }
+.vb .nx b.hn { display: block; font-size: 42px; font-weight: 800; letter-spacing: -.02em; line-height: 1.05; margin: 6px 0 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vb .nx p { font-size: 26px; line-height: 1.3; color: var(--ink2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.vb .nx img.lk { opacity: .8; box-shadow: 0 0 0 3px #fff; }
+.vb .tally { display: flex; gap: 28px; } .vb .tally > div { flex: 1; min-width: 0; }
+.vb .tally span { font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: 22px; color: var(--ink3); display: block; }
+.vb .tally .num { font-size: 52px; display: block; margin: 10px 0 12px; } .vb .tally .num small { font-size: .52em; color: var(--ink3); margin-left: 2px; }
+.vb .tally .bar { height: 8px; border-radius: 0; } .vb .tally .bar b { border-radius: 0; min-width: 0; }
+.vb.wide .track { margin-top: 0; } .vb.wide .rt.mid { justify-content: center; gap: 40px; } .vb.wide .rare { margin: 0 0 14px; } .vb.wide .nx { margin-top: 0; gap: 18px; } .vb.wide .nx b.hn { font-size: 28px; margin: 3px 0 4px; } .vb.wide .nx p { font-size: 18px; }
+.vb.wide .tot p { line-height: 1.25; } .vb.wide .tally { gap: 16px; margin-top: 18px; } .vb.wide .tally span { font-size: 14px; } .vb.wide .tally .num { font-size: 30px; margin: 6px 0 8px; } .vb.wide .tally .bar { height: 5px; }
+
+/* ── C · Logbook: the days you played it, each with what it unlocked ── */
+.vc .tot { margin-top: 34px; }
+.vc .log { margin-top: 44px; border-left: 4px solid rgba(255,255,255,.18); display: flex; flex-direction: column; }
+.vc .day { position: relative; display: flex; align-items: center; padding-left: 32px; }
+.vc .day::before { content: ''; position: absolute; left: -12px; top: 50%; width: 20px; height: 20px; margin-top: -10px; background: var(--c); box-shadow: 0 0 0 6px var(--base); }
+.vc .dt { width: 164px; flex-shrink: 0; } .vc .dt b { display: block; font-family: var(--disp); font-weight: 700; font-size: 40px; white-space: nowrap; } .vc .dt span { display: block; font-size: 24px; color: var(--ink2); margin-top: 2px; white-space: nowrap; }
+.vc .bs { display: flex; flex: 1; min-width: 0; align-items: center; }
+.vc .tx { min-width: 0; flex: 1; margin-left: 22px; } .vc .tx b { display: block; font-size: 30px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vc .tx span { font-size: 23px; line-height: 1.25; color: var(--ink2); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 3px; }
+.vc .log.big { gap: 40px; } .vc .log.big .bs { gap: 24px; } .vc .log.big .tx { margin-left: 4px; }
+.vc .log.sm { gap: 30px; } .vc .log.sm .bs { gap: 7px; } .vc .log.sm .dt { width: 200px; } .vc .log.sm .dt span, .vc.wide .dt span { display: inline; } .vc .log.sm .dt span + span::before, .vc.wide .dt span + span::before { content: ' · '; } .vc .log.sm .dt b { font-size: 32px; } .vc .log.sm .dt span { font-size: 20px; }
+.vc .log.sm .tx { margin-left: 12px; } .vc .log.sm .tx b { font-size: 26px; } .vc .log.sm .tx span { font-size: 20px; -webkit-line-clamp: 1; }
+.vc .day.old { height: 44px; } .vc .day.old::before { background: rgba(255,255,255,.4); } .vc .day.old p { font-size: 24px; color: var(--ink2); } .vc .day.old p b { color: #fff; }
+.vc.wide .log { margin-top: 0; border-left-width: 3px; gap: 18px; justify-content: center; flex: 1; border: 0; }
+.vc.wide .log::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: rgba(255,255,255,.18); } .vc.wide .rt { position: absolute; }
+.vc.wide .day { padding-left: 24px; } .vc.wide .day::before { left: -6px; width: 14px; height: 14px; margin-top: -7px; box-shadow: 0 0 0 4px var(--base); }
+.vc.wide .dt { width: 164px; } .vc.wide .dt b { font-size: 24px; } .vc.wide .dt span { font-size: 14px; }
+.vc.wide .bs { gap: 4px; } .vc.wide .tx { margin-left: 12px; } .vc.wide .tx b { font-size: 20px; } .vc.wide .tx span { font-size: 16px; -webkit-line-clamp: 1; }
+.vc.wide .day.old { height: 26px; } .vc.wide .day.old p { font-size: 17px; }
+.vc.wide .tot { margin-top: 0; }
+
+/* ── The sheet (no query) ── */
+.sheet { padding: 36px 40px 60px; width: 1960px; }
+.sheet > h2 { font: 700 34px var(--disp); margin-bottom: 6px; } .sheet > p { color: var(--ink2); font-size: 18px; margin-bottom: 8px; }
+.sheet h3 { font: 600 22px var(--disp); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 34px 0 14px; }
+.sheet .row { display: flex; gap: 20px; } .sheet .col { display: flex; flex-direction: column; gap: 6px; }
+.sheet .fr { position: relative; overflow: hidden; flex-shrink: 0; } .sheet .fr > .card { transform-origin: 0 0; position: absolute; left: 0; top: 0; }
+.sheet .cap { font: 600 14px var(--disp); letter-spacing: .1em; text-transform: uppercase; color: var(--ink3); margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="data.js"></script>
+<script>
+// ?d=a|b|c & g=<RA game id> & k=story|wide → one card at real size (for screenshots); no query → the sheet
+const RA = 'https://media.retroachievements.org', ASSETS = '../../../assets/';
+const ctx = { user: WALL.user, avatar: ASSETS + 'avatar.png', mark: ASSETS + 'favicon.svg' };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const tidy = s => String(s ?? '').replace(/~[^~]+~\s*/g, '').replace(/[®™]/g, '').trim();
+const hm = m => { m = Math.round(m); const h = Math.floor(m / 60), r = m % 60; return h ? (r ? `${h}h ${r}m` : `${h}h`) : `${r}m`; };
+const dm = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' });
+const dmy = t => new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+const rr = r => r == null ? null : r < 1 ? r.toFixed(1) : String(Math.round(r * 10) / 10);
+const toMs = s => s ? Date.parse(s.includes('T') ? s : s.replace(' ', 'T') + 'Z') : 0;
+const ident = () => `<div class="id"><img class="av" src="${ctx.avatar}" alt=""><b>${esc(ctx.user)}</b><i></i><img class="mk" src="${ctx.mark}" alt=""><span>Savepoint</span></div>`;
+
+// The model of assets/share.js loadGame() (RA branch), plus two cheap extras marked NEW
+function model(id) {
+    const d = WALL.games[id], aw = t => WALL.awards.find(a => String(a.awardData) === String(id) && a.awardType === t);
+    const players = d.numDistinctPlayersCasual || 0;
+    const achs = Object.values(d.achievements ?? {}).sort((a, b) => (a.displayOrder ?? 0) - (b.displayOrder ?? 0)).map(a => ({
+        key: String(a.id), n: a.title, d: a.description, img: `${RA}/Badge/${a.badgeName}.png`, lock: `${RA}/Badge/${a.badgeName}_lock.png`,
+        on: !!a.dateEarned, t: toMs(a.dateEarned), r: players ? Math.min(100, 100 * a.numAwarded / players) : null, v: a.points || 0, px: true, type: a.type,
+        hcOn: !!a.dateEarnedHardcore }));
+    const mast = aw('Mastery/Completion'), beat = aw('Game Beaten');
+    const g = { p: 'ra', id, title: d.title, plat: d.consoleName, achs, minutes: Math.round((d.userTotalPlaytime || 0) / 60),
+        points: achs.reduce((n, a) => n + (a.on ? a.v : 0), 0),
+        art: { hero: RA + (d.imageIngame || d.imageTitle || d.imageIcon), icon: RA + d.imageIcon, px: true },
+        state: mast ? 'mastered' : beat ? 'beaten' : 'progress', hc: (mast ?? beat)?.awardDataExtra === 1, t: toMs((mast ?? beat)?.awardedAt) };
+    if (beat && !mast) g.endName = beat.winCondition?.name;
+    g.total = achs.length; g.unlocked = achs.filter(a => a.on).length;
+    g.unl = achs.filter(a => a.on && a.t).sort((a, b) => a.t - b.t);
+    g.latest = g.unl.at(-1) ?? null; g.first = g.unl[0] ?? null;
+    g.rare = g.unl.filter(a => a.r != null).sort((a, b) => a.r - b.r)[0] ?? null;
+    if (g.state !== 'progress') {
+        g.end = (g.endName && g.unl.find(a => a.n === g.endName)) || g.latest || achs[0];
+        if (!g.t) g.t = g.end?.t || Date.now();
+        if (g.state !== 'beaten' && g.latest) g.t = Math.max(g.t, g.latest.t);
+        g.days = g.first ? Math.max(0, Math.round((g.t - g.first.t) / 864e5)) : null;
+    }
+    g.pointsTotal = achs.reduce((n, a) => n + a.v, 0);                                  // NEW: one reduce
+    if (!g.hc) g.hc = g.unlocked > 0 && achs.every(a => !a.on || a.hcOn);                // NEW: hardcore before any award (dateEarnedHardcore)
+    return g;
+}
+const ST = { progress: { lab: 'In progress', c: 'var(--ra)' }, beaten: { lab: 'Beaten', c: 'var(--silver)' }, mastered: { lab: '★ Mastered', c: 'var(--gold)' } };
+const lab = g => `${ST[g.state].lab} · ${esc(g.plat)}${g.hc ? ' · <span class="hc">Hardcore</span>' : ''}`;
+const head = (g, fitS, fitW, wide) => `<div class="lab c">${lab(g)}</div><h1 data-fit="${wide ? fitW : fitS}">${esc(tidy(g.title))}</h1>`;
+const b = (a, x, on = true) => `<img class="px x${x}" src="${on ? a.img : a.lock}" alt="">`;
+const TYPE = { progression: 'Progression', win_condition: 'Win condition', missable: 'Missable' };
+const chips = a => `<div class="chips">${a.r != null ? `<span class="c"><b style="color:inherit">${rr(a.r)}%</b> of players</span>` : ''}<span><b>${a.v}</b> ${a.v === 1 ? 'point' : 'points'}</span>${TYPE[a.type] ? `<span>${TYPE[a.type]}</span>` : ''}</div>`;
+const facts = (g, days = true) => [`<b>${g.points}</b> of ${g.pointsTotal} points`, g.minutes ? `<b>${hm(g.minutes)}</b> played${days && g.state !== 'progress' && g.days != null ? ` · ${g.days} days` : ''}` : ''].filter(Boolean).join('<br>');
+const tot = (g, days) => `<div class="tot"><div class="num">${g.unlocked}<small>/${g.total}</small></div><p>${facts(g, days)}</p></div>`;
+// The set as cells: as few rows as keep a cell at least `min` px, in a box W px wide
+function cells(g, W, gap, min, max) {
+    const n = g.achs.length; let per = n, size = 0;
+    for (let r = 1; r <= 8; r++) { per = Math.ceil(n / r); size = Math.floor((W + gap) / per) - gap; if (size >= min) break; }
+    size = Math.max(3, Math.min(max, size));
+    return `<div class="cells" style="grid-template-columns:repeat(${per},${size}px)">${g.achs.map(a => `<i class="${a.on ? 'on' : ''}${a.type === 'win_condition' ? ' w' : ''}"></i>`).join('')}</div>`;
+}
+const bgs = g => `<img class="bg blur px" src="${g.art.hero}" alt=""><div class="scrim"></div>`;
+
+// ── A · Case ──
+// Rows of badges at whole multiples: the first layout that holds them all, newest (biggest) first; past the last one a +N tile
+const PACK = { story: { per: { 3: 4, 2: 7, 1: 14 }, sets: [[[3, 2]], [[3, 1], [2, 1]], [[2, 3]], [[2, 2], [1, 2]], [[2, 1], [1, 4]], [[1, 6]]] },
+               wide:  { per: { 2: 5, 1: 10 },       sets: [[[2, 2]], [[2, 1], [1, 3]], [[1, 5]]] },
+               wall:  { per: { 1: 10 },             sets: [[[1, 8]]] } };
+function strip(list, kind) {
+    const P = PACK[kind], cap = s => s.reduce((n, [x, rows]) => n + P.per[x] * rows, 0);
+    const set = P.sets.find(s => cap(s) >= list.length) ?? P.sets.at(-1), room = cap(set), over = list.length > room ? list.length - (room - 1) : 0;
+    let i = 0, left = over ? room - 1 : list.length, html = '';
+    set.forEach(([x, rows], gi) => { const take = Math.min(left, P.per[x] * rows - (over && gi === set.length - 1 ? 1 : 0)); if (take <= 0 && !(over && gi === set.length - 1)) return;
+        html += `<div class="g s${x}">${list.slice(i, i + take).map(a => b(a, x)).join('')}${over && gi === set.length - 1 ? `<div class="plus x${x}">+${over}</div>` : ''}</div>`; i += take; left -= take; });
+    return `<div class="strip">${html}</div>`;
+}
+function heroOf(g) {
+    if (g.state === 'beaten') return [g.end, `The ending · ${dm(g.end.t)}`];
+    if (g.state === 'mastered') return [g.rare ?? g.end, 'Rarest of the set'];
+    return [g.rare ?? g.latest, g.rare ? 'Rarest so far' : 'Latest unlock'];
+}
+function caseCard(g, wide) {
+    const [h, word] = heroOf(g), rest = g.unl.filter(a => a !== h).reverse();
+    const hero = h ? `<div class="hero">${b(h, wide ? 3 : 4)}<div><div class="k">${word}</div><b class="hn" data-fit="${wide ? '32,22,2' : '52,36,2'}">${esc(h.n)}</b><p>${esc(h.d)}</p>${chips(h)}</div></div>` : '';
+    if (!wide) return `<div class="card story v va" style="--c:${ST[g.state].c}">${bgs(g)}<div class="safe">${head(g, '76,44,3,236')}<div class="sp0"></div>
+        ${hero}${strip(rest, 'story')}<div class="sp"></div>${tot(g)}${cells(g, 936, 4, 14, 28)}${ident()}</div></div>`;
+    const big = rest.length > 50;      // a big set: every badge at 1×, the hero as a line on the left
+    return `<div class="card wide v va" style="--c:${ST[g.state].c}">${bgs(g)}<div class="l">${head(g, 0, '44,28,3,140', 1)}<div class="sp"></div>${tot(g, false)}
+        ${big && h ? `<p class="rare"><span class="k">${word}</span><br><b>${esc(h.n)}</b>${h.r != null ? ` · ${rr(h.r)}% of players` : ''}</p>` : ''}${cells(g, 412, 3, 8, 14)}${ident()}</div>
+        <div class="rt">${big ? strip([...g.unl].reverse(), 'wall') : hero + strip(rest, 'wide')}</div></div>`;
+}
+
+// ── B · Path ──
+function pathCard(g, wide) {
+    const typed = g.achs.some(a => a.type === 'progression' || a.type === 'win_condition');
+    // A set with no types marked: the whole set in its own order is the path
+    const path = typed ? [...g.achs.filter(a => a.type === 'progression'), ...g.achs.filter(a => a.type === 'win_condition')] : g.achs;
+    const done = path.filter(a => a.on).length, next = path.find(a => !a.on);
+    const L = wide ? (path.length <= 20 ? [2, 5, 7, 7] : path.length <= 32 ? [1, 8, 22, 32] : [1, 10, 3, 3]) : (path.length <= 8 ? [3, 4, 56, 44] : path.length <= 24 ? [2, 6, 32, 24] : path.length <= 60 ? [1, 12, 15, 16] : [1, 14, 3, 3]);
+    const [x, cols, gap, rgap] = L, room = cols * (wide ? (x === 2 ? 4 : path.length <= 32 ? 4 : 5) : (x === 3 ? 2 : x === 2 ? 4 : path.length <= 60 ? 5 : 8));
+    // Too long: keep the stretch around where you are, and always the ending
+    let show = path; if (path.length > room) { const at = Math.max(0, Math.min(path.length - room, done - Math.floor(room / 2))); show = [...path.slice(at, at + room - 1), path.at(-1)]; }
+    const track = `<div class="track s${x}" style="grid-template-columns:repeat(${cols},${x * 64}px);gap:${rgap}px ${gap}px;--g:${gap}px">${show.map((a, i) =>
+        `<div class="tb x${x} ${a.on ? 'on' : a === next ? 'next' : 'off'}${a.type === 'win_condition' ? ' win' : ''}${i % cols === 0 ? ' f' : ''}"><img class="px" src="${a.on ? a.img : a.lock}" alt=""></div>`).join('')}</div>`;
+    const e = g.state === 'progress' ? next : g.end, left = wide && x === 2 && show.length > 15;
+    const nk = !e ? '' : g.state === 'progress' ? 'Next on the path' : `${g.state === 'beaten' ? 'The ending' : 'The last one'} · ${dmy(e.t)}`, nx = !e ? '' : `<div class="nx">${e.on ? b(e, 2) : `<img class="px x2 lk" src="${e.lock}" alt="">`}<div><div class="k">${nk}</div><b class="hn">${esc(e.n)}</b><p>${esc(e.d)}</p></div></div>`;
+    const cnt = f => { const l = g.achs.filter(f); return [l.filter(a => a.on).length, l.length]; };
+    const T = [[typed ? 'Story' : 'Set', [done, path.length]], ['Missable', cnt(a => a.type === 'missable')], ['Other', typed ? cnt(a => !a.type) : [0, 0]], ['Points', [g.points, g.pointsTotal]]].filter(t => t[1][1]);
+    const tally = l => `<div class="tally">${l.map(([n, [a, t]]) => `<div><span>${n}</span><b class="num${a >= t ? ' c' : ''}">${a}<small>/${t}</small></b><div class="bar"><b style="width:${100 * a / t}%"></b></div></div>`).join('')}</div>`;
+    const sub = `<b>${g.unlocked}</b> of ${g.total} achievements${g.minutes ? ` · <b>${hm(g.minutes)}</b> played` : ''}`;
+    if (!wide) return `<div class="card story v vb" style="--c:${ST[g.state].c}">${bgs(g)}<div class="safe">${head(g, '76,44,2,160')}<p class="sub">${sub}</p>
+        <div class="sec"><span class="lab">${typed ? 'The story' : 'The set'}</span><span class="num">${done}<small>/${path.length}</small></span></div>${track}${nx}<div class="sp"></div>${tally(T)}${ident()}</div></div>`;
+    return `<div class="card wide v vb" style="--c:${ST[g.state].c}">${bgs(g)}<div class="l">${head(g, 0, '44,28,3,140', 1)}<div class="sp"></div>${left && e ? `<p class="rare"><span class="k">${nk}</span><br><b>${esc(e.n)}</b></p>` : ''}
+        <div class="tot"><div class="num">${done}<small>/${path.length}</small></div><p><b>${typed ? 'story steps' : 'achievements'}</b><br>${g.minutes ? `${hm(g.minutes)} played` : ''}</p></div>${tally(T.slice(1))}${ident()}</div>
+        <div class="rt${x === 1 ? ' mid' : ''}">${track}${left ? '' : (x === 1 ? '' : '<div class="sp"></div>') + nx}</div></div>`;
+}
+
+// ── C · Logbook ──
+function logCard(g, wide) {
+    const key = t => { const d = new Date(t); return d.getFullYear() * 1e4 + d.getMonth() * 100 + d.getDate(); };
+    const days = []; for (const a of g.unl) { const k = key(a.t); if (days.at(-1)?.k !== k) days.push({ k, t: a.t, l: [] }); days.at(-1).l.push(a); }
+    days.reverse();
+    const big = !wide && days.length <= 5, rows = wide ? 6 : big ? 5 : 9, per = wide ? 7 : big ? 5 : 10, x = big ? 2 : 1, textUpTo = wide ? 3 : big ? 2 : 5;
+    const fold = days.length > rows, shown = days.slice(0, fold ? rows - 1 : rows), old = days.slice(shown.length);
+    const day = d => { const l = [...d.l].sort((a, b2) => (a.r ?? 100) - (b2.r ?? 100)), over = l.length > per ? l.length - (per - 1) : 0, top = l[0];   // rarest first
+        return `<div class="day"><div class="dt"><b>${dm(d.t)}</b><span>${l.length} ${l.length === 1 ? 'unlock' : 'unlocks'}</span><span>${(v => v + (v === 1 ? ' point' : ' points'))(l.reduce((n, a) => n + a.v, 0))}</span></div>
+          <div class="bs">${l.slice(0, over ? per - 1 : per).map(a => b(a, x)).join('')}${over ? `<div class="plus x${x}">+${over}</div>` : ''}${l.length <= textUpTo ? `<div class="tx"><b>${esc(top.n)}</b><span>${l.length > 1 ? `and ${l.length - 1} more · ` : ''}${esc(top.d)}</span></div>` : ''}</div></div>`; };
+    const log = `<div class="log ${big ? 'big' : 'sm'}">${shown.map(day).join('')}${old.length ? `<div class="day old"><p><b>${old.reduce((n, d) => n + d.l.length, 0)} more</b> on ${old.length} earlier days, from ${dmy(g.first.t)}</p></div>` : ''}</div>`;
+    const t2 = `<div class="tot"><div class="num">${g.unlocked}<small>/${g.total}</small></div><p><b>${days.length}</b> ${days.length === 1 ? 'day' : 'days'} with an unlock<br>${facts(g, false).split('<br>').join(' · ')}</p></div>`;
+    if (!wide) return `<div class="card story v vc" style="--c:${ST[g.state].c}">${bgs(g)}<div class="safe">${head(g, '76,44,2,160')}${t2}${cells(g, 936, 4, 14, 28)}${log}<div class="sp"></div>${ident()}</div></div>`;
+    return `<div class="card wide v vc" style="--c:${ST[g.state].c}">${bgs(g)}<div class="l">${head(g, 0, '44,28,3,140', 1)}<div class="sp"></div>
+        <div class="tot"><div class="num">${g.unlocked}<small>/${g.total}</small></div><p><b>${days.length}</b> ${days.length === 1 ? 'day' : 'days'}<br><b>${g.points}</b> points</p></div>${cells(g, 412, 3, 8, 14)}${ident()}</div>
+        <div class="rt">${log}</div></div>`;
+}
+
+const D = { a: ['Case', caseCard], b: ['Path', pathCard], c: ['Logbook', logCard] };
+// data-fit="max,min,lines[,maxHeight]": shrink from max until it fits (the fitter of assets/share-cards.js)
+function fit(root) {
+    root.querySelectorAll('[data-fit]').forEach(el => { const [max, min, lines, maxH = Infinity] = el.dataset.fit.split(',').map(Number); let s = max; el.style.fontSize = s + 'px';
+        const z = el.offsetWidth ? el.getBoundingClientRect().width / el.offsetWidth : 1;
+        const over = () => { const h = el.getBoundingClientRect().height / z; return h > parseFloat(getComputedStyle(el).lineHeight) * lines + 2 || h > maxH || el.scrollWidth > el.clientWidth + 1; };
+        while (over() && s > min) { s -= 2; el.style.fontSize = s + 'px'; } });
+}
+const q = new URLSearchParams(location.search), root = document.getElementById('root');
+if (q.get('d')) {
+    root.innerHTML = D[q.get('d')][1](model(q.get('g') || 16244), q.get('k') === 'wide');
+} else {
+    const S = .4, fr = (html, w, h, cap) => `<div><div class="cap">${cap}</div><div class="fr" style="width:${w * S}px;height:${h * S}px">${html.replace('class="card', `style-s="" class="card`)}</div></div>`;
+    root.className = 'sheet';
+    root.innerHTML = `<h2>Wall v2</h2><p>Three alternatives to the RA badge wall (S6 / W3), real data. A · Case, B · Path, C · Logbook. One card: ?d=a|b|c&amp;g=&lt;id&gt;&amp;k=story|wide</p>` +
+        Object.keys(WALL.games).map(id => { const g = model(id);
+            return `<h3>${esc(g.title)} · ${g.unlocked}/${g.total} · ${g.state}</h3><div class="row">${Object.entries(D).map(([k, [n, f]]) => fr(f(g, false), 1080, 1920, `${k.toUpperCase()} · ${n}`)).join('')}
+              <div class="col">${Object.entries(D).map(([k, [n, f]]) => fr(f(g, true), 1200, 630, `${k.toUpperCase()} · ${n} · wide`)).join('')}</div></div>`; }).join('');
+    root.querySelectorAll('.fr > .card').forEach(c => { c.style.transform = `scale(${S})`; });
+}
+(document.fonts?.ready ?? Promise.resolve()).then(() => fit(root));
+</script>
+</body>
+</html>

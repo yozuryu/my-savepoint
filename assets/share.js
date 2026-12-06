@@ -24,7 +24,7 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '
 // ── The game, in one shape for the three platforms ──────────────────────────
 // Art: hero = wide picture behind things (RA: the in-game screenshot, drawn pixelated: SteamGridDB picks
 // can't be exported, the host sends no CORS header), cover = portrait (Steam library, Xbox poster), icon.
-async function loadGame(p, id) {
+export async function loadGame(p, id) {
     const d = await getJson(`data/${p}/games/${id}.json`);
     if (!d) return null;
     let g;
@@ -35,7 +35,7 @@ async function loadGame(p, id) {
         const img = x => x && !/\/00000[12]\.png$/.test(x) ? RA + x : null;
         const achs = Object.values(d.achievements ?? {}).sort((a, b) => (a.displayOrder ?? 0) - (b.displayOrder ?? 0)).map(a => ({
             key: String(a.id), n: a.title, d: a.description, img: `${RA}/Badge/${a.badgeName}.png`, lock: `${RA}/Badge/${a.badgeName}_lock.png`,
-            on: !!a.dateEarned, t: toMs(a.dateEarned), r: players ? Math.min(100, 100 * a.numAwarded / players) : null, v: a.points || 0, px: true, type: a.type }));
+            on: !!a.dateEarned, t: toMs(a.dateEarned), r: players ? Math.min(100, 100 * a.numAwarded / players) : null, v: a.points || 0, px: true, type: a.type, hcOn: !!a.dateEarnedHardcore }));
         const mast = aw('Mastery/Completion'), beat = aw('Game Beaten');
         g = { p, id, title: d.title, plat: d.consoleName, achs,
             minutes: Math.round((d.userTotalPlaytime || 0) / 60),
@@ -61,6 +61,9 @@ async function loadGame(p, id) {
         if (beat && !done) g.endName = beat.winConditionName;
     }
     g.total ??= g.achs.length; g.unlocked ??= g.achs.filter(a => a.on).length;
+    g.pointsTotal = g.achs.reduce((n, a) => n + a.v, 0);
+    // RA hardcore before any award: every earned achievement earned in hardcore
+    if (p === 'ra' && !g.hc) g.hc = g.unlocked > 0 && g.achs.every(a => !a.on || a.hcOn);
     g.unl = g.achs.filter(a => a.on && a.t).sort((a, b) => a.t - b.t);
     g.latest = g.unl.at(-1) ?? null; g.first = g.unl[0] ?? null;
     g.rare = g.unl.filter(a => a.r != null).sort((a, b) => a.r - b.r)[0] ?? null;

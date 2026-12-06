@@ -38,7 +38,8 @@ const lab = g => `${ST[g.state].lab} · ${esc(g.plat)}${g.hc ? ' · <span class=
 const fact2 = g => g.minutes ? `<b>${hm(g.minutes)}</b> played` : g.gsTotal ? `<b>${g.gs.toLocaleString('en')}</b> of ${g.gsTotal.toLocaleString('en')} G` : '';
 const px = g => g.art.px ? 'px' : '';
 const bgBlur = g => im(g.art.hero, `bg blur ${px(g)}`);
-const coverOrIcon = g => g.art.cover ? im(g.art.cover) : im(g.art.icon, g.p === 'ra' ? 'px' : '');
+// The icon is square: .sq keeps it uncropped where the slot is a poster's shape
+const coverOrIcon = g => g.art.cover ? im(g.art.cover) : im(g.art.icon, g.p === 'ra' ? 'px sq' : 'sq');
 const badge = a => im(a.img, a.px ? 'px' : '');
 const took = d => d < 60 ? [d, d === 1 ? 'day' : 'days'] : d < 730 ? [Math.round(d / 30.4), 'months'] : [Math.round(d / 365), 'years'];
 
@@ -57,7 +58,7 @@ const progress = (g, ctx) => {
           <div class="safe ctr"><div class="lab c">In progress · ${esc(g.plat)}</div><div class="ring" style="--p:${W};--t:22px">${coverOrIcon(g)}</div>
             <div class="num chip">${P}%</div><h1 data-fit="86,52,2">${esc(tidy(g.title))}</h1><p>${g.unlocked} of ${g.total} achievements${g.minutes ? ` · ${hm(g.minutes)} played` : ''}</p>
             ${L ? `<div class="unl">${badge(L)}<div><span>Latest unlock · ${dm(L.t)}</span><b>${esc(L.n)}</b></div></div>` : ''}<div class="sp"></div>${ident(ctx)}</div></div>` });
-    if (g.p === 'ra') list.push(wallStory(g, ctx));
+    list.push(...raStories(g, ctx));
     list.push({ id: 'p2', name: 'Bento', kind: 'post', html: `
         <div class="card post p2" style="--c:${c}"><div class="bento">
           <div class="a">${im(g.art.hero, px(g))}<div class="lab c">In progress · ${esc(g.plat)}</div><h1 data-fit="64,40,2">${esc(tidy(g.title))}</h1></div>
@@ -70,24 +71,78 @@ const progress = (g, ctx) => {
           <div class="safe"><div class="lab c">In progress · ${esc(g.plat)}</div><h1 data-fit="68,40,2">${esc(tidy(g.title))}</h1><div class="sp"></div>
             <div class="row"><div class="num">${P}<small>%</small></div><p><b>${g.unlocked} of ${g.total}</b> achievements<br>${fact2(g)}</p></div>
             <div class="bar"><b style="width:${W}%"></b></div>${ident(ctx)}</div></div>` });
-    if (g.p === 'ra') list.push(wallWide(g, ctx));
+    list.push(...raWides(g, ctx));
     list.push({ id: 'o1', name: 'Ring', kind: 'sticker', w: 200, h: 200, html: `
         <div class="ov o1" style="--c:${c}"><div class="ring" style="--p:${W}">${coverOrIcon(g)}</div><div class="t">${esc(tidy(g.title))}</div><p>${P}%<span>${g.unlocked} of ${g.total}</span></p></div>` });
     list.push({ id: 'o6', name: 'Meter', kind: 'sticker', w: 320, h: 160, html: `
         <div class="ov o6" style="--c:${c}"><div class="hd">${coverOrIcon(g)}<div><div class="lab c">In progress · ${esc(g.plat)}</div><div class="t" style="font-size:16px;margin-top:3px">${esc(tidy(g.title))}</div></div></div>
           ${segs(24, Math.round(24 * g.unlocked / Math.max(1, g.total)))}<div class="ft"><b>${P}%</b><span>${g.unlocked} of ${g.total}${g.minutes ? ` · ${hm(g.minutes)}` : g.gsTotal ? ` · ${g.gs} G` : ''}</span></div></div>` });
-    return list;
+    return list.filter(Boolean);
 };
 
-// RA only: every badge of the set, locked ones grey (S6 at 2×, W3 at native 64px)
-const wallLab = g => TOP.has(g.state) ? `★ Mastered${g.hc ? ' · hardcore' : ''}` : g.state === 'beaten' ? 'Beaten' : `In progress · ${esc(g.plat)}`;
-const wallStory = (g, ctx) => ({ id: 's6', name: 'Wall', kind: 'story', html: `
-    <div class="card story s6" style="--c:${col(g)}"><div class="wall">${g.achs.slice(0, 72).map(a => im(a.on ? a.img : a.lock, 'px')).join('')}</div><div class="scrim"></div>
-      <div class="top"><div class="lab c">${wallLab(g)}</div><div class="hrow"><div><h1 data-fit="80,44,1">${esc(tidy(g.title))}</h1>${ident(ctx)}</div><div class="num c">${g.unlocked}/${g.total}</div></div></div></div>` });
-const wallWide = (g, ctx) => ({ id: 'w3', name: 'Wall', kind: 'wide', html: `
-    <div class="card wide w3" style="--c:${col(g)}"><div class="wall">${g.achs.slice(0, 80).map(a => im(a.on ? a.img : a.lock, 'px')).join('')}</div>
-      <div class="safe"><div class="lab c">${wallLab(g)}</div><h1 data-fit="56,36,2">${esc(tidy(g.title))}</h1><div class="sp"></div>
-        <div class="num big" style="color:${col(g)}">${g.unlocked}/${g.total}</div><p>${g.points ? `<b>${g.points}</b> points · ` : ''}${g.minutes ? `<b>${hm(g.minutes)}</b> played` : ''}<br>${esc(g.plat)}${g.days != null && g.state !== 'progress' ? ` · ${g.days} days` : ''}</p>${ident(ctx)}</div></div>` });
+// RA only (backlog/share-card/wall-v2, Fable): Showcase replaced the old Wall of every badge, locked ones grey.
+// Showcase: one unlock big (rarest so far / the ending / rarest of the set), the rest of what you earned at whole
+// multiples of the 64px badge, the set as a meter. Path: the progression achievements in order up to the win
+// condition, only for sets that mark them. Classes live under .v / .va / .vb (share-cards.css, last block).
+const bx = (a, x, on = true) => `<img class="px x${x}" src="${esc(on ? a.img : a.lock)}" alt="">`;
+const TYPE = { progression: 'Progression', win_condition: 'Win condition', missable: 'Missable' };
+const vchips = a => `<div class="chips">${a.r != null ? `<span class="c"><b style="color:inherit">${rr(a.r)}%</b> of players</span>` : ''}<span><b>${a.v}</b> ${a.v === 1 ? 'point' : 'points'}</span>${TYPE[a.type] ? `<span>${TYPE[a.type]}</span>` : ''}</div>`;
+const vfacts = (g, days = true) => [`<b>${g.points}</b> of ${g.pointsTotal} points`, g.minutes ? `<b>${hm(g.minutes)}</b> played${days && g.state !== 'progress' && g.days != null ? ` · ${g.days} days` : ''}` : ''].filter(Boolean).join('<br>');
+const vtot = (g, days) => `<div class="vtot"><div class="num">${g.unlocked}<small>/${g.total}</small></div><p>${vfacts(g, days)}</p></div>`;
+const vhead = (g, fit) => `<div class="lab c">${lab(g)}</div><h1 data-fit="${fit}">${esc(tidy(g.title))}</h1>`;
+const vbg = g => `${bgBlur(g)}<div class="scrim"></div>`;
+// The set as cells, one per achievement in set order (lit = earned): as few rows as keep a cell at least `min` px
+const cells = (g, W, gap, min, max) => {
+    const n = g.achs.length; let per = n, size = 0;
+    for (let r = 1; r <= 8; r++) { per = Math.ceil(n / r); size = Math.floor((W + gap) / per) - gap; if (size >= min) break; }
+    size = Math.max(3, Math.min(max, size));
+    return `<div class="cells" style="grid-template-columns:repeat(${per},${size}px)">${g.achs.map(a => `<i${a.on ? ' class="on"' : ''}></i>`).join('')}</div>`;
+};
+// Earned badges, newest first, all at one size: the biggest that holds them; past the last row a +N tile
+const PACK = { story: [[3, 4, 2], [2, 7, 4], [1, 14, 7]], wide: [[2, 5, 2], [1, 10, 5]], wall: [[1, 10, 8]] };
+const strip = (list, kind) => {
+    if (!list.length) return '';
+    const [x, per, rows] = PACK[kind].find(([, p, r]) => p * r >= list.length) ?? PACK[kind].at(-1), room = per * rows;
+    const over = list.length > room ? list.length - (room - 1) : 0;
+    return `<div class="strip vg z${x}">${list.slice(0, over ? room - 1 : room).map(a => bx(a, x)).join('')}${over ? `<div class="plus x${x}">+${over}</div>` : ''}</div>`;
+};
+const heroOf = g => g.state === 'beaten' ? [g.end, `The ending · ${dm(g.end.t)}`]
+    : TOP.has(g.state) ? [g.rare ?? g.end, 'Rarest of the set'] : [g.rare ?? g.latest, g.rare ? 'Rarest so far' : 'Latest unlock'];
+const showcase = (g, ctx, wide) => {
+    const [h, word] = heroOf(g), rest = g.unl.filter(a => a !== h).reverse(), c = col(g);
+    const hero = h ? `<div class="vhero">${bx(h, wide ? 3 : 4)}<div><div class="k">${word}</div><b class="hn" data-fit="${wide ? '32,22,2' : '52,36,2'}">${esc(h.n)}</b>${h.d ? `<p>${esc(h.d)}</p>` : ''}${vchips(h)}</div></div>` : '';
+    if (!wide) return { id: 's6', name: 'Showcase', kind: 'story', html: `<div class="card story v va" style="--c:${c}">${vbg(g)}<div class="safe">${vhead(g, '76,44,3,236')}<div class="sp"></div>
+        ${hero}${strip(rest, 'story')}<div class="sp"></div>${vtot(g)}${cells(g, 936, 4, 14, 28)}${ident(ctx)}</div></div>` };
+    const big = rest.length > 50;      // a big set: every badge at 1×, the hero as a line on the left
+    return { id: 'w3', name: 'Showcase', kind: 'wide', html: `<div class="card wide v va" style="--c:${c}">${vbg(g)}<div class="vl">${vhead(g, '44,28,3,140')}<div class="sp"></div>${vtot(g, false)}
+        ${big && h ? `<p class="rare"><span class="k">${word}</span><br><b>${esc(h.n)}</b>${h.r != null ? ` · ${rr(h.r)}% of players` : ''}</p>` : ''}${cells(g, 412, 3, 8, 14)}${ident(ctx)}</div>
+        <div class="vr">${big ? strip([...g.unl].reverse(), 'wall') : hero + strip(rest, 'wide')}</div></div>` };
+};
+const path = (g, ctx, wide) => {
+    const steps = [...g.achs.filter(a => a.type === 'progression'), ...g.achs.filter(a => a.type === 'win_condition')];
+    if (steps.length < 3) return null;
+    const done = steps.filter(a => a.on).length, next = steps.find(a => !a.on), c = col(g);
+    const L = wide ? (steps.length <= 20 ? [2, 5, 7, 7] : steps.length <= 32 ? [1, 8, 22, 32] : [1, 10, 3, 3]) : (steps.length <= 8 ? [3, 4, 56, 44] : steps.length <= 24 ? [2, 6, 32, 24] : steps.length <= 60 ? [1, 12, 15, 16] : [1, 14, 3, 3]);
+    const [x, cols, gap, rgap] = L, room = cols * (wide ? (x === 2 ? 4 : steps.length <= 32 ? 4 : 5) : (x === 3 ? 2 : x === 2 ? 4 : steps.length <= 60 ? 5 : 8));
+    // Too long: the stretch around where you are, and always the ending
+    let show = steps; if (steps.length > room) { const at = Math.max(0, Math.min(steps.length - room, done - Math.floor(room / 2))); show = [...steps.slice(at, at + room - 1), steps.at(-1)]; }
+    const track = `<div class="track z${x}" style="grid-template-columns:repeat(${cols},${x * 64}px);gap:${rgap}px ${gap}px;--g:${gap}px">${show.map((a, i) =>
+        `<div class="tb x${x} ${a.on ? 'on' : a === next ? 'next' : 'off'}${a.type === 'win_condition' ? ' win' : ''}${i % cols === 0 ? ' f' : ''}"><img class="px" src="${esc(a.on ? a.img : a.lock)}" alt=""></div>`).join('')}</div>`;
+    const e = g.state === 'progress' ? next : g.end, left = wide && x === 2 && show.length > 15;
+    const nk = !e ? '' : g.state === 'progress' ? 'Next on the path' : `${kick(g)} · ${dmy(e.t)}`;
+    const nx = !e ? '' : `<div class="nx">${e.on ? bx(e, 2) : `<img class="px x2 lk" src="${esc(e.lock)}" alt="">`}<div><div class="k">${nk}</div><b class="hn">${esc(e.n)}</b>${e.d ? `<p>${esc(e.d)}</p>` : ''}</div></div>`;
+    const cnt = f => { const l = g.achs.filter(f); return [l.filter(a => a.on).length, l.length]; };
+    const T = [['Story', [done, steps.length]], ['Missable', cnt(a => a.type === 'missable')], ['Other', cnt(a => !a.type)], ['Points', [g.points, g.pointsTotal]]].filter(t => t[1][1]);
+    const tal = l => `<div class="vtal">${l.map(([n, [a, t]]) => `<div><span>${n}</span><b class="num${a >= t ? ' c' : ''}">${a}<small>/${t}</small></b><div class="bar"><b style="width:${100 * a / t}%"></b></div></div>`).join('')}</div>`;
+    const sub = `<b>${g.unlocked}</b> of ${g.total} achievements${g.minutes ? ` · <b>${hm(g.minutes)}</b> played` : ''}`;
+    if (!wide) return { id: 's17', name: 'Path', kind: 'story', html: `<div class="card story v vb" style="--c:${c}">${vbg(g)}<div class="safe">${vhead(g, '76,44,2,160')}<p class="vsub">${sub}</p>
+        <div class="sec"><span class="lab">The story</span><span class="num">${done}<small>/${steps.length}</small></span></div>${track}${nx}<div class="sp"></div>${tal(T)}${ident(ctx)}</div></div>` };
+    return { id: 'w16', name: 'Path', kind: 'wide', html: `<div class="card wide v vb" style="--c:${c}">${vbg(g)}<div class="vl">${vhead(g, '44,28,3,140')}<div class="sp"></div>${left && e ? `<p class="rare"><span class="k">${nk}</span><br><b>${esc(e.n)}</b></p>` : ''}
+        <div class="vtot"><div class="num">${done}<small>/${steps.length}</small></div><p><b>story steps</b><br>${g.minutes ? `${hm(g.minutes)} played` : ''}</p></div>${tal(T.slice(1))}${ident(ctx)}</div>
+        <div class="vr${x === 1 ? ' mid' : ''}">${track}${left ? '' : (x === 1 ? '' : '<div class="sp"></div>') + nx}</div></div>` };
+};
+const raStories = (g, ctx) => g.p === 'ra' ? [showcase(g, ctx, false), path(g, ctx, false)] : [];
+const raWides = (g, ctx) => g.p === 'ra' ? [showcase(g, ctx, true), path(g, ctx, true)] : [];
 
 // Finished: Ending (the unlock that ended it), Results (the run tallied), Diptych, and the older Plate / Cover story / Banner / Road
 const kick = g => g.state === 'beaten' ? 'The ending' : 'The last one';
@@ -135,6 +190,12 @@ const finished = (g, ctx) => {
     const top = TOP.has(g.state), c = col(g);
     const list = [
         { id: 's14', name: 'Ending', kind: 'story', html: ending(g, 'story', 's14', ctx) },
+        // Poster, finished: the cover full bleed (Steam, Xbox with a poster), in the tier's colour
+        g.art.cover && { id: 's1', name: 'Poster', kind: 'story', html: `
+        <div class="card story s1" style="--c:${c}">${im(g.art.cover, 'bg', 'left:0;top:0;width:100%;height:100%')}<div class="scrim"></div>
+          <div class="safe end"><div class="lab c">${lab(g)}</div><h1 data-fit="112,64,3">${esc(tidy(g.title))}</h1>
+            <div class="row"><div class="num">${pc(g.unlocked, g.total)}<small>%</small></div><p><b>${g.unlocked} of ${g.total}</b> achievements<br>${g.state === 'beaten' ? 'beaten' : ST[g.state].word.toLowerCase()} on ${dmy(g.t)}${g.minutes ? ` · ${hm(g.minutes)}` : ''}</p></div>
+            <div class="bar"><b style="width:${pw(g.unlocked, g.total)}%"></b></div>${ident(ctx)}</div></div>` },
         { id: 's15', name: 'Results', kind: 'story', html: results(g, 'story', 's15', 6, ctx) },
         { id: 's8', name: 'Diptych', kind: 'story', html: `
         <div class="card story s8" style="--c:${c}">${im(g.art.hero, `art ${px(g)}`)}
@@ -149,7 +210,7 @@ const finished = (g, ctx) => {
             <div class="tri"><div><b class="num gold">${g.unlocked}/${g.total}</b><span>achievements</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}<div><b class="num">${dm(g.t)}</b><span>${new Date(g.t).getFullYear()}</span></div></div>
             ${ident(ctx)}</div></div>` });
     if (top) list.push(road(g, ctx, false));
-    if (g.p === 'ra') list.push(wallStory(g, ctx));
+    list.push(...raStories(g, ctx));
     list.push(
         { id: 'p13', name: 'Ending', kind: 'post', html: ending(g, 'post', 'p13', ctx) },
         { id: 'p14', name: 'Results', kind: 'post', html: results(g, 'post', 'p14', 5, ctx) },
@@ -169,7 +230,7 @@ const finished = (g, ctx) => {
           <div class="safe end"><div class="lab c">${ST[g.state].lab} · ${esc(g.plat)}</div><h1 data-fit="64,40,2">${esc(tidy(g.title))}</h1>
             <div class="lines"><div><b class="num">${g.unlocked}/${g.total}</b><span>achievements</span></div>${g.minutes ? `<div><b class="num">${hm(g.minutes)}</b><span>played</span></div>` : ''}${g.rare?.r != null ? `<div><b class="num gold">${rr(g.rare.r)}%</b><span>rarest unlock</span></div>` : ''}</div>${ident(ctx)}</div></div>` });
     if (top) list.push(road(g, ctx, true));
-    if (g.p === 'ra') list.push(wallWide(g, ctx));
+    list.push(...raWides(g, ctx));
     list.push(
         { id: 'o4', name: 'Stamp', kind: 'sticker', w: 200, h: 200, html: `
         <div class="ov o4"${top ? '' : ' style="--gold:var(--silver)"'}><svg viewBox="0 0 200 200"><defs><path id="arc" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><text fill="${top ? '#e5b143' : '#b8c4ce'}" font-family="Oxanium, sans-serif" font-weight="700" font-size="12.5" letter-spacing="2.6"><textPath href="#arc">${esc(stampArc(g))}</textPath></text></svg>
@@ -345,7 +406,9 @@ export function designsFor(s, ctx) {
 
 // Shrinks a title until it fits its lines: data-fit="max,min,lines" (from cards.html)
 export function fit(root) {
-    root.querySelectorAll('[data-fit]').forEach(el => { const [max, min, lines] = el.dataset.fit.split(',').map(Number); let s = max; el.style.fontSize = s + 'px';
+    // data-fit="max,min,lines[,maxHeight]": shrink from max until it fits in that many lines (and that height, in px)
+    root.querySelectorAll('[data-fit]').forEach(el => { const [max, min, lines, maxH = Infinity] = el.dataset.fit.split(',').map(Number); let s = max; el.style.fontSize = s + 'px';
         const z = el.offsetWidth ? el.getBoundingClientRect().width / el.offsetWidth : 1;
-        while ((el.getBoundingClientRect().height / z > parseFloat(getComputedStyle(el).lineHeight) * lines + 2 || el.scrollWidth > el.clientWidth + 1) && s > min) { s -= 2; el.style.fontSize = s + 'px'; } });
+        const over = () => { const h = el.getBoundingClientRect().height / z; return h > parseFloat(getComputedStyle(el).lineHeight) * lines + 2 || h > maxH || el.scrollWidth > el.clientWidth + 1; };
+        while (over() && s > min) { s -= 2; el.style.fontSize = s + 'px'; } });
 }

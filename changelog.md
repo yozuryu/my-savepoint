@@ -35,6 +35,11 @@ Share cards for any game, unlock, Analytics period, your finished games and your
   A game on the Hidden list no longer shows in the profiles, Activity, Completions, Series or the hub, and its achievements, hours and completions leave every total. Idle and farm games are unchanged. Analytics still has Show hidden.
 - new: **Share cards** from every game sheet
   The round button beside ✕ opens the game as a picture to share or save: progress, beaten or mastered designs, or one of its unlocks with its rarity. Story, post and wide sizes, plus stickers.
+- new: **Showcase** and **Path** cards replace the RetroAchievements Wall
+  Showcase puts your rarest unlock (or the ending) up big with the rest of what you earned below, and the locked ones as a small meter instead of a wall of grey badges. Path draws the story achievements as a road to the ending, with the next step marked.
+- new: **Poster** card for finished Steam and Xbox games
+  The cover full size in gold for a perfect or completed game, silver for beaten, with the date you finished it.
+- fix: **Meter sticker** shows a square game icon whole instead of cropping it
 - improved: **Profile tab** shows the platform's logo and opens its menu in place
   On a profile page the bottom-nav tab shows the RetroAchievements, Steam or Xbox logo in the platform's colour, and a person icon elsewhere. A small caret marks it as a menu, turning over while it's open, and the platform list now rises from the tab itself instead of the middle of the bar.
 
