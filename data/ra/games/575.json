@@ -4,8 +4,8 @@
     "consoleId": 5,
     "consoleName": "Game Boy Advance",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 4653,
-    "numDistinctPlayersHardcore": 4653,
+    "numDistinctPlayersCasual": 4656,
+    "numDistinctPlayersHardcore": 4656,
     "numAchievements": 49,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -50,8 +50,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "144703",
-            "numAwarded": 3831,
-            "numAwardedHardcore": 2120,
+            "numAwarded": 3833,
+            "numAwardedHardcore": 2122,
             "displayOrder": 13
         },
         "8459": {
@@ -62,8 +62,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "144702",
-            "numAwarded": 3100,
-            "numAwardedHardcore": 1744,
+            "numAwarded": 3102,
+            "numAwardedHardcore": 1746,
             "displayOrder": 12
         },
         "8460": {
@@ -74,8 +74,8 @@
             "trueRatio": 11,
             "type": "missable",
             "badgeName": "144693",
-            "numAwarded": 3015,
-            "numAwardedHardcore": 1740,
+            "numAwarded": 3017,
+            "numAwardedHardcore": 1742,
             "displayOrder": 2
         },
         "8461": {
@@ -86,8 +86,8 @@
             "trueRatio": 10,
             "type": "progression",
             "badgeName": "144692",
-            "numAwarded": 3617,
-            "numAwardedHardcore": 2007,
+            "numAwarded": 3619,
+            "numAwardedHardcore": 2009,
             "displayOrder": 1
         },
         "8463": {
@@ -98,8 +98,8 @@
             "trueRatio": 12,
             "type": "progression",
             "badgeName": "144694",
-            "numAwarded": 2627,
-            "numAwardedHardcore": 1521,
+            "numAwarded": 2628,
+            "numAwardedHardcore": 1522,
             "displayOrder": 4
         },
         "8464": {
@@ -146,7 +146,7 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "144706",
-            "numAwarded": 1227,
+            "numAwarded": 1228,
             "numAwardedHardcore": 826,
             "displayOrder": 16
         },
@@ -167,7 +167,7 @@
             "title": "Explosive Disconnection",
             "description": "Discover the WWW's server address!",
             "points": 10,
-            "trueRatio": 22,
+            "trueRatio": 23,
             "type": "progression",
             "badgeName": "144699",
             "numAwarded": 867,
@@ -299,7 +299,7 @@
             "title": "Power Outrage",
             "description": "Defeat ElecManV3 with a Busting Lv. S rating",
             "points": 10,
-            "trueRatio": 36,
+            "trueRatio": 37,
             "type": null,
             "badgeName": "144731",
             "numAwarded": 377,
@@ -482,8 +482,8 @@
             "trueRatio": 9,
             "type": null,
             "badgeName": "144709",
-            "numAwarded": 1244,
-            "numAwardedHardcore": 805,
+            "numAwarded": 1245,
+            "numAwardedHardcore": 806,
             "displayOrder": 19
         },
         "8768": {
@@ -506,8 +506,8 @@
             "trueRatio": 11,
             "type": null,
             "badgeName": "144712",
-            "numAwarded": 812,
-            "numAwardedHardcore": 549,
+            "numAwarded": 813,
+            "numAwardedHardcore": 550,
             "displayOrder": 22
         },
         "8796": {
@@ -542,7 +542,7 @@
             "trueRatio": 9,
             "type": null,
             "badgeName": "144707",
-            "numAwarded": 1115,
+            "numAwarded": 1116,
             "numAwardedHardcore": 719,
             "displayOrder": 17
         },
@@ -590,8 +590,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "144720",
-            "numAwarded": 1589,
-            "numAwardedHardcore": 965,
+            "numAwarded": 1590,
+            "numAwardedHardcore": 966,
             "displayOrder": 30
         },
         "10117": {

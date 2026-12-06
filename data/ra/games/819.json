@@ -4,8 +4,8 @@
     "consoleId": 3,
     "consoleName": "SNES/Super Famicom",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 1996,
-    "numDistinctPlayersHardcore": 1996,
+    "numDistinctPlayersCasual": 1998,
+    "numDistinctPlayersHardcore": 1998,
     "numAchievements": 65,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -26,8 +26,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635182",
-            "numAwarded": 1868,
-            "numAwardedHardcore": 1331,
+            "numAwarded": 1870,
+            "numAwardedHardcore": 1332,
             "displayOrder": 1
         },
         "17850": {
@@ -38,8 +38,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635183",
-            "numAwarded": 1431,
-            "numAwardedHardcore": 1077,
+            "numAwarded": 1432,
+            "numAwardedHardcore": 1078,
             "displayOrder": 2
         },
         "17851": {
@@ -50,8 +50,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635184",
-            "numAwarded": 1430,
-            "numAwardedHardcore": 1077,
+            "numAwarded": 1431,
+            "numAwardedHardcore": 1078,
             "displayOrder": 3
         },
         "17891": {
@@ -62,8 +62,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635185",
-            "numAwarded": 1341,
-            "numAwardedHardcore": 1017,
+            "numAwarded": 1342,
+            "numAwardedHardcore": 1018,
             "displayOrder": 4
         },
         "17892": {
@@ -74,8 +74,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635186",
-            "numAwarded": 1281,
-            "numAwardedHardcore": 968,
+            "numAwarded": 1282,
+            "numAwardedHardcore": 969,
             "displayOrder": 5
         },
         "17893": {
@@ -86,8 +86,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635187",
-            "numAwarded": 1268,
-            "numAwardedHardcore": 964,
+            "numAwarded": 1269,
+            "numAwardedHardcore": 965,
             "displayOrder": 6
         },
         "17894": {
@@ -386,8 +386,8 @@
             "trueRatio": 41,
             "type": null,
             "badgeName": "635212",
-            "numAwarded": 201,
-            "numAwardedHardcore": 156,
+            "numAwarded": 202,
+            "numAwardedHardcore": 157,
             "displayOrder": 33
         },
         "17920": {
@@ -734,8 +734,8 @@
             "trueRatio": 35,
             "type": null,
             "badgeName": "635215",
-            "numAwarded": 244,
-            "numAwardedHardcore": 186,
+            "numAwarded": 245,
+            "numAwardedHardcore": 187,
             "displayOrder": 36
         },
         "17950": {

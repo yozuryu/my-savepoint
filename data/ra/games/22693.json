@@ -4,8 +4,8 @@
     "consoleId": 18,
     "consoleName": "Nintendo DS",
     "parentGameId": 39076,
-    "numDistinctPlayersCasual": 407,
-    "numDistinctPlayersHardcore": 407,
+    "numDistinctPlayersCasual": 406,
+    "numDistinctPlayersHardcore": 406,
     "numAchievements": 389,
     "numAwardedToUser": 32,
     "numAwardedToUserHardcore": 32,
@@ -38,8 +38,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331422",
-            "numAwarded": 401,
-            "numAwardedHardcore": 353,
+            "numAwarded": 400,
+            "numAwardedHardcore": 352,
             "displayOrder": 0,
             "dateEarned": "2026-05-10 15:30:16",
             "dateEarnedHardcore": "2026-05-10 15:30:16"
@@ -52,8 +52,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331423",
-            "numAwarded": 244,
-            "numAwardedHardcore": 224,
+            "numAwarded": 243,
+            "numAwardedHardcore": 223,
             "displayOrder": 0,
             "dateEarned": "2026-06-01 23:23:50",
             "dateEarnedHardcore": "2026-06-01 23:23:50"
@@ -78,8 +78,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331425",
-            "numAwarded": 294,
-            "numAwardedHardcore": 268,
+            "numAwarded": 293,
+            "numAwardedHardcore": 267,
             "displayOrder": 0,
             "dateEarned": "2026-05-12 00:41:54",
             "dateEarnedHardcore": "2026-05-12 00:41:54"
@@ -92,8 +92,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "331426",
-            "numAwarded": 168,
-            "numAwardedHardcore": 156,
+            "numAwarded": 170,
+            "numAwardedHardcore": 158,
             "displayOrder": 0,
             "dateEarned": "2026-06-21 02:56:20",
             "dateEarnedHardcore": "2026-06-21 02:56:20"
@@ -118,8 +118,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331428",
-            "numAwarded": 243,
-            "numAwardedHardcore": 220,
+            "numAwarded": 242,
+            "numAwardedHardcore": 219,
             "displayOrder": 0
         },
         "298771": {
@@ -142,8 +142,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331430",
-            "numAwarded": 272,
-            "numAwardedHardcore": 247,
+            "numAwarded": 271,
+            "numAwardedHardcore": 246,
             "displayOrder": 0,
             "dateEarned": "2026-05-10 15:51:34",
             "dateEarnedHardcore": "2026-05-10 15:51:34"
@@ -170,8 +170,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331432",
-            "numAwarded": 312,
-            "numAwardedHardcore": 281,
+            "numAwarded": 311,
+            "numAwardedHardcore": 280,
             "displayOrder": 0,
             "dateEarned": "2026-05-10 15:54:43",
             "dateEarnedHardcore": "2026-05-10 15:54:43"
@@ -198,8 +198,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331434",
-            "numAwarded": 281,
-            "numAwardedHardcore": 255,
+            "numAwarded": 280,
+            "numAwardedHardcore": 254,
             "displayOrder": 0,
             "dateEarned": "2026-05-12 00:41:18",
             "dateEarnedHardcore": "2026-05-12 00:41:18"
@@ -226,8 +226,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331436",
-            "numAwarded": 285,
-            "numAwardedHardcore": 261,
+            "numAwarded": 284,
+            "numAwardedHardcore": 260,
             "displayOrder": 0,
             "dateEarned": "2026-05-13 01:01:50",
             "dateEarnedHardcore": "2026-05-13 01:01:50"
@@ -296,8 +296,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331441",
-            "numAwarded": 289,
-            "numAwardedHardcore": 262,
+            "numAwarded": 288,
+            "numAwardedHardcore": 261,
             "displayOrder": 0,
             "dateEarned": "2026-05-29 01:19:39",
             "dateEarnedHardcore": "2026-05-29 01:19:39"
@@ -310,8 +310,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "331442",
-            "numAwarded": 150,
-            "numAwardedHardcore": 141,
+            "numAwarded": 151,
+            "numAwardedHardcore": 142,
             "displayOrder": 0
         },
         "298785": {
@@ -322,8 +322,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331443",
-            "numAwarded": 271,
-            "numAwardedHardcore": 248,
+            "numAwarded": 270,
+            "numAwardedHardcore": 247,
             "displayOrder": 0,
             "dateEarned": "2026-05-29 01:20:02",
             "dateEarnedHardcore": "2026-05-29 01:20:02"
@@ -336,8 +336,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "331444",
-            "numAwarded": 153,
-            "numAwardedHardcore": 143,
+            "numAwarded": 154,
+            "numAwardedHardcore": 144,
             "displayOrder": 0
         },
         "298787": {
@@ -360,8 +360,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331446",
-            "numAwarded": 244,
-            "numAwardedHardcore": 225,
+            "numAwarded": 243,
+            "numAwardedHardcore": 224,
             "displayOrder": 0,
             "dateEarned": "2026-05-29 01:16:05",
             "dateEarnedHardcore": "2026-05-29 01:16:05"
@@ -388,8 +388,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331448",
-            "numAwarded": 216,
-            "numAwardedHardcore": 202,
+            "numAwarded": 215,
+            "numAwardedHardcore": 201,
             "displayOrder": 0,
             "dateEarned": "2026-09-26 03:10:23",
             "dateEarnedHardcore": "2026-09-26 03:10:23"
@@ -402,8 +402,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331449",
-            "numAwarded": 247,
-            "numAwardedHardcore": 229,
+            "numAwarded": 246,
+            "numAwardedHardcore": 228,
             "displayOrder": 0,
             "dateEarned": "2026-06-02 01:07:34",
             "dateEarnedHardcore": "2026-06-02 01:07:34"
@@ -416,8 +416,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "331450",
-            "numAwarded": 156,
-            "numAwardedHardcore": 146,
+            "numAwarded": 157,
+            "numAwardedHardcore": 147,
             "displayOrder": 0,
             "dateEarned": "2026-10-08 01:27:54",
             "dateEarnedHardcore": "2026-10-08 01:27:54"
@@ -427,7 +427,7 @@
             "title": "Ampharos",
             "description": "Obtain Ampharos",
             "points": 3,
-            "trueRatio": 5,
+            "trueRatio": 6,
             "type": null,
             "badgeName": "331451",
             "numAwarded": 143,
@@ -442,8 +442,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331452",
-            "numAwarded": 220,
-            "numAwardedHardcore": 206,
+            "numAwarded": 219,
+            "numAwardedHardcore": 205,
             "displayOrder": 0,
             "dateEarned": "2026-06-13 14:26:21",
             "dateEarnedHardcore": "2026-06-13 14:26:21"
@@ -470,8 +470,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331454",
-            "numAwarded": 229,
-            "numAwardedHardcore": 213,
+            "numAwarded": 228,
+            "numAwardedHardcore": 212,
             "displayOrder": 0,
             "dateEarned": "2026-06-17 13:33:49",
             "dateEarnedHardcore": "2026-06-17 13:33:49"
@@ -481,7 +481,7 @@
             "title": "Haunter",
             "description": "Obtain Haunter",
             "points": 2,
-            "trueRatio": 3,
+            "trueRatio": 4,
             "type": null,
             "badgeName": "331455",
             "numAwarded": 143,
@@ -510,8 +510,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331457",
-            "numAwarded": 234,
-            "numAwardedHardcore": 214,
+            "numAwarded": 233,
+            "numAwardedHardcore": 213,
             "displayOrder": 0,
             "dateEarned": "2026-06-17 13:42:08",
             "dateEarnedHardcore": "2026-06-17 13:42:08"
@@ -524,8 +524,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331458",
-            "numAwarded": 288,
-            "numAwardedHardcore": 261,
+            "numAwarded": 287,
+            "numAwardedHardcore": 260,
             "displayOrder": 0,
             "dateEarned": "2026-05-29 01:10:22",
             "dateEarnedHardcore": "2026-05-29 01:10:22"
@@ -552,8 +552,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331460",
-            "numAwarded": 231,
-            "numAwardedHardcore": 213,
+            "numAwarded": 230,
+            "numAwardedHardcore": 212,
             "displayOrder": 0,
             "dateEarned": "2026-06-02 01:08:05",
             "dateEarnedHardcore": "2026-06-02 01:08:05"
@@ -577,7 +577,7 @@
             "title": "Jumpluff",
             "description": "Obtain Jumpluff",
             "points": 3,
-            "trueRatio": 5,
+            "trueRatio": 6,
             "type": null,
             "badgeName": "331462",
             "numAwarded": 140,
@@ -615,7 +615,7 @@
             "title": "Badge I",
             "description": "Defeat Falker to obtain the Zephyr Badge while having all 43 available Pokemon",
             "points": 10,
-            "trueRatio": 20,
+            "trueRatio": 21,
             "type": null,
             "badgeName": "331465",
             "numAwarded": 133,
@@ -642,8 +642,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331467",
-            "numAwarded": 112,
-            "numAwardedHardcore": 105,
+            "numAwarded": 115,
+            "numAwardedHardcore": 108,
             "displayOrder": 0
         },
         "298810": {
@@ -654,8 +654,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331468",
-            "numAwarded": 128,
-            "numAwardedHardcore": 120,
+            "numAwarded": 129,
+            "numAwardedHardcore": 121,
             "displayOrder": 0
         },
         "298811": {
@@ -663,11 +663,11 @@
             "title": "Parasect",
             "description": "Obtain Parasect",
             "points": 2,
-            "trueRatio": 4,
+            "trueRatio": 5,
             "type": null,
             "badgeName": "331469",
-            "numAwarded": 107,
-            "numAwardedHardcore": 100,
+            "numAwarded": 108,
+            "numAwardedHardcore": 101,
             "displayOrder": 0
         },
         "298812": {
@@ -678,8 +678,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331470",
-            "numAwarded": 126,
-            "numAwardedHardcore": 119,
+            "numAwarded": 127,
+            "numAwardedHardcore": 120,
             "displayOrder": 0
         },
         "298813": {
@@ -714,8 +714,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331473",
-            "numAwarded": 114,
-            "numAwardedHardcore": 107,
+            "numAwarded": 116,
+            "numAwardedHardcore": 109,
             "displayOrder": 0
         },
         "298816": {
@@ -738,8 +738,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331475",
-            "numAwarded": 108,
-            "numAwardedHardcore": 101,
+            "numAwarded": 109,
+            "numAwardedHardcore": 102,
             "displayOrder": 0
         },
         "298818": {
@@ -759,11 +759,11 @@
             "title": "Slowbro",
             "description": "Obtain Slowbro",
             "points": 2,
-            "trueRatio": 4,
+            "trueRatio": 5,
             "type": null,
             "badgeName": "331477",
-            "numAwarded": 106,
-            "numAwardedHardcore": 99,
+            "numAwarded": 107,
+            "numAwardedHardcore": 100,
             "displayOrder": 0
         },
         "298820": {
@@ -774,8 +774,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331478",
-            "numAwarded": 126,
-            "numAwardedHardcore": 118,
+            "numAwarded": 127,
+            "numAwardedHardcore": 119,
             "displayOrder": 0
         },
         "298821": {
@@ -798,8 +798,8 @@
             "trueRatio": 7,
             "type": null,
             "badgeName": "331480",
-            "numAwarded": 107,
-            "numAwardedHardcore": 100,
+            "numAwarded": 109,
+            "numAwardedHardcore": 102,
             "displayOrder": 0
         },
         "298823": {
@@ -810,8 +810,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331481",
-            "numAwarded": 119,
-            "numAwardedHardcore": 112,
+            "numAwarded": 120,
+            "numAwardedHardcore": 113,
             "displayOrder": 0
         },
         "298824": {
@@ -822,8 +822,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331482",
-            "numAwarded": 103,
-            "numAwardedHardcore": 96,
+            "numAwarded": 105,
+            "numAwardedHardcore": 98,
             "displayOrder": 0
         },
         "298825": {
@@ -834,8 +834,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331483",
-            "numAwarded": 118,
-            "numAwardedHardcore": 111,
+            "numAwarded": 120,
+            "numAwardedHardcore": 113,
             "displayOrder": 0
         },
         "298826": {
@@ -846,8 +846,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331484",
-            "numAwarded": 119,
-            "numAwardedHardcore": 112,
+            "numAwarded": 120,
+            "numAwardedHardcore": 113,
             "displayOrder": 0
         },
         "298827": {
@@ -858,8 +858,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331485",
-            "numAwarded": 119,
-            "numAwardedHardcore": 112,
+            "numAwarded": 120,
+            "numAwardedHardcore": 113,
             "displayOrder": 0
         },
         "298828": {
@@ -870,8 +870,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331486",
-            "numAwarded": 110,
-            "numAwardedHardcore": 103,
+            "numAwarded": 112,
+            "numAwardedHardcore": 105,
             "displayOrder": 0
         },
         "298829": {
@@ -891,7 +891,7 @@
             "title": "Tentacruel",
             "description": "Obtain Tentacruel",
             "points": 2,
-            "trueRatio": 4,
+            "trueRatio": 5,
             "type": null,
             "badgeName": "331488",
             "numAwarded": 106,
@@ -906,8 +906,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331489",
-            "numAwarded": 126,
-            "numAwardedHardcore": 119,
+            "numAwarded": 128,
+            "numAwardedHardcore": 121,
             "displayOrder": 0
         },
         "298832": {
@@ -918,8 +918,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331490",
-            "numAwarded": 111,
-            "numAwardedHardcore": 104,
+            "numAwarded": 113,
+            "numAwardedHardcore": 106,
             "displayOrder": 0
         },
         "298833": {
@@ -942,8 +942,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331492",
-            "numAwarded": 91,
-            "numAwardedHardcore": 85,
+            "numAwarded": 92,
+            "numAwardedHardcore": 86,
             "displayOrder": 0
         },
         "298835": {
@@ -954,8 +954,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331493",
-            "numAwarded": 90,
-            "numAwardedHardcore": 84,
+            "numAwarded": 91,
+            "numAwardedHardcore": 85,
             "displayOrder": 0
         },
         "298836": {
@@ -966,8 +966,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331494",
-            "numAwarded": 91,
-            "numAwardedHardcore": 84,
+            "numAwarded": 92,
+            "numAwardedHardcore": 85,
             "displayOrder": 0
         },
         "298837": {
@@ -990,8 +990,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331496",
-            "numAwarded": 87,
-            "numAwardedHardcore": 81,
+            "numAwarded": 88,
+            "numAwardedHardcore": 82,
             "displayOrder": 0
         },
         "298839": {
@@ -1038,8 +1038,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331500",
-            "numAwarded": 87,
-            "numAwardedHardcore": 81,
+            "numAwarded": 88,
+            "numAwardedHardcore": 82,
             "displayOrder": 0
         },
         "298843": {
@@ -1098,8 +1098,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331505",
-            "numAwarded": 85,
-            "numAwardedHardcore": 79,
+            "numAwarded": 86,
+            "numAwardedHardcore": 80,
             "displayOrder": 0
         },
         "298848": {
@@ -1110,8 +1110,8 @@
             "trueRatio": 9,
             "type": null,
             "badgeName": "331506",
-            "numAwarded": 81,
-            "numAwardedHardcore": 75,
+            "numAwarded": 82,
+            "numAwardedHardcore": 76,
             "displayOrder": 0
         },
         "298849": {
@@ -1134,8 +1134,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331508",
-            "numAwarded": 86,
-            "numAwardedHardcore": 80,
+            "numAwarded": 87,
+            "numAwardedHardcore": 81,
             "displayOrder": 0
         },
         "298851": {
@@ -1146,8 +1146,8 @@
             "trueRatio": 9,
             "type": null,
             "badgeName": "331509",
-            "numAwarded": 82,
-            "numAwardedHardcore": 76,
+            "numAwarded": 83,
+            "numAwardedHardcore": 77,
             "displayOrder": 0
         },
         "298852": {
@@ -1170,8 +1170,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "331511",
-            "numAwarded": 81,
-            "numAwardedHardcore": 76,
+            "numAwarded": 82,
+            "numAwardedHardcore": 77,
             "displayOrder": 0
         },
         "298854": {
@@ -1182,8 +1182,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331512",
-            "numAwarded": 88,
-            "numAwardedHardcore": 82,
+            "numAwarded": 89,
+            "numAwardedHardcore": 83,
             "displayOrder": 0
         },
         "298855": {
@@ -1191,11 +1191,11 @@
             "title": "Sunflora",
             "description": "Obtain Sunflora",
             "points": 2,
-            "trueRatio": 5,
+            "trueRatio": 6,
             "type": null,
             "badgeName": "331513",
-            "numAwarded": 84,
-            "numAwardedHardcore": 78,
+            "numAwarded": 85,
+            "numAwardedHardcore": 79,
             "displayOrder": 0
         },
         "298856": {
@@ -1218,8 +1218,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331515",
-            "numAwarded": 91,
-            "numAwardedHardcore": 85,
+            "numAwarded": 92,
+            "numAwardedHardcore": 86,
             "displayOrder": 0
         },
         "298858": {
@@ -1230,8 +1230,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "331516",
-            "numAwarded": 80,
-            "numAwardedHardcore": 75,
+            "numAwarded": 81,
+            "numAwardedHardcore": 76,
             "displayOrder": 0
         },
         "298859": {
@@ -1242,8 +1242,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331517",
-            "numAwarded": 90,
-            "numAwardedHardcore": 84,
+            "numAwarded": 91,
+            "numAwardedHardcore": 85,
             "displayOrder": 0
         },
         "298860": {
@@ -1254,8 +1254,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331518",
-            "numAwarded": 91,
-            "numAwardedHardcore": 85,
+            "numAwarded": 92,
+            "numAwardedHardcore": 86,
             "displayOrder": 0
         },
         "298861": {
@@ -1266,8 +1266,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "331519",
-            "numAwarded": 91,
-            "numAwardedHardcore": 84,
+            "numAwarded": 92,
+            "numAwardedHardcore": 85,
             "displayOrder": 0
         },
         "298862": {
@@ -1278,8 +1278,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "331520",
-            "numAwarded": 77,
-            "numAwardedHardcore": 71,
+            "numAwarded": 78,
+            "numAwardedHardcore": 72,
             "displayOrder": 0
         },
         "298863": {
@@ -1314,8 +1314,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331523",
-            "numAwarded": 88,
-            "numAwardedHardcore": 82,
+            "numAwarded": 89,
+            "numAwardedHardcore": 83,
             "displayOrder": 0
         },
         "298866": {
@@ -1338,8 +1338,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331525",
-            "numAwarded": 84,
-            "numAwardedHardcore": 79,
+            "numAwarded": 85,
+            "numAwardedHardcore": 80,
             "displayOrder": 0
         },
         "298868": {
@@ -1350,8 +1350,8 @@
             "trueRatio": 9,
             "type": null,
             "badgeName": "331526",
-            "numAwarded": 81,
-            "numAwardedHardcore": 76,
+            "numAwarded": 82,
+            "numAwardedHardcore": 77,
             "displayOrder": 0
         },
         "298869": {
@@ -1359,7 +1359,7 @@
             "title": "Badge III",
             "description": "Defeat Whitney to obtain the Plain Badge while having all 103 available Pokemon",
             "points": 10,
-            "trueRatio": 34,
+            "trueRatio": 35,
             "type": null,
             "badgeName": "331527",
             "numAwarded": 68,
@@ -1371,7 +1371,7 @@
             "title": "Poliwrath",
             "description": "Obtain Poliwrath",
             "points": 3,
-            "trueRatio": 11,
+            "trueRatio": 12,
             "type": null,
             "badgeName": "331528",
             "numAwarded": 58,
@@ -1635,7 +1635,7 @@
             "title": "Starmie",
             "description": "Obtain Starmie",
             "points": 2,
-            "trueRatio": 7,
+            "trueRatio": 8,
             "type": null,
             "badgeName": "331550",
             "numAwarded": 58,
@@ -1659,7 +1659,7 @@
             "title": "Cloyster",
             "description": "Obtain Cloyster",
             "points": 2,
-            "trueRatio": 7,
+            "trueRatio": 8,
             "type": null,
             "badgeName": "331552",
             "numAwarded": 58,
@@ -1719,7 +1719,7 @@
             "title": "Vaporeon",
             "description": "Obtain Vaporeon",
             "points": 2,
-            "trueRatio": 7,
+            "trueRatio": 8,
             "type": null,
             "badgeName": "331557",
             "numAwarded": 58,
@@ -1731,7 +1731,7 @@
             "title": "Jolteon",
             "description": "Obtain Jolteon",
             "points": 2,
-            "trueRatio": 7,
+            "trueRatio": 8,
             "type": null,
             "badgeName": "331558",
             "numAwarded": 59,
@@ -1803,7 +1803,7 @@
             "title": "Badge IV",
             "description": "Defeat Morty to obtain the Fog Badge while having all 139 available Pokemon",
             "points": 10,
-            "trueRatio": 39,
+            "trueRatio": 40,
             "type": null,
             "badgeName": "331564",
             "numAwarded": 57,
@@ -2031,7 +2031,7 @@
             "title": "Shuckle",
             "description": "Obtain Shuckle",
             "points": 1,
-            "trueRatio": 3,
+            "trueRatio": 4,
             "type": null,
             "badgeName": "331583",
             "numAwarded": 59,
@@ -2247,7 +2247,7 @@
             "title": "Badge V",
             "description": "Defeat Pryce to obtain the Glacier Badge while having all 175 available Pokemon",
             "points": 10,
-            "trueRatio": 41,
+            "trueRatio": 42,
             "type": null,
             "badgeName": "331601",
             "numAwarded": 54,
@@ -2274,8 +2274,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331603",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298946": {
@@ -2283,11 +2283,11 @@
             "title": "Badge VI",
             "description": "Defeat Chuck and obtain the Storm Badge while having all 177 available Pokemon",
             "points": 10,
-            "trueRatio": 42,
+            "trueRatio": 43,
             "type": null,
             "badgeName": "331604",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298947": {
@@ -2295,11 +2295,11 @@
             "title": "Badge VII",
             "description": "Defeat Jasmine and obtain the Mineral Badge while having all 177 available Pokemon",
             "points": 10,
-            "trueRatio": 42,
+            "trueRatio": 43,
             "type": null,
             "badgeName": "331605",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298948": {
@@ -2310,8 +2310,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331606",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298949": {
@@ -2322,8 +2322,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331607",
-            "numAwarded": 54,
-            "numAwardedHardcore": 51,
+            "numAwarded": 55,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298950": {
@@ -2334,8 +2334,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331608",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298951": {
@@ -2346,8 +2346,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331609",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298952": {
@@ -2358,8 +2358,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331610",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298953": {
@@ -2370,8 +2370,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331611",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298954": {
@@ -2382,8 +2382,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331612",
-            "numAwarded": 55,
-            "numAwardedHardcore": 53,
+            "numAwarded": 56,
+            "numAwardedHardcore": 54,
             "displayOrder": 0
         },
         "298955": {
@@ -2394,8 +2394,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331613",
-            "numAwarded": 56,
-            "numAwardedHardcore": 53,
+            "numAwarded": 57,
+            "numAwardedHardcore": 54,
             "displayOrder": 0
         },
         "298956": {
@@ -2406,8 +2406,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331614",
-            "numAwarded": 55,
-            "numAwardedHardcore": 52,
+            "numAwarded": 56,
+            "numAwardedHardcore": 53,
             "displayOrder": 0
         },
         "298957": {
@@ -2418,8 +2418,8 @@
             "trueRatio": 12,
             "type": null,
             "badgeName": "331615",
-            "numAwarded": 55,
-            "numAwardedHardcore": 52,
+            "numAwarded": 56,
+            "numAwardedHardcore": 53,
             "displayOrder": 0
         },
         "298958": {
@@ -2430,8 +2430,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331616",
-            "numAwarded": 54,
-            "numAwardedHardcore": 52,
+            "numAwarded": 55,
+            "numAwardedHardcore": 53,
             "displayOrder": 0
         },
         "298959": {
@@ -2442,8 +2442,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331617",
-            "numAwarded": 53,
-            "numAwardedHardcore": 51,
+            "numAwarded": 54,
+            "numAwardedHardcore": 52,
             "displayOrder": 0
         },
         "298960": {
@@ -2454,8 +2454,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331618",
-            "numAwarded": 54,
-            "numAwardedHardcore": 52,
+            "numAwarded": 55,
+            "numAwardedHardcore": 53,
             "displayOrder": 0
         },
         "298961": {
@@ -2463,7 +2463,7 @@
             "title": "Badge VIII",
             "description": "Defeat Clair and obtain the Rising Badge while having all 190 available Pokemon",
             "points": 10,
-            "trueRatio": 42,
+            "trueRatio": 43,
             "type": null,
             "badgeName": "331619",
             "numAwarded": 53,
@@ -2547,7 +2547,7 @@
             "title": "Lugia",
             "description": "Obtain Lugia",
             "points": 5,
-            "trueRatio": 19,
+            "trueRatio": 20,
             "type": null,
             "badgeName": "331626",
             "numAwarded": 60,
@@ -2559,7 +2559,7 @@
             "title": "Johto Champion",
             "description": "Defeat the Champion of Johto while having all 197 available Pokemon",
             "points": 10,
-            "trueRatio": 42,
+            "trueRatio": 43,
             "type": null,
             "badgeName": "331627",
             "numAwarded": 53,
@@ -2583,7 +2583,7 @@
             "title": "Raichu",
             "description": "Obtain Raichu",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331629",
             "numAwarded": 48,
@@ -2607,7 +2607,7 @@
             "title": "Electabuzz",
             "description": "Obtain Electabuzz",
             "points": 2,
-            "trueRatio": 8,
+            "trueRatio": 9,
             "type": null,
             "badgeName": "331631",
             "numAwarded": 50,
@@ -2739,7 +2739,7 @@
             "title": "Ho-Oh",
             "description": "Obtain Ho-Oh",
             "points": 5,
-            "trueRatio": 23,
+            "trueRatio": 24,
             "type": null,
             "badgeName": "331642",
             "numAwarded": 47,
@@ -2883,7 +2883,7 @@
             "title": "Ludicolo",
             "description": "Obtain Ludicolo",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331654",
             "numAwarded": 48,
@@ -2907,7 +2907,7 @@
             "title": "Nuzleaf",
             "description": "Obtain Nuzleaf",
             "points": 2,
-            "trueRatio": 8,
+            "trueRatio": 9,
             "type": null,
             "badgeName": "331656",
             "numAwarded": 50,
@@ -2919,7 +2919,7 @@
             "title": "Shiftry",
             "description": "Obtain Shiftry",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331657",
             "numAwarded": 48,
@@ -3231,7 +3231,7 @@
             "title": "Aggron",
             "description": "Obtain Aggron",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331683",
             "numAwarded": 48,
@@ -3399,7 +3399,7 @@
             "title": "Torkoal",
             "description": "Obtain Torkoal",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331696",
             "numAwarded": 48,
@@ -3747,7 +3747,7 @@
             "title": "Walrein",
             "description": "Obtain Walrein",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331725",
             "numAwarded": 48,
@@ -3819,7 +3819,7 @@
             "title": "Salamence",
             "description": "Obtain Salamence",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331731",
             "numAwarded": 48,
@@ -3855,7 +3855,7 @@
             "title": "Metagross",
             "description": "Obtain Metagross",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331734",
             "numAwarded": 48,
@@ -3867,7 +3867,7 @@
             "title": "Latios",
             "description": "Obtain Latios",
             "points": 5,
-            "trueRatio": 23,
+            "trueRatio": 24,
             "type": null,
             "badgeName": "331735",
             "numAwarded": 47,
@@ -3987,7 +3987,7 @@
             "title": "Luxray",
             "description": "Obtain Luxray",
             "points": 3,
-            "trueRatio": 13,
+            "trueRatio": 14,
             "type": null,
             "badgeName": "331745",
             "numAwarded": 48,
@@ -4359,7 +4359,7 @@
             "title": "Badge IX",
             "description": "Defeat Misty and obtain the Cascade Badge while having all 347 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331776",
             "numAwarded": 46,
@@ -4371,7 +4371,7 @@
             "title": "Suicune",
             "description": "Obtain Suicune",
             "points": 5,
-            "trueRatio": 23,
+            "trueRatio": 24,
             "type": null,
             "badgeName": "331777",
             "numAwarded": 47,
@@ -4383,7 +4383,7 @@
             "title": "Badge X",
             "description": "Defeat Lt. Surge and obtain the Thunder Badge while having all 348 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331778",
             "numAwarded": 46,
@@ -4395,7 +4395,7 @@
             "title": "Badge XI",
             "description": "Defeat Sabrina and obtain the Marsh Badge while having all 348 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331779",
             "numAwarded": 46,
@@ -4407,7 +4407,7 @@
             "title": "Badge XII",
             "description": "Defeat Erika and obtain the Rainbow Badge while having all 348 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331780",
             "numAwarded": 46,
@@ -4419,7 +4419,7 @@
             "title": "Badge XIII",
             "description": "Defeat Janine and obtain the Soul Badge while having all 348 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331781",
             "numAwarded": 46,
@@ -4431,7 +4431,7 @@
             "title": "Badge XIV",
             "description": "Defeat Brock and obtain the Boulder Badge while having all 348 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331782",
             "numAwarded": 46,
@@ -4443,7 +4443,7 @@
             "title": "Badge XV",
             "description": "Defeat Blaine and obtain the Volcano Badge while having all 348 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331783",
             "numAwarded": 46,
@@ -4455,7 +4455,7 @@
             "title": "Badge XVI",
             "description": "Defeat Blue and obtain the Earth Badge while having all 348 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331784",
             "numAwarded": 46,
@@ -4479,7 +4479,7 @@
             "title": "Zapdos",
             "description": "Obtain Zapdos",
             "points": 5,
-            "trueRatio": 23,
+            "trueRatio": 24,
             "type": null,
             "badgeName": "331786",
             "numAwarded": 47,
@@ -4491,7 +4491,7 @@
             "title": "Moltres",
             "description": "Obtain Moltres",
             "points": 5,
-            "trueRatio": 23,
+            "trueRatio": 24,
             "type": null,
             "badgeName": "331787",
             "numAwarded": 47,
@@ -4503,7 +4503,7 @@
             "title": "Mewtwo",
             "description": "Obtain Mewtwo",
             "points": 5,
-            "trueRatio": 23,
+            "trueRatio": 24,
             "type": null,
             "badgeName": "331788",
             "numAwarded": 47,
@@ -4659,7 +4659,7 @@
             "title": "The Best",
             "description": "Defeat Red while having all 364 available Pokemon",
             "points": 10,
-            "trueRatio": 47,
+            "trueRatio": 49,
             "type": null,
             "badgeName": "331801",
             "numAwarded": 46,
@@ -4743,7 +4743,7 @@
             "title": "Groudon",
             "description": "Obtain Groudon",
             "points": 5,
-            "trueRatio": 23,
+            "trueRatio": 24,
             "type": null,
             "badgeName": "331808",
             "numAwarded": 47,

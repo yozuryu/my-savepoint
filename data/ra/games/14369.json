@@ -4,8 +4,8 @@
     "consoleId": 12,
     "consoleName": "PlayStation",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 1397,
-    "numDistinctPlayersHardcore": 1397,
+    "numDistinctPlayersCasual": 1399,
+    "numDistinctPlayersHardcore": 1399,
     "numAchievements": 179,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -26,8 +26,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "464776",
-            "numAwarded": 305,
-            "numAwardedHardcore": 197,
+            "numAwarded": 307,
+            "numAwardedHardcore": 198,
             "displayOrder": 10000
         },
         "410239": {
@@ -86,7 +86,7 @@
             "trueRatio": 2,
             "type": "missable",
             "badgeName": "464781",
-            "numAwarded": 1332,
+            "numAwarded": 1334,
             "numAwardedHardcore": 689,
             "displayOrder": 100
         },
@@ -98,7 +98,7 @@
             "trueRatio": 3,
             "type": "missable",
             "badgeName": "464782",
-            "numAwarded": 542,
+            "numAwarded": 543,
             "numAwardedHardcore": 366,
             "displayOrder": 101
         },
@@ -110,7 +110,7 @@
             "trueRatio": 3,
             "type": "missable",
             "badgeName": "464783",
-            "numAwarded": 442,
+            "numAwarded": 443,
             "numAwardedHardcore": 265,
             "displayOrder": 102
         },
@@ -158,8 +158,8 @@
             "trueRatio": 10,
             "type": "missable",
             "badgeName": "464787",
-            "numAwarded": 171,
-            "numAwardedHardcore": 128,
+            "numAwarded": 172,
+            "numAwardedHardcore": 129,
             "displayOrder": 220
         },
         "410250": {
@@ -170,8 +170,8 @@
             "trueRatio": 11,
             "type": "missable",
             "badgeName": "464788",
-            "numAwarded": 142,
-            "numAwardedHardcore": 108,
+            "numAwarded": 143,
+            "numAwardedHardcore": 109,
             "displayOrder": 221
         },
         "410251": {
@@ -242,7 +242,7 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "464794",
-            "numAwarded": 1280,
+            "numAwarded": 1282,
             "numAwardedHardcore": 668,
             "displayOrder": 1
         },
@@ -266,7 +266,7 @@
             "trueRatio": 6,
             "type": "progression",
             "badgeName": "464796",
-            "numAwarded": 850,
+            "numAwarded": 851,
             "numAwardedHardcore": 468,
             "displayOrder": 3
         },
@@ -278,7 +278,7 @@
             "trueRatio": 7,
             "type": "progression",
             "badgeName": "464797",
-            "numAwarded": 795,
+            "numAwarded": 796,
             "numAwardedHardcore": 441,
             "displayOrder": 4
         },
@@ -290,7 +290,7 @@
             "trueRatio": 8,
             "type": "progression",
             "badgeName": "464798",
-            "numAwarded": 590,
+            "numAwarded": 591,
             "numAwardedHardcore": 338,
             "displayOrder": 5
         },
@@ -302,7 +302,7 @@
             "trueRatio": 8,
             "type": "progression",
             "badgeName": "464799",
-            "numAwarded": 571,
+            "numAwarded": 572,
             "numAwardedHardcore": 326,
             "displayOrder": 6
         },
@@ -314,7 +314,7 @@
             "trueRatio": 9,
             "type": "missable",
             "badgeName": "464800",
-            "numAwarded": 400,
+            "numAwarded": 401,
             "numAwardedHardcore": 255,
             "displayOrder": 700
         },
@@ -326,7 +326,7 @@
             "trueRatio": 8,
             "type": "progression",
             "badgeName": "464801",
-            "numAwarded": 535,
+            "numAwarded": 537,
             "numAwardedHardcore": 306,
             "displayOrder": 10
         },
@@ -338,7 +338,7 @@
             "trueRatio": 8,
             "type": "progression",
             "badgeName": "464802",
-            "numAwarded": 519,
+            "numAwarded": 520,
             "numAwardedHardcore": 300,
             "displayOrder": 7
         },
@@ -350,7 +350,7 @@
             "trueRatio": 9,
             "type": "progression",
             "badgeName": "464803",
-            "numAwarded": 471,
+            "numAwarded": 472,
             "numAwardedHardcore": 281,
             "displayOrder": 8
         },
@@ -362,7 +362,7 @@
             "trueRatio": 9,
             "type": "progression",
             "badgeName": "464804",
-            "numAwarded": 477,
+            "numAwarded": 478,
             "numAwardedHardcore": 281,
             "displayOrder": 9
         },
@@ -374,7 +374,7 @@
             "trueRatio": 9,
             "type": "progression",
             "badgeName": "464805",
-            "numAwarded": 469,
+            "numAwarded": 470,
             "numAwardedHardcore": 277,
             "displayOrder": 10
         },
@@ -386,7 +386,7 @@
             "trueRatio": 9,
             "type": "progression",
             "badgeName": "464806",
-            "numAwarded": 427,
+            "numAwarded": 428,
             "numAwardedHardcore": 255,
             "displayOrder": 11
         },
@@ -506,7 +506,7 @@
             "trueRatio": 9,
             "type": "missable",
             "badgeName": "464816",
-            "numAwarded": 490,
+            "numAwarded": 491,
             "numAwardedHardcore": 286,
             "displayOrder": 207
         },
@@ -518,8 +518,8 @@
             "trueRatio": 13,
             "type": "progression",
             "badgeName": "464817",
-            "numAwarded": 312,
-            "numAwardedHardcore": 170,
+            "numAwarded": 313,
+            "numAwardedHardcore": 171,
             "displayOrder": 18
         },
         "410280": {
@@ -530,8 +530,8 @@
             "trueRatio": 13,
             "type": "progression",
             "badgeName": "464818",
-            "numAwarded": 296,
-            "numAwardedHardcore": 167,
+            "numAwarded": 297,
+            "numAwardedHardcore": 168,
             "displayOrder": 19
         },
         "410281": {
@@ -587,11 +587,11 @@
             "title": "Lament For The Innocent",
             "description": "Listen carefully to the Elder of Saryu Village's last words and receive his Charm.",
             "points": 5,
-            "trueRatio": 14,
+            "trueRatio": 13,
             "type": "progression",
             "badgeName": "464823",
-            "numAwarded": 286,
-            "numAwardedHardcore": 161,
+            "numAwarded": 287,
+            "numAwardedHardcore": 162,
             "displayOrder": 20
         },
         "410286": {
@@ -602,8 +602,8 @@
             "trueRatio": 14,
             "type": "progression",
             "badgeName": "464824",
-            "numAwarded": 295,
-            "numAwardedHardcore": 160,
+            "numAwarded": 296,
+            "numAwardedHardcore": 161,
             "displayOrder": 19
         },
         "410287": {
@@ -830,8 +830,8 @@
             "trueRatio": 27,
             "type": null,
             "badgeName": "464843",
-            "numAwarded": 85,
-            "numAwardedHardcore": 72,
+            "numAwarded": 86,
+            "numAwardedHardcore": 73,
             "displayOrder": 1002
         },
         "410306": {
@@ -854,7 +854,7 @@
             "trueRatio": 13,
             "type": "missable",
             "badgeName": "464845",
-            "numAwarded": 786,
+            "numAwarded": 787,
             "numAwardedHardcore": 452,
             "displayOrder": 200
         },
@@ -866,7 +866,7 @@
             "trueRatio": 13,
             "type": "missable",
             "badgeName": "464846",
-            "numAwarded": 828,
+            "numAwarded": 829,
             "numAwardedHardcore": 458,
             "displayOrder": 201
         },
@@ -938,8 +938,8 @@
             "trueRatio": 52,
             "type": null,
             "badgeName": "464852",
-            "numAwarded": 88,
-            "numAwardedHardcore": 76,
+            "numAwarded": 89,
+            "numAwardedHardcore": 77,
             "displayOrder": 3333
         },
         "410315": {
@@ -962,7 +962,7 @@
             "trueRatio": 18,
             "type": "missable",
             "badgeName": "464854",
-            "numAwarded": 439,
+            "numAwarded": 440,
             "numAwardedHardcore": 277,
             "displayOrder": 207
         },
@@ -974,7 +974,7 @@
             "trueRatio": 22,
             "type": "missable",
             "badgeName": "464855",
-            "numAwarded": 314,
+            "numAwarded": 315,
             "numAwardedHardcore": 215,
             "displayOrder": 208
         },
@@ -1022,8 +1022,8 @@
             "trueRatio": 40,
             "type": null,
             "badgeName": "464859",
-            "numAwarded": 121,
-            "numAwardedHardcore": 102,
+            "numAwarded": 122,
+            "numAwardedHardcore": 103,
             "displayOrder": 212
         },
         "410322": {
@@ -1082,8 +1082,8 @@
             "trueRatio": 29,
             "type": null,
             "badgeName": "464864",
-            "numAwarded": 242,
-            "numAwardedHardcore": 150,
+            "numAwarded": 243,
+            "numAwardedHardcore": 151,
             "displayOrder": 1001
         },
         "410327": {
@@ -1274,8 +1274,8 @@
             "trueRatio": 43,
             "type": "missable",
             "badgeName": "464880",
-            "numAwarded": 120,
-            "numAwardedHardcore": 94,
+            "numAwarded": 121,
+            "numAwardedHardcore": 95,
             "displayOrder": 217
         },
         "410343": {
@@ -1286,8 +1286,8 @@
             "trueRatio": 41,
             "type": "missable",
             "badgeName": "464881",
-            "numAwarded": 121,
-            "numAwardedHardcore": 99,
+            "numAwarded": 122,
+            "numAwardedHardcore": 100,
             "displayOrder": 218
         },
         "410344": {
@@ -1538,8 +1538,8 @@
             "trueRatio": 31,
             "type": null,
             "badgeName": "464902",
-            "numAwarded": 230,
-            "numAwardedHardcore": 137,
+            "numAwarded": 231,
+            "numAwardedHardcore": 138,
             "displayOrder": 1015
         },
         "410365": {
@@ -1634,8 +1634,8 @@
             "trueRatio": 52,
             "type": null,
             "badgeName": "464910",
-            "numAwarded": 94,
-            "numAwardedHardcore": 76,
+            "numAwarded": 95,
+            "numAwardedHardcore": 77,
             "displayOrder": 1023
         },
         "410373": {
@@ -1646,8 +1646,8 @@
             "trueRatio": 34,
             "type": "missable",
             "badgeName": "464911",
-            "numAwarded": 174,
-            "numAwardedHardcore": 124,
+            "numAwarded": 175,
+            "numAwardedHardcore": 125,
             "displayOrder": 219
         },
         "410374": {
@@ -1658,8 +1658,8 @@
             "trueRatio": 37,
             "type": "missable",
             "badgeName": "464912",
-            "numAwarded": 158,
-            "numAwardedHardcore": 112,
+            "numAwarded": 159,
+            "numAwardedHardcore": 113,
             "displayOrder": 220
         },
         "410375": {
@@ -1667,11 +1667,11 @@
             "title": "You Deserve An Eternity In Hell!",
             "description": "Defeat all enemies inside the Water Shrine without using consumables, KOs or letting the Fire Golem self-destruct.",
             "points": 10,
-            "trueRatio": 41,
+            "trueRatio": 40,
             "type": "missable",
             "badgeName": "464913",
-            "numAwarded": 143,
-            "numAwardedHardcore": 101,
+            "numAwarded": 144,
+            "numAwardedHardcore": 102,
             "displayOrder": 221
         },
         "410376": {
@@ -1706,8 +1706,8 @@
             "trueRatio": 45,
             "type": null,
             "badgeName": "464916",
-            "numAwarded": 102,
-            "numAwardedHardcore": 89,
+            "numAwarded": 103,
+            "numAwardedHardcore": 90,
             "displayOrder": 2004
         },
         "410379": {
@@ -1895,7 +1895,7 @@
             "title": "Bloodstained Pages",
             "description": "Complete 75% of Chongara's Monster Book.",
             "points": 25,
-            "trueRatio": 121,
+            "trueRatio": 122,
             "type": "missable",
             "badgeName": "464932",
             "numAwarded": 96,
@@ -1967,7 +1967,7 @@
             "title": "Can't Stop The Romance",
             "description": "Equip the combo that makes all abilities cost 0 MP.",
             "points": 25,
-            "trueRatio": 121,
+            "trueRatio": 122,
             "type": "missable",
             "badgeName": "464938",
             "numAwarded": 105,
@@ -2027,11 +2027,11 @@
             "title": "Hoarding Disorder",
             "description": "Have at least 1 of each item in your inventory.",
             "points": 25,
-            "trueRatio": 103,
+            "trueRatio": 102,
             "type": "missable",
             "badgeName": "464943",
-            "numAwarded": 163,
-            "numAwardedHardcore": 100,
+            "numAwarded": 164,
+            "numAwardedHardcore": 101,
             "displayOrder": 10000
         },
         "410406": {
@@ -2063,7 +2063,7 @@
             "title": "I Saw You Hiding One Under Your Tunic, Chongara!",
             "description": "Open all rare treasure chests in Forbidden Ruins Basement Floors 1 through 49.",
             "points": 50,
-            "trueRatio": 220,
+            "trueRatio": 221,
             "type": null,
             "badgeName": "464946",
             "numAwarded": 135,
