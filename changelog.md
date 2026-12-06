@@ -2,12 +2,27 @@
 
 ## v26.12.06
 
-Late-night sessions count on the right day in Recent activity; the Profile tab shows which platform you're on; new code is never replaced by an older deploy
+Share cards for any game, unlock, Analytics period, your finished games and your week; late-night sessions count on the right day in Recent activity; the Profile tab shows which platform you're on; hidden games are gone from every page
 
 ### Hub
 
 - fix: **Recent activity** splits sessions that run past midnight
   A session from 22:40 to 00:19 now counts 80 minutes on the first day and 19 on the next, the same as on the Activity page. The first day shows 24:00 as its last time.
+
+### Completions
+
+- new: **Share** your finished games as a shelf
+  The button in the header draws every game the filters show as a wall of covers, gold for mastered or perfect and silver for beaten, with the counts.
+
+### Activity
+
+- new: **Share** your last 7 days
+  The button beside the platform filter draws the week as bars of time played, unlocks above them and your most played games.
+
+### Analytics
+
+- new: **Share** this period as a picture
+  The button beside the dates draws 30 days, 3 months, 12 months or this year as a story, post or wide card, with the same numbers as the page.
 
 ### Pipelines
 
@@ -16,6 +31,10 @@ Late-night sessions count on the right day in Recent activity; the Profile tab s
 
 ### Structure
 
+- improved: **Hidden games** are gone from every page, not just Analytics
+  A game on the Hidden list no longer shows in the profiles, Activity, Completions, Series or the hub, and its achievements, hours and completions leave every total. Idle and farm games are unchanged. Analytics still has Show hidden.
+- new: **Share cards** from every game sheet
+  The round button beside ✕ opens the game as a picture to share or save: progress, beaten or mastered designs, or one of its unlocks with its rarity. Story, post and wide sizes, plus stickers.
 - improved: **Profile tab** shows the platform's logo and opens its menu in place
   On a profile page the bottom-nav tab shows the RetroAchievements, Steam or Xbox logo in the platform's colour, and a person icon elsewhere. A small caret marks it as a menu, turning over while it's open, and the platform list now rises from the tab itself instead of the middle of the bar.
 
