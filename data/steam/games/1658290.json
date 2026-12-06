@@ -2,7 +2,7 @@
     "appId": 1658290,
     "hasAchievements": true,
     "total": 50,
-    "unlocked": 26,
+    "unlocked": 28,
     "gameName": "Eiyuden Chronicle: Rising",
     "achievements": [
         {
@@ -80,7 +80,7 @@
             "iconUrl": "7813495782ac628cd48d32498280411ff6fbee45.jpg",
             "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
             "hidden": true,
-            "globalPct": 37.3
+            "globalPct": 37.2
         },
         {
             "apiName": "ACHIEVEMENT008",
@@ -245,7 +245,7 @@
             "iconUrl": "44d1a183a70fde899017fa0df6eace389b0d5622.jpg",
             "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
             "hidden": false,
-            "globalPct": 25.1
+            "globalPct": 25
         },
         {
             "apiName": "ACHIEVEMENT023",
@@ -311,7 +311,7 @@
             "iconUrl": "f2af147aaed3f2a2beb1d38f9c55681fd0c87684.jpg",
             "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
             "hidden": false,
-            "globalPct": 52.9
+            "globalPct": 52.8
         },
         {
             "apiName": "ACHIEVEMENT029",
@@ -348,8 +348,8 @@
         },
         {
             "apiName": "ACHIEVEMENT032",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-06T12:23:07.000Z",
             "displayName": "Sommelier",
             "description": "Obtained max. level a consumable",
             "iconUrl": "cc6d27e0f2f81f8dfcf3bfebfd04bfd6ac7beede.jpg",
@@ -480,8 +480,8 @@
         },
         {
             "apiName": "ACHIEVEMENT044",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-06T12:29:38.000Z",
             "displayName": "The Lava Ruins...On Foot!",
             "description": "",
             "iconUrl": "82aceddc115f0d7e46fb83235e4552a333cb7cba.jpg",
@@ -556,12 +556,30 @@
             "globalPct": 14
         }
     ],
-    "playtimeForever": 693,
-    "lastPlayedTs": "2026-12-06T11:55:56.000Z",
+    "playtimeForever": 729,
+    "lastPlayedTs": "2026-12-06T12:32:04.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
-    "lastUnlockedAt": "2026-12-06T12:12:02.000Z",
-    "lastUnlockName": "Meat Master",
+    "lastUnlockedAt": "2026-12-06T12:29:38.000Z",
+    "lastUnlockName": "The Lava Ruins...On Foot!",
     "preview": [
+        {
+            "apiName": "ACHIEVEMENT044",
+            "displayName": "The Lava Ruins...On Foot!",
+            "unlocked": true,
+            "unlockedAt": "2026-12-06T12:29:38.000Z",
+            "iconUrl": "82aceddc115f0d7e46fb83235e4552a333cb7cba.jpg",
+            "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
+            "globalPct": 32.4
+        },
+        {
+            "apiName": "ACHIEVEMENT032",
+            "displayName": "Sommelier",
+            "unlocked": true,
+            "unlockedAt": "2026-12-06T12:23:07.000Z",
+            "iconUrl": "cc6d27e0f2f81f8dfcf3bfebfd04bfd6ac7beede.jpg",
+            "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
+            "globalPct": 20.3
+        },
         {
             "apiName": "ACHIEVEMENT039",
             "displayName": "Meat Master",
@@ -587,7 +605,7 @@
             "unlockedAt": "2026-12-05T16:55:45.000Z",
             "iconUrl": "7813495782ac628cd48d32498280411ff6fbee45.jpg",
             "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-            "globalPct": 37.3
+            "globalPct": 37.2
         },
         {
             "apiName": "ACHIEVEMENT017",
@@ -597,24 +615,6 @@
             "iconUrl": "01d664ca13e944ac4f0c2911031c21dc98835166.jpg",
             "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
             "globalPct": 37.1
-        },
-        {
-            "apiName": "ACHIEVEMENT016",
-            "displayName": "One Mean Merc",
-            "unlocked": true,
-            "unlockedAt": "2026-12-05T16:49:26.000Z",
-            "iconUrl": "d41584d182f429e4bfd4dac101266a38ce120b34.jpg",
-            "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-            "globalPct": 37.7
-        },
-        {
-            "apiName": "ACHIEVEMENT041",
-            "displayName": "The Great Forest...On Foot!",
-            "unlocked": true,
-            "unlockedAt": "2026-12-05T16:49:26.000Z",
-            "iconUrl": "eba66621fa2e7a6d88f6b5d8b33ea43f32a86980.jpg",
-            "iconGrayUrl": "c52f0941e8a0fa43a6e36a9bbb333928d9d03acc.jpg",
-            "globalPct": 37
         }
     ]
 }

@@ -3,6 +3,26 @@
         {
             "appId": 1658290,
             "gameName": "Eiyuden Chronicle: Rising",
+            "apiName": "ACHIEVEMENT044",
+            "displayName": "The Lava Ruins...On Foot!",
+            "description": "",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/82aceddc115f0d7e46fb83235e4552a333cb7cba.jpg",
+            "unlockedAt": "2026-12-06T12:29:38.000Z",
+            "globalPct": 32.4
+        },
+        {
+            "appId": 1658290,
+            "gameName": "Eiyuden Chronicle: Rising",
+            "apiName": "ACHIEVEMENT032",
+            "displayName": "Sommelier",
+            "description": "Obtained max. level a consumable",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/cc6d27e0f2f81f8dfcf3bfebfd04bfd6ac7beede.jpg",
+            "unlockedAt": "2026-12-06T12:23:07.000Z",
+            "globalPct": 20.3
+        },
+        {
+            "appId": 1658290,
+            "gameName": "Eiyuden Chronicle: Rising",
             "apiName": "ACHIEVEMENT039",
             "displayName": "Meat Master",
             "description": "Obtained max. grade meat",
@@ -28,7 +48,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/7813495782ac628cd48d32498280411ff6fbee45.jpg",
             "unlockedAt": "2026-12-05T16:55:45.000Z",
-            "globalPct": 37.3
+            "globalPct": 37.2
         },
         {
             "appId": 1658290,
@@ -228,7 +248,7 @@
             "description": "Used town facilities 10 times",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/f2af147aaed3f2a2beb1d38f9c55681fd0c87684.jpg",
             "unlockedAt": "2026-11-15T15:41:04.000Z",
-            "globalPct": 52.9
+            "globalPct": 52.8
         },
         {
             "appId": 1451810,

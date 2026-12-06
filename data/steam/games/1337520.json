@@ -91,7 +91,7 @@
             "iconUrl": "79e1632a4a7c7d9756f86af95503b9f9a802ea45.jpg",
             "iconGrayUrl": "a844b6ab107cebb7075785a629d082d8ac8d1bc2.jpg",
             "hidden": false,
-            "globalPct": 38
+            "globalPct": 38.1
         },
         {
             "apiName": "unlock_instincts",
@@ -157,7 +157,7 @@
             "iconUrl": "7aecbefe2964fa5e73f2deb45594da636a99cc79.jpg",
             "iconGrayUrl": "1aca8aef72d6d4433a3b1455e176bdd9cc2d9a07.jpg",
             "hidden": false,
-            "globalPct": 52.1
+            "globalPct": 52.2
         },
         {
             "apiName": "unlock_lopper",
@@ -333,7 +333,7 @@
             "iconUrl": "b02747089738daf00bb231778d14bcbb4b816e87.jpg",
             "iconGrayUrl": "a362f3e110eef70ac494c400193aa3d921e75672.jpg",
             "hidden": false,
-            "globalPct": 10.1
+            "globalPct": 10.2
         },
         {
             "apiName": "unlock_concussion",
@@ -344,7 +344,7 @@
             "iconUrl": "fa7a3a13d0a0f39ee1d7fb2f74f87f9954de7991.jpg",
             "iconGrayUrl": "f83911b804b2984b21755b7be3df8dcabf105cf3.jpg",
             "hidden": false,
-            "globalPct": 27.2
+            "globalPct": 27.3
         },
         {
             "apiName": "unlock_miner",
@@ -432,7 +432,7 @@
             "iconUrl": "2a6a6aaacf10a64b0d6e29aebd68134dd0615005.jpg",
             "iconGrayUrl": "ece98dedcd6facdd365db9069f8b551c940254d6.jpg",
             "hidden": false,
-            "globalPct": 17.5
+            "globalPct": 17.6
         },
         {
             "apiName": "unlock_leech",
@@ -641,7 +641,7 @@
             "iconUrl": "83a4f161dbd28447077b4cb3adf6498f762558a2.jpg",
             "iconGrayUrl": "cfc88fed8269c493de3576728e4f30418b28974f.jpg",
             "hidden": false,
-            "globalPct": 9.3
+            "globalPct": 9.4
         },
         {
             "apiName": "unlock_loader",
@@ -685,7 +685,7 @@
             "iconUrl": "51070fb91d4121579eb69c21ee9dc7118471c3f3.jpg",
             "iconGrayUrl": "326924e1181b0fd5703d0482bb04ce2b306a15fd.jpg",
             "hidden": false,
-            "globalPct": 5.9
+            "globalPct": 6
         },
         {
             "apiName": "unlock_acrid_z2",
@@ -817,7 +817,7 @@
             "iconUrl": "0b0203848b4b3970a6fdd9313ba2635eb9dcaa73.jpg",
             "iconGrayUrl": "deddfbd1453237654844a14707af0dab4eb4a0e6.jpg",
             "hidden": false,
-            "globalPct": 52.3
+            "globalPct": 52.4
         },
         {
             "apiName": "unlock_drifter",
@@ -861,7 +861,7 @@
             "iconUrl": "92511e8503246b53064c01623b976339a215be52.jpg",
             "iconGrayUrl": "e180aaed7c9f74c3875abaddd1d20937cd8e015b.jpg",
             "hidden": false,
-            "globalPct": 48.1
+            "globalPct": 48.2
         },
         {
             "apiName": "unlock_commando_skin_a",
@@ -1246,7 +1246,7 @@
             "iconUrl": "efedb022cbc4f6d80c017a746dedeaf4d885b957.jpg",
             "iconGrayUrl": "759524608df9beb79d5d896513b63f6f3b610961.jpg",
             "hidden": false,
-            "globalPct": 20.1
+            "globalPct": 20.2
         },
         {
             "apiName": "unlock_sniper_skin_a",
@@ -1477,7 +1477,7 @@
             "iconUrl": "e754fd438d4b32c549aa29b74c651e6e5b0b33b0.jpg",
             "iconGrayUrl": "0619ec237d6d26761bfed827cea77381e99f26e8.jpg",
             "hidden": false,
-            "globalPct": 38.4
+            "globalPct": 38.5
         },
         {
             "apiName": "unlock_artifact_spirit",
