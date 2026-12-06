@@ -38317,14 +38317,23 @@
             "appId": 1658290,
             "hasAchievements": true,
             "total": 50,
-            "unlocked": 25,
+            "unlocked": 26,
             "gameName": "Eiyuden Chronicle: Rising",
-            "playtimeForever": 663,
-            "lastPlayedTs": "2026-12-06T11:25:56.000Z",
+            "playtimeForever": 693,
+            "lastPlayedTs": "2026-12-06T11:55:56.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
-            "lastUnlockedAt": "2026-12-06T06:14:38.000Z",
-            "lastUnlockName": "Money, Money, Money",
+            "lastUnlockedAt": "2026-12-06T12:12:02.000Z",
+            "lastUnlockName": "Meat Master",
             "preview": [
+                {
+                    "apiName": "ACHIEVEMENT039",
+                    "displayName": "Meat Master",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-06T12:12:02.000Z",
+                    "iconUrl": "2d5b9d9aaed1e9cb336cf2cd6471693c1755e8fe.jpg",
+                    "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
+                    "globalPct": 29.4
+                },
                 {
                     "apiName": "ACHIEVEMENT034",
                     "displayName": "Money, Money, Money",
@@ -38341,7 +38350,7 @@
                     "unlockedAt": "2026-12-05T16:55:45.000Z",
                     "iconUrl": "7813495782ac628cd48d32498280411ff6fbee45.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 37.2
+                    "globalPct": 37.3
                 },
                 {
                     "apiName": "ACHIEVEMENT017",
@@ -38368,16 +38377,7 @@
                     "unlockedAt": "2026-12-05T16:49:26.000Z",
                     "iconUrl": "eba66621fa2e7a6d88f6b5d8b33ea43f32a86980.jpg",
                     "iconGrayUrl": "c52f0941e8a0fa43a6e36a9bbb333928d9d03acc.jpg",
-                    "globalPct": 36.9
-                },
-                {
-                    "apiName": "ACHIEVEMENT015",
-                    "displayName": "Scavenger's Honor",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-05T16:48:14.000Z",
-                    "iconUrl": "9cd4ffa0a3efc157daa5df529a2823b160e19529.jpg",
-                    "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 38
+                    "globalPct": 37
                 }
             ]
         },
@@ -39782,7 +39782,7 @@
                     "unlockedAt": "2026-11-28T06:38:00.000Z",
                     "iconUrl": "971eaac7613797af14ccdefca1e768ca7fc0e53e.jpg",
                     "iconGrayUrl": "6cc0f73428f9d050442322497f692ef256831964.jpg",
-                    "globalPct": 25.6
+                    "globalPct": 25.5
                 },
                 {
                     "apiName": "ach010",

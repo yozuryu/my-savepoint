@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-06T11:46:57.119Z"
+        "extractionTimestamp": "2026-12-06T12:16:50.512Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,11 +13,11 @@
     },
     "stats": {
         "totalGames": 1296,
-        "totalPlaytimeMin": 353840,
-        "totalPlaytimeHrs": 5897,
+        "totalPlaytimeMin": 353870,
+        "totalPlaytimeHrs": 5898,
         "gamesWithPlaytime": 825,
         "totalAchievements": 10415,
-        "unlockedAchievements": 2896,
+        "unlockedAchievements": 2897,
         "gamesWithAchievements": 175,
         "perfectCount": 17,
         "completionPct": 27,
@@ -27,12 +27,12 @@
         {
             "appId": 1658290,
             "name": "Eiyuden Chronicle: Rising",
-            "playtime2Weeks": 210,
-            "playtimeForever": 663,
+            "playtime2Weeks": 240,
+            "playtimeForever": 693,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
             "storeUrl": "https://store.steampowered.com/app/1658290",
-            "lastPlayedTs": "2026-12-06T11:25:56.000Z",
-            "achUnlocked": 25,
+            "lastPlayedTs": "2026-12-06T11:55:56.000Z",
+            "achUnlocked": 26,
             "achTotal": 50
         },
         {
@@ -72,21 +72,21 @@
     "mostRecentGame": {
         "appId": 1658290,
         "name": "Eiyuden Chronicle: Rising",
-        "playtime2Weeks": 210,
-        "playtimeForever": 663,
+        "playtime2Weeks": 240,
+        "playtimeForever": 693,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
         "storeUrl": "https://store.steampowered.com/app/1658290",
-        "lastPlayedTs": "2026-12-06T11:25:56.000Z"
+        "lastPlayedTs": "2026-12-06T11:55:56.000Z"
     },
     "mostRecentUnlock": {
         "appId": 1658290,
         "gameName": "Eiyuden Chronicle: Rising",
-        "apiName": "ACHIEVEMENT034",
-        "displayName": "Money, Money, Money",
-        "description": "Obtained 100,000 baqua",
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/f9dc54d6e0b3a284a3f4cb21795b7c542598bb63.jpg",
-        "unlockedAt": "2026-12-06T06:14:38.000Z",
-        "globalPct": 36.9
+        "apiName": "ACHIEVEMENT039",
+        "displayName": "Meat Master",
+        "description": "Obtained max. grade meat",
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/2d5b9d9aaed1e9cb336cf2cd6471693c1755e8fe.jpg",
+        "unlockedAt": "2026-12-06T12:12:02.000Z",
+        "globalPct": 29.4
     },
     "perfectGames": [
         {
