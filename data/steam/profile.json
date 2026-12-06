@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-06T02:16:48.894Z"
+        "extractionTimestamp": "2026-12-06T02:46:48.515Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,7 +13,7 @@
     },
     "stats": {
         "totalGames": 1296,
-        "totalPlaytimeMin": 353635,
+        "totalPlaytimeMin": 353665,
         "totalPlaytimeHrs": 5894,
         "gamesWithPlaytime": 825,
         "totalAchievements": 10415,
@@ -24,6 +24,17 @@
         "avgPlaytimeMin": 428
     },
     "recentlyPlayed": [
+        {
+            "appId": 1451810,
+            "name": "LEGO® 2K Drive",
+            "playtime2Weeks": 30,
+            "playtimeForever": 928,
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1451810/8310e788a7972d6ae815c157a58207b5bb50f369.jpg",
+            "storeUrl": "https://store.steampowered.com/app/1451810",
+            "lastPlayedTs": "2026-12-06T02:39:55.000Z",
+            "achUnlocked": 8,
+            "achTotal": 38
+        },
         {
             "appId": 1658290,
             "name": "Eiyuden Chronicle: Rising",
@@ -49,7 +60,7 @@
         {
             "appId": 2322380,
             "name": "SpongeBob SquarePants™: The Patrick Star Game",
-            "playtime2Weeks": 523,
+            "playtime2Weeks": 517,
             "playtimeForever": 787,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2322380/9f8057e0ae8a626a2f48eb6227b5331db304ab82.jpg",
             "storeUrl": "https://store.steampowered.com/app/2322380",
@@ -59,13 +70,13 @@
         }
     ],
     "mostRecentGame": {
-        "appId": 1658290,
-        "name": "Eiyuden Chronicle: Rising",
-        "playtime2Weeks": 192,
-        "playtimeForever": 645,
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
-        "storeUrl": "https://store.steampowered.com/app/1658290",
-        "lastPlayedTs": "2026-12-05T17:19:30.000Z"
+        "appId": 1451810,
+        "name": "LEGO® 2K Drive",
+        "playtime2Weeks": 30,
+        "playtimeForever": 928,
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1451810/8310e788a7972d6ae815c157a58207b5bb50f369.jpg",
+        "storeUrl": "https://store.steampowered.com/app/1451810",
+        "lastPlayedTs": "2026-12-06T02:39:55.000Z"
     },
     "mostRecentUnlock": {
         "appId": 1658290,
