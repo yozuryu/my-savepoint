@@ -4,7 +4,7 @@
 
 Forty share images in four groups: ten **stories** (1080 × 1920), ten **posts** (1080 × 1350), ten **wide cards** (1200 × 630) and ten **overlays** (transparent stickers). They sit next to the approved cards (Showcase, Trophy, Dashboard) and the six story stickers in [`../../share-card.md`](../../share-card.md); nothing here replaces those until it's picked.
 
-- Sheet with all forty: [`samples/sheet.jpg`](samples/sheet.jpg)
+- Sheet with the first forty: [`samples/sheet.jpg`](samples/sheet.jpg) (not re-rendered since the recap and finish sets were added: `node render-chrome.cjs sheet`)
 - One file per design: `samples/{id}-{name}.jpg` (stories, posts, wide cards) and `.png` (overlays, 3×, transparent)
 - Source: `cards.html` (every design is one entry of `D`), data from `build-data.cjs`
 
@@ -73,6 +73,45 @@ The landscape card for a normal feed post (Facebook, X, LinkedIn, Discord) and f
 | O8 | Gem | 190 × 210 | Unlocks under 10% only |
 | O9 | Lower third | 360 × 64 | Video and streams only |
 | O10 | Bug | 128 × 64 | The corner mark that stays on screen |
+
+## Recap set (added 6 Dec 2026)
+
+The forty had no card for two of Analytics' periods, and no recap at story size. Seven more, same rules, in `cards.html` with the others (data: `build-recap-data.cjs` → `recap-data.js`); samples in `samples/`.
+
+| | Name | Size | Hero | Use it for |
+|---|---|---|---|---|
+| S11 · P11 · W11 | Thirty | story · post · wide | The hours of the last 30 days | Analytics' 30 days: a bar per day, a gold cell under the days with unlocks, the change on the 30 days before, the most played games |
+| S12 · P12 · W12 | Season | story · post · wide | The hours of 3 months | Analytics' 3 months: a tile per month with its most played game as the picture, hours per week under them |
+| S13 | Year | story | Three numbers | P10 and W8 at story size |
+
+- **Thirty replaces Month (P7) for Analytics.** Month is a calendar; the period is a rolling window, so the bars run from the first day to today and the 1st is marked where the month turns (left out when it falls within a week of either end).
+- **Season** uses calendar months with the running one included and marked "so far", as Analytics does. A tile's picture is the month's most played game: Steam portrait cover (banner when missing), RA the picked SteamGridDB art, else the icon pixelated. Game names wrap to two lines.
+- **Numbers follow Analytics**: farms and hidden games out, idle games' playtime out, local days, sessions split at midnight. Checked against the page on 6 Dec 2026: 30 days = 46h 39m, 49 unlocks, 16 active days, 39 sessions, ▲ 109%.
+- The change line (▲ 109%) is white, not green: one accent per card.
+- Not designed: 12 months (the Year cards say "2026 so far"; a rolling 12 months needs its own label and bars) and All time. Not verified: on the phone or inside Instagram, like the rest. A month whose top game is an RA game without picked art has only been reasoned about, not rendered: all three months here are Steam.
+
+```sh
+node build-recap-data.cjs [YYYY-MM-DD] && node render-chrome.cjs s11 p11 w11 s12 p12 w12 s13   # headless Chrome + the repo's sharp, no Playwright
+```
+
+## Finish set (added 6 Dec 2026)
+
+For sharing a finished game from Completions. The forty had seven designs that claim a finish, nearly all for the gold tier (Plate, Wall, Road, Trading card, Cover story, Banner, Stamp) and one for beaten (S8 Diptych, story only). Eight more, each drawn to work in both tiers (silver for beaten, gold for mastered / perfect / completed), in `cards.html` with the others (data: `build-finish-data.cjs` → `finish-data.js`); samples in `samples/`.
+
+| | Name | Size | Hero | Use it for |
+|---|---|---|---|---|
+| S14 · P13 · W13 | Ending | story · post · wide | The unlock that finished it | Beaten: the win condition that was met. Mastered / perfect: the last achievement of the set. Its picture, name and description, then the game on one line |
+| S15 · P14 · W14 | Results | story · post · wide | The state, as a word | Any finished game: Beaten / Mastered / Perfect across the card, the run tallied under it like a results screen. Needs no sharp art |
+| P15 · W15 | Diptych | post · wide | The art and a block of the state colour | S8's missing sizes |
+
+- **Ending needs the unlock.** Steam / Xbox beaten: the achievement `beatenBy` returns. RA beaten: the earned `win_condition` achievement (a set without one can't use this card). A full set: the latest unlock.
+- **Results rows:** achievements, points (RA), time played (gamerscore on Xbox), first unlock to the finish (days up to two months, then months, then years), the date, and last either "Players who got this far" (beaten: the win condition's share of players) or "Rarest unlock" (full set). The word shrinks to its column (`word()`), so Mastered fits where Beaten does.
+- **Samples:** Tales of Vesperia and Clair Obscur (Steam, beaten), 7th Dragon 2020 (RA, mastered, hardcore), Star Ocean The Second Story R (Steam, perfect).
+- Not drawn: an Xbox game (completed, or beaten with gamerscore in the time row) and an RA game that is beaten but not mastered. Steam achievement icons are small (S14 shows one at 448px, past the sharp-art rule; fine on RA, where badges are pixel art at whole scales). Not verified on the phone or in Instagram, like the rest.
+
+```sh
+node build-finish-data.cjs && node render-chrome.cjs s14 p13 w13 s15 p14 w14 p15 w15
+```
 
 ## Rules
 

@@ -212,6 +212,10 @@ Samples: the stacked card in every state (Steam in progress / perfect / beaten, 
 
 A second, separate set next to the cards and stickers above: ten stories, ten posts, ten wide cards (1200 × 630, for feed posts and link previews) and ten overlays, each built around one hero. Rules, samples and the open questions are in [`fable-5.2/README.md`](share-card/fable-5.2/README.md); the sheet is [`fable-5.2/samples/sheet.jpg`](share-card/fable-5.2/samples/sheet.jpg). Nothing here replaces the approved mockups until it's picked.
 
+**Recap set** (added 2026-12-06): seven more for the Analytics periods the forty lacked: Thirty (last 30 days) and Season (3 months) as story, post and wide, and the Year as a story. Rules in the README's *Recap set* section; samples: `fable-5.2/samples/s11`–`s13`, `p11`–`p12`, `w11`–`w12`.
+
+**Finish set** (added 2026-12-06): eight more for sharing a beaten or mastered / perfect game from Completions: Ending (the unlock that finished it) and Results (the state as a word, the run tallied) as story, post and wide, and the Diptych at post and wide. README's *Finish set* section; samples: `fable-5.2/samples/s14`–`s15`, `p13`–`p15`, `w13`–`w15`.
+
 **Overlay system** (added 2026-11-15): a second pass at the overlays as one system instead of ten one-offs: six shapes (Plate, Tile, Unlock, Session, Finish, Wall) on one chassis, drawn for every sticker game (39 samples). Rules in the README's *Overlay system* section; sheet: [`fable-5.2/overlays/sheet.jpg`](share-card/fable-5.2/overlays/sheet.jpg).
 
 ### First round (history)
