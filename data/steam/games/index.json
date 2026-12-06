@@ -37806,7 +37806,7 @@
                     "unlockedAt": null,
                     "iconUrl": "012b5f31941bf4497be19309cc5105134fc803d2.jpg",
                     "iconGrayUrl": "74b003fdf5f0dd98967e103aa13969b18e389093.jpg",
-                    "globalPct": 43.3
+                    "globalPct": 43.4
                 },
                 {
                     "apiName": "unlock_mocha",
@@ -38115,8 +38115,8 @@
             "total": 38,
             "unlocked": 8,
             "gameName": "LEGO® 2K Drive",
-            "playtimeForever": 988,
-            "lastPlayedTs": "2026-12-06T03:39:56.000Z",
+            "playtimeForever": 1018,
+            "lastPlayedTs": "2026-12-06T04:09:56.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1451810/8310e788a7972d6ae815c157a58207b5bb50f369.jpg",
             "lastUnlockedAt": "2026-11-21T07:55:42.000Z",
             "lastUnlockName": "Cruising Big Butte County",
@@ -38332,7 +38332,7 @@
                     "unlockedAt": "2026-12-05T16:55:45.000Z",
                     "iconUrl": "7813495782ac628cd48d32498280411ff6fbee45.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 37.2
+                    "globalPct": 37.3
                 },
                 {
                     "apiName": "ACHIEVEMENT017",
@@ -38359,7 +38359,7 @@
                     "unlockedAt": "2026-12-05T16:49:26.000Z",
                     "iconUrl": "eba66621fa2e7a6d88f6b5d8b33ea43f32a86980.jpg",
                     "iconGrayUrl": "c52f0941e8a0fa43a6e36a9bbb333928d9d03acc.jpg",
-                    "globalPct": 36.9
+                    "globalPct": 37
                 },
                 {
                     "apiName": "ACHIEVEMENT015",
@@ -39782,7 +39782,7 @@
                     "unlockedAt": "2026-11-28T06:38:00.000Z",
                     "iconUrl": "971eaac7613797af14ccdefca1e768ca7fc0e53e.jpg",
                     "iconGrayUrl": "6cc0f73428f9d050442322497f692ef256831964.jpg",
-                    "globalPct": 25.6
+                    "globalPct": 25.5
                 },
                 {
                     "apiName": "ach010",
