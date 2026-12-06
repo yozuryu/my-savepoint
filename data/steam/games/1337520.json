@@ -135,7 +135,7 @@
             "iconUrl": "fb2fb961ca9576702fb7cba0a44631bbc4097ce9.jpg",
             "iconGrayUrl": "e014a49f9a7f0204e9a898423a9aabdfc8b85ec2.jpg",
             "hidden": false,
-            "globalPct": 74.9
+            "globalPct": 74.8
         },
         {
             "apiName": "unlock_bandit",
@@ -146,7 +146,7 @@
             "iconUrl": "0c7ae9ba596785081c634d5fb11a98a17253d30c.jpg",
             "iconGrayUrl": "1084f2c291cb095e8f193d78f826cfca7e535ef2.jpg",
             "hidden": false,
-            "globalPct": 76
+            "globalPct": 75.9
         },
         {
             "apiName": "unlock_clover",
@@ -421,7 +421,7 @@
             "iconUrl": "784e5e065e78f9c089ee3aec6a4b913e2e27c715.jpg",
             "iconGrayUrl": "2868d7986d196abd2a25231f2ac471a6564e1a6f.jpg",
             "hidden": false,
-            "globalPct": 57.3
+            "globalPct": 57.2
         },
         {
             "apiName": "unlock_centipede",
@@ -575,7 +575,7 @@
             "iconUrl": "4e4a69eee9e069a7236812eb87de2ca5757279ae.jpg",
             "iconGrayUrl": "121cf0d0ea29b5b4c1e9d1a31251a666b3d2f45e.jpg",
             "hidden": false,
-            "globalPct": 68
+            "globalPct": 67.9
         },
         {
             "apiName": "unlock_scepter",
@@ -1026,7 +1026,7 @@
             "iconUrl": "eb8c9696422be4a9808a9a5b296d466f51304b40.jpg",
             "iconGrayUrl": "72aea49b693bda092c4f717e3ac8af446a1ec382.jpg",
             "hidden": false,
-            "globalPct": 16.9
+            "globalPct": 16.8
         },
         {
             "apiName": "unlock_acrid_x2",
@@ -1136,7 +1136,7 @@
             "iconUrl": "a23c57246d7c577f6bd6a9fbeceeb19961cafc2d.jpg",
             "iconGrayUrl": "e7eb14526b32dd0ffc63e534273633a858376b96.jpg",
             "hidden": false,
-            "globalPct": 13.8
+            "globalPct": 13.7
         },
         {
             "apiName": "unlock_hand_skin_a",
@@ -1257,7 +1257,7 @@
             "iconUrl": "643680da6372fb35068c9c5d7b301cbae63e8eb3.jpg",
             "iconGrayUrl": "ac471a901f0aa92e0712d142b74f38ec3e38af27.jpg",
             "hidden": false,
-            "globalPct": 25.1
+            "globalPct": 25
         },
         {
             "apiName": "unlock_sniper_x2",
@@ -1455,7 +1455,7 @@
             "iconUrl": "31dd0821de3a767b73c197e68a4c02bfa71d41b9.jpg",
             "iconGrayUrl": "27c972efb06c1fae3716b7522eeb2e74122580c6.jpg",
             "hidden": false,
-            "globalPct": 28.7
+            "globalPct": 28.6
         },
         {
             "apiName": "unlock_artifact_sacrifice",

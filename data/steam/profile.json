@@ -1,19 +1,19 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-06T05:16:50.999Z"
+        "extractionTimestamp": "2026-12-06T05:46:54.729Z"
     },
     "profile": {
         "steamId": "76561198188939413",
         "displayName": "Yozuryu",
         "avatar": "https://avatars.steamstatic.com/3f5e9daea59216d7fe13df4e031d3537580e5e21_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/yozuryu/",
-        "status": 1,
+        "status": 3,
         "lastOnline": "2026-12-05T17:22:20.000Z",
         "countryCode": "ID"
     },
     "stats": {
         "totalGames": 1296,
-        "totalPlaytimeMin": 353815,
+        "totalPlaytimeMin": 353822,
         "totalPlaytimeHrs": 5897,
         "gamesWithPlaytime": 825,
         "totalAchievements": 10415,
@@ -27,11 +27,11 @@
         {
             "appId": 1451810,
             "name": "LEGO® 2K Drive",
-            "playtime2Weeks": 180,
-            "playtimeForever": 1078,
+            "playtime2Weeks": 187,
+            "playtimeForever": 1085,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1451810/8310e788a7972d6ae815c157a58207b5bb50f369.jpg",
             "storeUrl": "https://store.steampowered.com/app/1451810",
-            "lastPlayedTs": "2026-12-06T05:09:57.000Z",
+            "lastPlayedTs": "2026-12-06T05:17:17.000Z",
             "achUnlocked": 8,
             "achTotal": 38
         },
@@ -60,7 +60,7 @@
         {
             "appId": 2322380,
             "name": "SpongeBob SquarePants™: The Patrick Star Game",
-            "playtime2Weeks": 367,
+            "playtime2Weeks": 337,
             "playtimeForever": 787,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2322380/9f8057e0ae8a626a2f48eb6227b5331db304ab82.jpg",
             "storeUrl": "https://store.steampowered.com/app/2322380",
@@ -72,11 +72,11 @@
     "mostRecentGame": {
         "appId": 1451810,
         "name": "LEGO® 2K Drive",
-        "playtime2Weeks": 180,
-        "playtimeForever": 1078,
+        "playtime2Weeks": 187,
+        "playtimeForever": 1085,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1451810/8310e788a7972d6ae815c157a58207b5bb50f369.jpg",
         "storeUrl": "https://store.steampowered.com/app/1451810",
-        "lastPlayedTs": "2026-12-06T05:09:57.000Z"
+        "lastPlayedTs": "2026-12-06T05:17:17.000Z"
     },
     "mostRecentUnlock": {
         "appId": 1658290,
