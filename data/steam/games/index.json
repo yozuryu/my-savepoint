@@ -37806,7 +37806,7 @@
                     "unlockedAt": null,
                     "iconUrl": "012b5f31941bf4497be19309cc5105134fc803d2.jpg",
                     "iconGrayUrl": "74b003fdf5f0dd98967e103aa13969b18e389093.jpg",
-                    "globalPct": 43.4
+                    "globalPct": 43.3
                 },
                 {
                     "apiName": "unlock_mocha",
@@ -38319,8 +38319,8 @@
             "total": 50,
             "unlocked": 25,
             "gameName": "Eiyuden Chronicle: Rising",
-            "playtimeForever": 645,
-            "lastPlayedTs": "2026-12-06T06:00:22.000Z",
+            "playtimeForever": 663,
+            "lastPlayedTs": "2026-12-06T06:18:04.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
             "lastUnlockedAt": "2026-12-06T06:14:38.000Z",
             "lastUnlockName": "Money, Money, Money",
@@ -38341,7 +38341,7 @@
                     "unlockedAt": "2026-12-05T16:55:45.000Z",
                     "iconUrl": "7813495782ac628cd48d32498280411ff6fbee45.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 37.3
+                    "globalPct": 37.2
                 },
                 {
                     "apiName": "ACHIEVEMENT017",
@@ -38368,7 +38368,7 @@
                     "unlockedAt": "2026-12-05T16:49:26.000Z",
                     "iconUrl": "eba66621fa2e7a6d88f6b5d8b33ea43f32a86980.jpg",
                     "iconGrayUrl": "c52f0941e8a0fa43a6e36a9bbb333928d9d03acc.jpg",
-                    "globalPct": 37
+                    "globalPct": 36.9
                 },
                 {
                     "apiName": "ACHIEVEMENT015",
@@ -38377,7 +38377,7 @@
                     "unlockedAt": "2026-12-05T16:48:14.000Z",
                     "iconUrl": "9cd4ffa0a3efc157daa5df529a2823b160e19529.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 38.1
+                    "globalPct": 38
                 }
             ]
         },

@@ -1,19 +1,19 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-06T06:16:47.729Z"
+        "extractionTimestamp": "2026-12-06T06:46:58.335Z"
     },
     "profile": {
         "steamId": "76561198188939413",
         "displayName": "Yozuryu",
         "avatar": "https://avatars.steamstatic.com/3f5e9daea59216d7fe13df4e031d3537580e5e21_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/yozuryu/",
-        "status": 1,
-        "lastOnline": "2026-12-05T17:22:20.000Z",
+        "status": 3,
+        "lastOnline": "2026-12-06T06:19:47.000Z",
         "countryCode": "ID"
     },
     "stats": {
         "totalGames": 1296,
-        "totalPlaytimeMin": 353822,
+        "totalPlaytimeMin": 353840,
         "totalPlaytimeHrs": 5897,
         "gamesWithPlaytime": 825,
         "totalAchievements": 10415,
@@ -27,11 +27,11 @@
         {
             "appId": 1658290,
             "name": "Eiyuden Chronicle: Rising",
-            "playtime2Weeks": 192,
-            "playtimeForever": 645,
+            "playtime2Weeks": 210,
+            "playtimeForever": 663,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
             "storeUrl": "https://store.steampowered.com/app/1658290",
-            "lastPlayedTs": "2026-12-06T06:00:22.000Z",
+            "lastPlayedTs": "2026-12-06T06:18:04.000Z",
             "achUnlocked": 25,
             "achTotal": 50
         },
@@ -72,11 +72,11 @@
     "mostRecentGame": {
         "appId": 1658290,
         "name": "Eiyuden Chronicle: Rising",
-        "playtime2Weeks": 192,
-        "playtimeForever": 645,
+        "playtime2Weeks": 210,
+        "playtimeForever": 663,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
         "storeUrl": "https://store.steampowered.com/app/1658290",
-        "lastPlayedTs": "2026-12-06T06:00:22.000Z"
+        "lastPlayedTs": "2026-12-06T06:18:04.000Z"
     },
     "mostRecentUnlock": {
         "appId": 1658290,
