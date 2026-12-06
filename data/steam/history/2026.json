@@ -1,5 +1,5 @@
 {
-"metadata": {"generatedAt":"2026-12-06T00:10:59.981Z","year":2026,"count":160},
+"metadata": {"generatedAt":"2026-12-06T06:16:59.266Z","year":2026,"count":161},
 "unlocks": [
 {"t":"2026-01-16T09:44:02Z","g":2235440,"a":"3","n":"Zipp","r":26},
 {"t":"2026-01-16T10:25:15Z","g":2235440,"a":"4","n":"Misty","r":24},
@@ -160,5 +160,6 @@
 {"t":"2026-12-05T16:49:26Z","g":1658290,"a":"ACHIEVEMENT016","n":"One Mean Merc","r":37.7},
 {"t":"2026-12-05T16:49:26Z","g":1658290,"a":"ACHIEVEMENT041","n":"The Great Forest...On Foot!","r":37},
 {"t":"2026-12-05T16:49:39Z","g":1658290,"a":"ACHIEVEMENT017","n":"Adept, for an Acting Mayor","r":37.1},
-{"t":"2026-12-05T16:55:45Z","g":1658290,"a":"ACHIEVEMENT007","n":"The Lava Mantor Wyrm","r":37.2}
+{"t":"2026-12-05T16:55:45Z","g":1658290,"a":"ACHIEVEMENT007","n":"The Lava Mantor Wyrm","r":37.2},
+{"t":"2026-12-06T06:14:38Z","g":1658290,"a":"ACHIEVEMENT034","n":"Money, Money, Money","r":36.9}
 ]}

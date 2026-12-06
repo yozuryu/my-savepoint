@@ -37806,7 +37806,7 @@
                     "unlockedAt": null,
                     "iconUrl": "012b5f31941bf4497be19309cc5105134fc803d2.jpg",
                     "iconGrayUrl": "74b003fdf5f0dd98967e103aa13969b18e389093.jpg",
-                    "globalPct": 43.3
+                    "globalPct": 43.4
                 },
                 {
                     "apiName": "unlock_mocha",
@@ -38317,14 +38317,23 @@
             "appId": 1658290,
             "hasAchievements": true,
             "total": 50,
-            "unlocked": 24,
+            "unlocked": 25,
             "gameName": "Eiyuden Chronicle: Rising",
             "playtimeForever": 645,
-            "lastPlayedTs": "2026-12-05T17:19:30.000Z",
+            "lastPlayedTs": "2026-12-06T06:00:22.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/449ec8f09bf72c9f8e00c113c1e12a7c70a86de4.jpg",
-            "lastUnlockedAt": "2026-12-05T16:55:45.000Z",
-            "lastUnlockName": "The Lava Mantor Wyrm",
+            "lastUnlockedAt": "2026-12-06T06:14:38.000Z",
+            "lastUnlockName": "Money, Money, Money",
             "preview": [
+                {
+                    "apiName": "ACHIEVEMENT034",
+                    "displayName": "Money, Money, Money",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-06T06:14:38.000Z",
+                    "iconUrl": "f9dc54d6e0b3a284a3f4cb21795b7c542598bb63.jpg",
+                    "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
+                    "globalPct": 36.9
+                },
                 {
                     "apiName": "ACHIEVEMENT007",
                     "displayName": "The Lava Mantor Wyrm",
@@ -38332,7 +38341,7 @@
                     "unlockedAt": "2026-12-05T16:55:45.000Z",
                     "iconUrl": "7813495782ac628cd48d32498280411ff6fbee45.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 37.2
+                    "globalPct": 37.3
                 },
                 {
                     "apiName": "ACHIEVEMENT017",
@@ -38368,16 +38377,7 @@
                     "unlockedAt": "2026-12-05T16:48:14.000Z",
                     "iconUrl": "9cd4ffa0a3efc157daa5df529a2823b160e19529.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 38
-                },
-                {
-                    "apiName": "ACHIEVEMENT042",
-                    "displayName": "The Quarry...On Foot!",
-                    "unlocked": true,
-                    "unlockedAt": "2026-12-05T16:38:51.000Z",
-                    "iconUrl": "b85fc6c3105bcf5c94a7ddedbb30e62becf14573.jpg",
-                    "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 33.8
+                    "globalPct": 38.1
                 }
             ]
         },
