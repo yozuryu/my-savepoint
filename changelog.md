@@ -2,12 +2,12 @@
 
 ## v26.12.07
 
-Share cards show the cover art of Steam games that keep it under another name
+Share cards find Steam covers that moved, and skip the cover designs for games without one
 
 ### Steam
 
-- fix: **Share cards** show the cover of games like Resonance of Fate
-  18 games keep their cover under another name on Steam; it's now found. A game with no cover at all skips the cover designs instead of showing an empty card.
+- fix: **Share cards** no longer show an empty cover
+  A cover Steam moved is found again. A game with no cover (Resonance of Fate, Tokyo Xanadu eX+) skips Poster, Plate, Cover story and Split instead of showing an empty card or Steam's blurred stand-in.
 
 ### Pipelines
 
