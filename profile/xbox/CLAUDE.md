@@ -34,6 +34,7 @@ Built from `profile/steam/` and kept structurally parallel to it. When changing 
 ## Series
 - `data/xbox/series.json` (hand-made in the admin, Xbox → Series; same shape as RA's: `{ id, name, gameIds, showProgress, coverGameId }`, ids are titleIds). The tab only appears when a series has `SERIES_MIN` (3) of its games in `games/index.json`
 - `buildSeries()` → cards (`.scard`, the square title icon, hero art behind, `.smooth` = no pixelated scaling) and `SeriesSheet` (the shared `SheetHead` with status tags and the Games meter; gamerscore · achievements · %, latest unlock from the index's `lastUnlockName`, groups In progress · Completed · Beaten · Not started · No achievements). Beaten = the win-condition games (`beatenGames`). Completed games use `CompletedRow` (`.smast` band: `perfectGames[].completedAt` and the last achievement unlocked, which is not the rarest). Opening a game sets `seriesBack`; `AchievementModal` then shows `.sheet-back`
+- **Share** (in the series sheet header once something is started): `ShareButton spec={seriesShare(…)}` (`assets/sheet.js`), the series share cards (root CLAUDE.md "Share cards")
 - Same code as the Steam page (keep them in step), RA's version in `profile/ra/app.js`
 
 ## Activity tab
