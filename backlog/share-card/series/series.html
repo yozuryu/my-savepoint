@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Series share cards: four designs</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&display=swap">
+<style>
+/* ── Tokens and base classes copied from assets/share-cards.css (:host there = :root here) ── */
+:root {
+  --base: #080c14; --panel: #101724; --line: rgba(255,255,255,.12);
+  --ink: #fff; --ink2: #c6d4df; --ink3: #8f98a0;
+  --gold: #e5b143; --silver: #b8c4ce; --steam: #66c0f4; --ra: #e5b143; --xbox: #52b043;
+  --sans: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --disp: 'Oxanium', 'Segoe UI', system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: #05070b; font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: antialiased; }
+img { max-width: none; display: block; }
+.px { image-rendering: pixelated; }
+.num { font-family: var(--disp); font-weight: 700; font-variant-numeric: tabular-nums; line-height: .9; letter-spacing: -.01em; }
+.lab { font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .18em; font-size: 28px; }
+.c { color: var(--c); }
+.card { position: relative; overflow: hidden; background: var(--base); color: var(--ink); --c: var(--steam); }
+.story { width: 1080px; height: 1920px; } .post { width: 1080px; height: 1350px; } .wide { width: 1200px; height: 630px; }
+.bg { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px); object-fit: cover; filter: blur(50px) brightness(.26) saturate(1.2); }
+.scrim { position: absolute; inset: 0; background: linear-gradient(rgba(8,12,20,.6), rgba(8,12,20,.25) 45%, rgba(8,12,20,.75)); }
+.safe { position: absolute; left: 72px; right: 72px; top: 262px; bottom: 250px; display: flex; flex-direction: column; }   /* Instagram's bars: content between y=262 and y=1670 */
+.post .safe { left: 64px; right: 64px; top: 64px; bottom: 60px; }
+.wide .l { position: absolute; left: 40px; top: 40px; bottom: 40px; width: 412px; display: flex; flex-direction: column; }
+.wide .rt { position: absolute; left: 492px; right: 40px; top: 40px; bottom: 40px; display: flex; flex-direction: column; }   /* 668 × 550 */
+.sp { flex: 1; }
+h1 { font-weight: 800; letter-spacing: -.02em; line-height: 1.02; text-wrap: balance; margin-top: 12px; }
+.id { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 600; white-space: nowrap; margin-top: 36px; }
+.id .av { width: 56px; height: 56px; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); }
+.id i { width: 2px; height: 30px; background: currentColor; opacity: .3; }
+.id .mk { width: 38px; height: 38px; margin-right: -6px; }
+.id span { font-family: var(--disp); font-weight: 700; letter-spacing: .02em; }
+.wide .lab { font-size: 18px; letter-spacing: .14em; }
+.wide .id { font-size: 24px; gap: 12px; margin-top: 20px; } .wide .id .av { width: 44px; height: 44px; } .wide .id .mk { width: 30px; height: 30px; margin-right: -4px; } .wide .id i { height: 24px; }
+.post .id { margin-top: 28px; }
+
+/* ── Shared series pieces ── */
+.cnt { font-size: 30px; line-height: 1.35; color: var(--ink2); margin-top: 14px; } .cnt b { color: #fff; font-weight: 700; } .cnt b.c { color: var(--c); }
+.wide .cnt { font-size: 22px; margin-top: 10px; }
+/* The series as cells, one per game. Solid = finished, part filled = in progress. The accent is the best state reached; the rest is white */
+.cells { display: flex; margin-top: 22px; flex-shrink: 0; } .cells i { flex: 1; background: rgba(255,255,255,.14); overflow: hidden; } .cells i b { display: block; height: 100%; background: rgba(255,255,255,.82); } .cells i b.p { background: rgba(255,255,255,.5); } .cells i b.on { background: var(--c); }
+.k { font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .16em; font-size: 24px; color: var(--c); } .k.dim { color: var(--ink3); }
+.wide .k { font-size: 17px; }
+.pic { position: relative; overflow: hidden; flex-shrink: 0; background: var(--panel); }
+.pic .fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pic .fill.blur { inset: -30px; width: calc(100% + 60px); height: calc(100% + 60px); filter: blur(22px) brightness(.5) saturate(1.2); }
+.pic .mid { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 32px; }
+.pic .mid img { flex-shrink: 0; box-shadow: 0 8px 30px rgba(0,0,0,.5); }
+.pic.best { box-shadow: 0 0 0 3px var(--c); }
+.cv { flex-shrink: 0; object-fit: cover; background: var(--panel); } .cv.best { box-shadow: 0 0 0 3px var(--c); }
+.plus { display: grid; place-items: center; flex-shrink: 0; font-family: var(--disp); font-weight: 700; color: var(--ink2); background: rgba(255,255,255,.07); box-shadow: inset 0 0 0 2px var(--line); font-size: 34px; }
+.bar { height: 8px; background: rgba(255,255,255,.16); overflow: hidden; } .bar b { display: block; height: 100%; background: rgba(255,255,255,.82); min-width: 8px; } .bar b.on { background: var(--c); }
+.one { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.tly { display: flex; gap: 30px; } .tly b { display: block; font-size: 46px; white-space: nowrap; } .tly b small { font-size: .55em; color: var(--ink3); margin-left: 2px; } .tly span { display: block; font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: 16px; color: var(--ink3); margin-top: 8px; }
+/* ── A · Lead: the game you got furthest in, big; the rest of the series as context ── */
+.va .lead { margin-top: 40px; }
+.va .cap { display: flex; align-items: flex-end; gap: 28px; margin-top: 26px; } .va .cap .tx { flex: 1; min-width: 0; }
+.va .hn { display: block; font-size: 54px; font-weight: 800; letter-spacing: -.02em; line-height: 1.06; margin: 8px 0 8px; text-wrap: balance; }
+.va .cap p { font-size: 28px; color: var(--ink2); } .va .cap p b { color: #fff; }
+.va .cap .num { font-size: 150px; color: var(--c); letter-spacing: -.03em; } .va .cap .num small { font-size: .42em; margin-left: 4px; }
+.va .also { margin-top: 18px; display: flex; gap: 14px; } .va .also > div { display: flex; flex-direction: column; gap: 8px; }
+.va .also span { font-family: var(--disp); font-weight: 600; font-size: 24px; color: var(--ink2); white-space: nowrap; } .va .also span.c { color: var(--c); }
+.va .also .plus { width: 96px; height: 96px; }
+.va .rest { font-size: 26px; color: var(--ink2); margin-top: 18px; } .va .rest b { color: #fff; }
+.va.story .lead { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; } .va.story .lead .pic { flex: 1 1 0; height: auto !important; min-height: 400px; max-height: 520px; } .va.story .k.dim { margin-top: 30px; }
+.va.wide .hn { text-wrap: nowrap; }
+.va.wide .cap { margin-top: 14px; gap: 18px; } .va.wide .hn { font-size: 34px; margin: 4px 0 3px; } .va.wide .cap p { font-size: 20px; } .va.wide .cap .num { font-size: 88px; }
+.va.wide .also { margin-top: 0; gap: 10px; } .va.wide .rest { font-size: 20px; margin-top: 12px; } .va.wide .lead { margin: 0; }
+
+/* ── B · Shelf: every started game as a tile, full rows only; the untouched ones are a count ── */
+.vb .grid { display: flex; flex-direction: column; margin-top: 34px; gap: 22px; } .vb .grow { display: flex; gap: 32px; }
+.vb .tile { min-width: 0; } .vb .tc { display: flex; align-items: baseline; gap: 14px; margin: 12px 0 9px; }
+.vb .tc b { flex: 1; min-width: 0; font-size: 26px; font-weight: 700; } .vb .tc span { font-family: var(--disp); font-weight: 700; font-size: 26px; color: #fff; white-space: nowrap; } .vb .tc span.c { color: var(--c); }
+.vb .more { display: flex; flex-direction: column; justify-content: center; gap: 13px; } .vb .mrow { display: flex; gap: 10px; } .vb.wide .more { justify-content: center; }
+.vb .foot { font-size: 26px; color: var(--ink2); margin-top: 14px; } .vb .foot b { color: #fff; }
+.vb.wide .grid { margin: 0; gap: 20px; } .vb.wide .grow { gap: 16px; } .vb.wide .tc { margin: 7px 0 6px; gap: 10px; } .vb.wide .tc b, .vb.wide .tc span { font-size: 22px; } .vb.wide .bar { height: 5px; }
+.vb.wide .foot { font-size: 20px; margin-top: 12px; }
+
+/* ── C · Years: the series in the order you came to it, a row per year ── */
+.vc .span { display: flex; align-items: baseline; gap: 26px; font-size: 136px; color: var(--c); margin-top: 34px; letter-spacing: -.02em; } .vc .span i { font-style: normal; font-size: .5em; color: var(--ink2); }
+.vc .sub { font-size: 30px; color: var(--ink2); margin-top: 14px; } .vc .sub b { color: #fff; }
+.vc .rail { margin-top: 40px; display: flex; flex-direction: column; gap: 22px; }
+.vc .yg { display: flex; } .vc .y { width: 152px; flex-shrink: 0; font-size: 50px; padding-top: 22px; color: #fff; }
+.vc .ys { position: relative; flex: 1; min-width: 0; border-left: 4px solid rgba(255,255,255,.2); padding-left: 32px; display: flex; flex-direction: column; gap: 16px; }
+.vc .ys::before { content: ''; position: absolute; left: -12px; top: 38px; width: 20px; height: 20px; background: var(--c); }
+.vc .ln { display: flex; align-items: center; gap: 24px; } .vc .ln > div { min-width: 0; flex: 1; }
+.vc .ln b { display: block; font-size: 32px; font-weight: 700; } .vc .ln span { display: block; font-size: 25px; color: var(--ink2); margin-top: 5px; } .vc .ln span u { text-decoration: none; font-weight: 700; color: #fff; } .vc .ln span u.c { color: var(--c); }
+.vc .big .ln b { font-size: 40px; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.1; } .vc .big .ln span { font-size: 28px; margin-top: 10px; }
+.vc .big .y { padding-top: 66px; } .vc .big .ys::before { top: 86px; } .vc .rail.big { gap: 40px; }
+.vc .strip .ys { flex-direction: row; gap: 14px; } .vc .strip .tx { flex: 1; min-width: 0; margin-left: 10px; padding-top: 14px; } .vc .strip .tx b { display: block; font-size: 30px; font-weight: 700; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; } .vc .strip .tx span { display: block; font-size: 24px; color: var(--ink2); margin-top: 4px; } .vc .cc { display: flex; flex-direction: column; gap: 6px; }
+.vc .cc span { font-family: var(--disp); font-weight: 600; font-size: 23px; color: var(--ink2); white-space: nowrap; } .vc .cc span.c { color: var(--c); }
+.vc .cc b { font-size: 22px; font-weight: 700; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+/* wide: years left to right */
+.vc.wide .pad { position: absolute; left: 40px; right: 40px; top: 40px; bottom: 40px; display: flex; flex-direction: column; }
+.vc.wide .top { display: flex; align-items: flex-end; gap: 30px; } .vc.wide .top > div:first-child { flex: 1; min-width: 0; }
+.vc.wide .span { font-size: 76px; margin: 0; gap: 14px; white-space: nowrap; } .vc.wide .sub { font-size: 21px; margin-top: 6px; text-align: right; white-space: nowrap; }
+.vc.wide .axis { display: flex; flex-wrap: wrap; gap: 14px 22px; margin-top: 26px; } .vc.wide .cnt { margin-top: 0; } .vc.wide .cells { margin-top: 12px; }
+.vc.wide .yg { flex-direction: column; } .vc.wide .y { width: auto; font-size: 30px; padding: 0 0 7px; border-bottom: 3px solid rgba(255,255,255,.2); position: relative; margin-bottom: 12px; }
+.vc.wide .y::after { content: ''; position: absolute; left: 0; bottom: -8px; width: 13px; height: 13px; background: var(--c); }
+.vc.wide .y { padding-left: 0; } .vc.wide .ys { border: 0; padding: 0; flex-direction: row; flex-wrap: nowrap; gap: 12px; } .vc.wide .ys::before { display: none; }
+.vc.wide .cc { gap: 5px; } .vc.wide .cc span { font-size: 22px; }
+
+/* ── D · Branches: the sub-series, each with its own meter ── */
+.vd .tot { display: flex; align-items: flex-end; gap: 30px; margin-top: 30px; }
+.vd .tot .num { font-size: 210px; color: var(--c); letter-spacing: -.03em; } .vd .tot .num small { font-size: .42em; color: var(--ink2); letter-spacing: 0; margin-left: 6px; }
+.vd .tot p { font-size: 30px; line-height: 1.42; color: var(--ink2); padding-bottom: 8px; } .vd .tot p b { color: #fff; }
+.vd .rows { display: flex; flex-direction: column; margin-top: 34px; flex-shrink: 0; }
+.vd .row { position: relative; display: flex; align-items: center; background: rgba(8,12,20,.5); box-shadow: inset 0 0 0 2px var(--line); overflow: hidden; }
+.vd .row .tx { flex: 1; min-width: 0; padding: 0 26px; } .vd .row .tx b { display: block; font-size: 32px; font-weight: 700; }
+.vd .row .cells { margin-top: 10px; height: 14px; gap: 4px; } .vd .row .cells i { max-width: 46px; }
+.vd .row .n { font-family: var(--disp); font-weight: 700; font-size: 44px; width: 150px; text-align: right; padding-right: 26px; white-space: nowrap; flex-shrink: 0; } .vd .row .n small { font-size: .6em; color: var(--ink3); }
+.vd .row .art { position: relative; flex-shrink: 0; align-self: stretch; overflow: hidden; } .vd .row .art img.fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.vd .row .art::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,12,20,.95), rgba(8,12,20,0) 45%); }
+.vd .row .art.ra::after { display: none; } .vd .row .art.ra { display: flex; align-items: center; justify-content: flex-end; }
+.vd .row .tx p { font-size: 24px; color: var(--ink2); margin-top: 4px; } .vd .row .art.ra { justify-content: center; }
+.vd .dead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 26px; margin-top: 14px; } .vd .dead span { font-size: 26px; color: var(--ink2); white-space: nowrap; } .vd .dead span b { font-family: var(--disp); color: var(--ink3); margin-left: 4px; } .vd .dead .k { font-size: 22px; color: var(--ink3); }
+.vd.wide .row .tx p { font-size: 20px; margin-top: 2px; } .vd.wide .dead { gap: 0 18px; margin-top: 0; } .vd.wide .dead span { font-size: 21px; } .vd.wide .dead .k { font-size: 16px; }
+.vd.wide .tot { margin-top: 0; gap: 16px; } .vd.wide .tot .num { font-size: 124px; } .vd.wide .tot p { font-size: 20px; padding-bottom: 2px; line-height: 1.35; }
+.vd.wide .rows { margin: 0; } .vd.wide .rt { justify-content: center; } .vd.wide .row .tx { padding: 0 16px; } .vd.wide .row .tx b { font-size: 24px; } .vd.wide .row .cells { height: 9px; margin-top: 6px; gap: 3px; } .vd.wide .row .cells i { max-width: 30px; }
+.vd.wide .row .n { font-size: 30px; width: 104px; padding-right: 16px; } .vd.wide .facts { font-size: 20px; color: var(--ink2); line-height: 1.4; margin-top: 12px; } .vd.wide .facts b { color: #fff; }
+
+/* ── The sheet (no query) ── */
+.sheet { padding: 36px 40px 60px; width: 2000px; }
+.sheet > h2 { font: 700 34px var(--disp); margin-bottom: 6px; } .sheet > p { color: var(--ink2); font-size: 18px; margin-bottom: 8px; }
+.sheet h3 { font: 600 22px var(--disp); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 34px 0 14px; }
+.sheet .srow { display: flex; gap: 20px; } .sheet .col { display: flex; flex-direction: column; gap: 6px; }
+.sheet .fr { position: relative; overflow: hidden; flex-shrink: 0; } .sheet .fr > .card { transform-origin: 0 0; position: absolute; left: 0; top: 0; }
+.sheet .cap { font: 600 14px var(--disp); letter-spacing: .1em; text-transform: uppercase; color: var(--ink3); margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="data.js"></script>
+<script>
+// ?d=a|b|c|d & s=<series key> & k=story|post|wide → one card at real size (for screenshots); no query → the sheet
+const ASSETS = '../../../assets/', CDN = 'https://cdn.akamai.steamstatic.com/steam/apps';
+const ctx = { user: SERIES.user, avatar: ASSETS + 'avatar.png', mark: ASSETS + 'favicon.svg' };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const xboxImg = (url, w) => !url ? url : url.includes('store-images.s-microsoft.com') ? `${url}${url.includes('?') ? '&' : '?'}w=${w}` : url.includes('images-eds') ? `${url}&w=${[64, 128, 150, 200, 208, 300, 424].find(x => x >= w) ?? 424}` : url;
+const hm = m => m >= 600 ? `${Math.round(m / 60).toLocaleString('en')}h` : m >= 60 ? `${Math.floor(m / 60)}h ${m % 60}m` : `${m}m`;
+const pctL = p => p > 0 && p < 1 ? '<1%' : `${Math.floor(p)}%`;
+const DONE = { ra: 'Mastered', steam: 'Perfect', xbox: 'Completed' };
+const CON = { 'SNES/Super Famicom': 'SNES', 'NES/Famicom': 'NES', 'PlayStation Portable': 'PSP', 'PlayStation': 'PS1', 'PlayStation 2': 'PS2', 'Game Boy Advance': 'GBA', 'Game Boy Color': 'GBC', 'Nintendo DS': 'DS', 'Genesis/Mega Drive': 'Genesis' };
+const plat = (g, short) => g.p === 'steam' ? 'Steam' : g.p === 'xbox' ? 'Xbox' : (short ? CON[g.console] : 0) || g.console || 'RetroAchievements';
+const title = g => g.title.replace(/[™®]/g, '').replace(/\s+/g, ' ').trim();
+// In a tile or a line the series name is already on the card: "The Legend of Heroes: Trails in the Sky" → "Trails in the Sky" (only when enough is left to be a name)
+const shortT = (g, m) => { const t = title(g), n = m.name.toLowerCase(); if (!t.toLowerCase().startsWith(n)) return t; const r = t.slice(n.length).replace(/^[\s:\-–]+/, ''); return r.length >= 8 ? r : t; };
+// An image that tries the next address when one fails (Steam's library_hero is missing for some games)
+window.fb = img => { const l = (img.dataset.fb || '').split('|').filter(Boolean); if (l.length) { img.dataset.fb = l.slice(1).join('|'); img.src = l[0]; } else { img.style.visibility = 'hidden'; img.dataset.failed = 1; } };
+
+// ── The series model: every game with its state; the accent is the best state reached in the series ──
+function model(key) {
+    const s = SERIES.series.find(x => x.key === key), RANK = { done: 0, beaten: 1, progress: 2, none: 3 };
+    const games = s.games.map(g => { const hasAch = g.total > 0, done = hasAch && g.unlocked >= g.total, started = hasAch && g.unlocked > 0;
+        const st = done ? 'done' : started && g.beaten ? 'beaten' : started ? 'progress' : 'none';
+        return { ...g, st, rank: RANK[st], pct: hasAch ? g.unlocked / g.total * 100 : 0 }; })
+        .sort((a, b) => a.rank - b.rank || b.pct - a.pct || b.lastMs - a.lastMs);
+    const n = st => games.filter(g => g.st === st).length, started = games.filter(g => g.st !== 'none');
+    const best = n('done') ? 'done' : n('beaten') ? 'beaten' : 'progress';
+    const doneP = [...new Set(games.filter(g => g.st === 'done').map(g => g.p))];
+    const m = { key, name: s.name, games, started, best, total: games.length, done: n('done'), beaten: n('beaten'), progress: n('progress'), none: n('none'),
+        c: { done: 'var(--gold)', beaten: 'var(--silver)', progress: 'var(--steam)' }[best],
+        doneWord: doneP.length === 1 ? DONE[doneP[0]].toLowerCase() : 'completed',
+        minutes: games.reduce((t, g) => t + (g.minutes || 0), 0), ach: started.reduce((t, g) => t + g.unlocked, 0), achTotal: games.reduce((t, g) => t + g.total, 0),
+        lead: started[0], groups: s.groups };
+    return m;
+}
+const stWord = (g, long) => g.st === 'done' ? `★ ${long ? DONE[g.p] : '100%'}` : g.st === 'beaten' ? `Beaten${long ? ' · ' + pctL(g.pct) : ''}` : pctL(g.pct);
+const on = (m, g) => g.st === m.best && g.st !== 'progress' ? ' best' : '';
+const counts = m => [`${m.total} games`, m.done && `<b class="${m.best === 'done' ? 'c' : ''}">★ ${m.done} ${m.doneWord}</b>`, m.beaten && `<b class="${m.best === 'beaten' ? 'c' : ''}">${m.beaten} beaten</b>`, m.progress && `<b class="${m.best === 'progress' ? 'c' : ''}">${m.progress} in progress</b>`].filter(Boolean).map(x => `<span style="white-space:nowrap">${x}</span>`).join(' · ');
+const cells = (games, m, gap = 4, h = 22) => `<div class="cells" style="gap:${gap}px;height:${h}px">${games.map(g => `<i>${g.st === 'none' ? '' : `<b class="${g.st === m.best ? 'on' : g.st === 'progress' ? 'p' : ''}" style="width:${g.st === 'progress' ? Math.max(18, g.pct) : 100}%"></b>`}</i>`).join('')}</div>`;
+const ident = () => `<div class="id"><img class="av" src="${ctx.avatar}" alt=""><b>${esc(ctx.user)}</b><i></i><img class="mk" src="${ctx.mark}" alt=""><span>Savepoint</span></div>`;
+const S = id => ({ hero: `${CDN}/${id}/library_hero.jpg`, cap: `${CDN}/${id}/capsule_616x353.jpg`, head: `${CDN}/${id}/header.jpg` });
+const bgUrl = g => g.p === 'steam' ? S(g.id).head : g.p === 'xbox' ? xboxImg(g.art || g.icon, 640) : g.shot || g.icon;
+const bgs = m => `<img class="bg" src="${bgUrl(m.lead)}" alt=""><div class="scrim"></div>`;
+// A game's art in a w × h box. Steam: the hero when the box is wider than the banner, else the banner (it has the logo on it).
+// Xbox: the store hero at a width. RA: the icon at a whole multiple of 96px on its own blurred screenshot (SteamGridDB sends no CORS).
+function pic(g, w, h, m, pair) {
+    const st = `width:${w}px;height:${h}px`, cls = `pic${m ? on(m, g) : ''}`;
+    if (g.p === 'steam') { const a = S(g.id), l = w > 470 ? [a.hero, a.cap, a.head] : [g.headerUrl || a.head, a.cap];
+        return `<div class="${cls}" style="${st}"><img class="fill" src="${l[0]}" data-fb="${l.slice(1).join('|')}" onerror="fb(this)" alt=""></div>`; }
+    if (g.p === 'xbox') return `<div class="${cls}" style="${st}"><img class="fill" src="${xboxImg(g.art, w > 640 ? 1080 : 640)}" data-fb="${xboxImg(g.icon, 300)}" onerror="fb(this)" alt=""></div>`;
+    const n = Math.max(1, Math.min(4, Math.floor((h - 12) / 96))), s = n * 96;
+    return `<div class="${cls}" style="${st}"><img class="fill blur" src="${g.shot || g.icon}" alt=""><div class="mid"><img class="px" style="width:${s}px;height:${s}px" src="${g.icon}" alt="">
+        ${pair && g.shot ? `<img class="px" src="${g.shot}" style="display:none" data-box="${w - s - 96},${h}" onload="shotFit(this)" alt="">` : ''}</div></div>`;
+}
+// The screenshot beside the icon, at the largest whole multiple that fits
+window.shotFit = img => { const [W, H0] = img.dataset.box.split(',').map(Number), H = Math.min(H0, img.closest('.pic').clientHeight || H0), k = Math.floor(Math.min(W / img.naturalWidth, H / img.naturalHeight));
+    if (k >= 1) { img.style.width = img.naturalWidth * k + 'px'; img.style.height = img.naturalHeight * k + 'px'; img.style.display = ''; } };
+// A small cover at height h: Steam banner (460 × 215), RA icon (h = 96 or 192), Xbox box art (square)
+const covW = (g, h) => g.p === 'steam' ? Math.round(h * 460 / 215) : h;
+const cov = (g, h, m) => { const st = `width:${covW(g, h)}px;height:${h}px`, b = m ? on(m, g) : '';
+    return g.p === 'steam' ? `<img class="cv${b}" style="${st}" src="${g.headerUrl || S(g.id).head}" data-fb="${S(g.id).cap}" onerror="fb(this)" alt="">`
+        : g.p === 'ra' ? `<img class="cv px${b}" style="${st}" src="${g.icon}" alt="">` : `<img class="cv${b}" style="${st}" src="${xboxImg(g.icon, 300)}" alt="">`; };
+// As many covers as fit in `width`, the last place counting the rest
+function fitCovers(list, width, h, gap) { const out = []; let x = 0;
+    for (const g of list) { const w = covW(g, h); if (x + w > width) break; out.push(g); x += w + gap; }
+    if (out.length < list.length) { while (out.length && x + h > width) x -= covW(out.pop(), h) + gap; }
+    return [out, list.length - out.length]; }
+const head = (m, f) => `<div class="lab c">Series</div><h1 data-fit="${f}">${esc(m.name)}</h1>`;
+const tally = m => `<div class="tly">${m.minutes ? `<div><b class="num">${hm(m.minutes)}</b><span>played</span></div>` : ''}<div><b class="num">${m.ach.toLocaleString('en')}</b><span>unlocks</span></div><div><b class="num">${m.started.length}<small>/${m.total}</small></b><span>started</span></div></div>`;
+const leftCol = (m, extra = '') => `<div class="l">${head(m, '66,34,2')}<p class="cnt">${counts(m)}</p><div class="sp"></div>${tally(m)}${extra}${cells(m.games, m, m.total > 40 ? 2 : 3, 14)}${ident()}</div>`;
+
+// ── A · Lead ──
+function leadCard(m, k) {
+    const g = m.lead, wide = k === 'wide', others = m.started.slice(1);
+    const kick = `${g.st === 'done' ? '★ ' + DONE[g.p] : g.st === 'beaten' ? 'Beaten' : 'Furthest in'} · ${esc(plat(g))}`;
+    const cap = `<div class="cap"><div class="tx"><div class="k">${kick}</div><b class="hn${wide ? ' one' : ''}" data-fit="${wide ? '34,24,1' : '54,36,2'}">${esc(shortT(g, m))}</b>
+        <p><b>${g.unlocked}</b> of ${g.total} achievements${g.minutes ? ` · <b>${hm(g.minutes)}</b> played` : ''}</p></div><div class="num">${Math.floor(g.pct)}<small>%</small></div></div>`;
+    // A few others: their covers at double size (story); else one line of small covers, the last place counting the rest
+    const ch = !wide && others.reduce((x, o) => x + covW(o, 192) + 14, -14) <= 936 ? 192 : 96, [show, more] = fitCovers(others, wide ? 668 : 936, ch, wide ? 10 : 14);
+    const also = !others.length ? '' : `<div class="also">${show.map(o => `<div>${cov(o, ch, m)}${wide ? '' : `<span class="${o.st === m.best ? 'c' : ''}">${stWord(o)}</span>`}</div>`).join('')}${more ? `<div><div class="plus">+${more}</div></div>` : ''}</div>`;
+    const rest = '';
+    if (!wide) return `<div class="card story v va" style="--c:${m.c}">${bgs(m)}<div class="safe">${head(m, '108,60,2')}<p class="cnt">${counts(m)}</p>${cells(m.games, m)}
+        <div class="lead">${pic(g, 936, 520, null, true)}${cap}</div>${others.length ? `<div class="k dim">Also started</div>` : ''}${also}${m.none ? `<p class="rest"><b>${m.none}</b> not started</p>` : ''}${ident()}</div></div>`;
+    return `<div class="card wide v va" style="--c:${m.c}">${bgs(m)}${leftCol(m, rest)}<div class="rt"><div class="lead">${pic(g, 668, 330, null, true)}${cap}</div><div class="sp"></div>${also}</div></div>`;
+}
+
+// ── B · Shelf ──
+// R rows, each one tile or two. Every row is full: few games get whole rows, more share them, past 2R the last place counts the rest
+function shelfRows(list, R) { const n = list.length, split = Math.max(0, Math.min(R, n - R)), full = Math.min(n, R) - split, cap = full + split * 2;
+    const items = n > cap ? [...list.slice(0, cap - 1), { more: list.slice(cap - 1) }] : list, rows = []; let i = 0;
+    for (let r = 0; r < full; r++) rows.push([items[i++]]); for (let r = 0; r < split; r++) rows.push([items[i++], items[i++]]);
+    return rows; }
+function shelfCard(m, k) {
+    const wide = k === 'wide', W = wide ? 668 : 952, gap = wide ? 16 : 32, H = wide ? 124 : m.started.length <= 2 ? 300 : 205;
+    // Past the last full tile: the other started games as small covers, two lines of them on a post
+    const moreTile = (l, w) => { const [r1, x1] = fitCovers(l, w, 96, 10), two = !wide && x1 > 0, [r2, x2] = two ? fitCovers(l.slice(r1.length), w, 96, 10) : [[], x1];
+        const line = (r, x) => `<div class="mrow">${r.map(g => cov(g, 96, m)).join('')}${x ? `<div class="plus" style="width:96px;height:96px">+${x}</div>` : ''}</div>`;
+        return `<div class="tile" style="width:${w}px"><div class="more" style="height:${H}px">${line(r1, two ? 0 : x2)}${two ? line(r2, x2) : ''}</div><div class="tc"><b class="one">${l.length} more started</b></div></div>`; };
+    const tile = (g, w) => g.more ? moreTile(g.more, w)
+        : `<div class="tile" style="width:${w}px">${pic(g, w, H, m)}<div class="tc"><b class="one">${esc(shortT(g, m))}</b><span class="${g.st === m.best ? 'c' : ''}">${stWord(g, w > 400)}</span></div><div class="bar"><b class="${g.st === m.best ? 'on' : ''}" style="width:${g.pct}%"></b></div></div>`;
+    const grid = `<div class="grid">${shelfRows(m.started, 3).map(r => `<div class="grow">${r.map(g => tile(g, r.length === 1 ? W : (W - gap) / 2)).join('')}</div>`).join('')}</div>`;
+    const foot = `<p class="foot"><b>${m.started.length}</b> of ${m.total} started${m.minutes ? ` · <b>${hm(m.minutes)}</b> played` : ''} · <b>${m.ach.toLocaleString('en')}</b> unlocks</p>`;
+    if (!wide) return `<div class="card post v vb" style="--c:${m.c}">${bgs(m)}<div class="safe">${head(m, '92,52,1')}<p class="cnt">${counts(m)}</p>${grid}<div class="sp"></div>${cells(m.games, m, 4, 16)}${foot}${ident()}</div></div>`;
+    return `<div class="card wide v vb" style="--c:${m.c}">${bgs(m)}${leftCol(m)}<div class="rt">${grid}</div></div>`;
+}
+
+// ── C · Years ──
+function yearsCard(m, k) {
+    const wide = k === 'wide', yr = t => new Date(t).getFullYear();
+    const list = m.started.map(g => ({ ...g, y: yr(g.first || g.lastMs) })).sort((a, b) => (a.first || a.lastMs) - (b.first || b.lastMs));
+    const y0 = list[0].y, y1 = Math.max(...list.map(g => yr(g.lastMs))), years = [...new Set(list.map(g => g.y))].map(y => [y, list.filter(g => g.y === y)]);
+    const span = `<div class="span num">${y0}${y1 > y0 ? `<i>→</i>${y1}` : ''}</div>`;
+    const sub = `<b>${list.length}</b> of ${m.total} games started${m.minutes ? ` · <b>${hm(m.minutes)}</b> played` : ''}`;
+    const state = g => `<u class="${g.st === m.best ? 'c' : ''}">${stWord(g, true)}</u>`;
+    const mode = list.length <= 4 ? 'big' : list.length <= 7 && !wide ? 'lines' : 'strip', h = mode === 'big' ? 192 : 96;
+    if (!wide) {
+        // Every game is a line with its name while there is room (7 lines); past that the fullest years fold into a line of covers
+        const fold = new Set(), cost = () => years.reduce((n, [y, l]) => n + (fold.has(y) ? 1.3 : l.length), 0);
+        while (mode !== 'big' && cost() > 7) { const next = years.filter(([y, l]) => !fold.has(y) && l.length > 1).sort((a, b) => b[1].length - a[1].length)[0]; if (!next) break; fold.add(next[0]); }
+        const line = g => `<div class="ln">${cov(g, h, m)}<div><b class="one">${esc(shortT(g, m))}</b><span>${state(g)} · ${esc(plat(g, true))}${g.minutes ? ` · ${hm(g.minutes)}` : ''}</span></div></div>`;
+        const strip = l => { const r = [...l].sort((a, b) => a.rank - b.rank || b.pct - a.pct), [show, more] = fitCovers(r, 480, 96, 14);
+            return `${show.map(g => `<div class="cc">${cov(g, 96, m)}<span class="${g.st === m.best ? 'c' : ''}">${stWord(g)}</span></div>`).join('')}${more ? `<div class="plus" style="width:96px;height:96px">+${more}</div>` : ''}
+                <div class="tx"><b>${esc(shortT(r[0], m))}</b><span>and ${l.length - 1} more</span></div>`; };
+        return `<div class="card story v vc" style="--c:${m.c}">${bgs(m)}<div class="safe">${head(m, '96,56,2')}${span}<p class="sub">${sub}</p>
+            <div class="rail ${mode}">${years.map(([y, l]) => `<div class="yg${fold.has(y) ? ' strip' : ''}"><div class="y num">${y}</div><div class="ys">${fold.has(y) ? strip(l) : l.map(line).join('')}</div></div>`).join('')}</div><div class="sp"></div>${cells(m.games, m)}${ident()}</div></div>`; }
+    const oneRow = mode === 'strip' && years.reduce((x, [y, l]) => x + l.reduce((w, g) => w + covW(g, h) + 12, -12) + 22, -22) <= 1120;
+    const item = g => `<div class="cc" style="width:${covW(g, h)}px">${cov(g, h, m)}${mode === 'big' ? `<b>${esc(shortT(g, m))}</b>` : ''}<span class="${g.st === m.best ? 'c' : ''}">${stWord(g, mode === 'big')}</span></div>`;
+    return `<div class="card wide v vc" style="--c:${m.c}">${bgs(m)}<div class="pad"><div class="top"><div>${head(m, '60,34,1')}</div><div>${span}<p class="sub">${sub}</p></div></div>
+        <div class="axis ${mode}">${years.map(([y, l]) => `<div class="yg"><div class="y num">${y}</div><div class="ys">${l.map(item).join('')}</div></div>`).join('')}</div>${oneRow ? `<div class="sp"></div><p class="cnt">${counts(m)}</p>${cells(m.games, m, m.total > 40 ? 3 : 4, 16)}` : '<div class="sp"></div>'}${ident()}</div></div>`;
+}
+
+// ── D · Branches ──
+function branchCard(m, k) {
+    const wide = k === 'wide', inG = new Set((m.groups || []).flatMap(g => g.keys)), rest = m.games.filter(g => !inG.has(g.key));
+    const subs = [...(m.groups || []), ...(rest.length ? [{ name: 'Other', keys: rest.map(g => g.key) }] : [])].map(s => { const games = m.games.filter(g => s.keys.includes(g.key)); return { name: s.name, games, started: games.filter(g => g.st !== 'none') }; });
+    // Sub-series with something started get a row each, most started first; the untouched ones are one line of names
+    const live = subs.filter(s => s.started.length).sort((a, b) => b.started.length - a.started.length), dead = subs.filter(s => !s.started.length);
+    const n = live.length, gap = wide ? 8 : n <= 4 ? 16 : 10, H = wide ? Math.min(150, Math.floor((550 - (dead.length ? 38 : 0) - (n - 1) * gap) / n)) : n <= 2 ? 215 : n <= 4 ? 150 : n <= 5 ? 112 : 96;
+    const ic = H >= 204 ? 192 : 96, aw = wide ? Math.min(300, Math.round(H * 460 / 215)) : 300;
+    const art = g => H < 96 ? '' : g.p === 'ra' ? `<div class="art ra" style="width:${Math.max(H, 112)}px"><img class="px" style="width:${ic}px;height:${ic}px" src="${g.icon}" alt=""></div>`
+        : `<div class="art" style="width:${aw}px"><img class="fill" src="${g.p === 'steam' ? g.headerUrl || S(g.id).head : xboxImg(g.art, 640)}" alt=""></div>`;
+    const names = s => s.started.map(g => esc(shortT(g, m))).join(' · ');
+    const rows = `<div class="rows" style="gap:${gap}px">${live.map(s => `<div class="row" style="height:${H}px"><div class="tx"><b class="one">${esc(s.name)}</b>${H >= 112 ? `<p class="one">${names(s)}</p>` : ''}${cells(s.games, m)}</div>
+        <div class="n num">${s.started.length}<small>/${s.games.length}</small></div>${art(s.started[0])}</div>`).join('')}
+        ${dead.length ? `<div class="dead"><span class="k dim">Not started</span>${dead.map(s => `<span>${esc(s.name)} <b>${s.games.length}</b></span>`).join('')}</div>` : ''}</div>`;
+    const fin = [m.done && `<b>★ ${m.done}</b> ${m.doneWord}`, m.beaten && `<b>${m.beaten}</b> beaten`].filter(Boolean).join(' · ');
+    const tot = `<div class="tot"><div class="num">${m.started.length}<small>/${m.total}</small></div><p><b>games started</b>${wide ? '' : `<br>${fin ? fin + '<br>' : ''}${m.minutes ? `<b>${hm(m.minutes)}</b> played · ` : ''}<b>${m.ach}</b> unlocks`}</p></div>`;
+    if (!wide) return `<div class="card post v vd" style="--c:${m.c}">${bgs(m)}<div class="safe">${head(m, '92,52,1')}${tot}<div class="sp" style="flex:.4"></div>${rows}<div class="sp"></div>${ident()}</div></div>`;
+    return `<div class="card wide v vd" style="--c:${m.c}">${bgs(m)}<div class="l">${head(m, '66,34,2')}<div class="sp"></div>${tot}<p class="facts">${fin ? fin + '<br>' : ''}${m.minutes ? `<b>${hm(m.minutes)}</b> played · ` : ''}<b>${m.ach}</b> unlocks</p>${ident()}</div><div class="rt">${rows}</div></div>`;
+}
+
+const D = { a: ['Lead', leadCard, ['story', 'wide']], b: ['Shelf', shelfCard, ['post', 'wide']], c: ['Years', yearsCard, ['story', 'wide']], d: ['Branches', branchCard, ['post', 'wide']] };
+const FOR = { a: ['so', 'loh', 'ff', 'bl'], b: ['so', 'loh', 'ff', 'bl'], c: ['so', 'loh', 'ff', 'bl'], d: ['loh', 'ff', 'mm'] };
+const SIZE = { story: [1080, 1920], post: [1080, 1350], wide: [1200, 630] };
+// data-fit="max,min,lines": shrink from max until it fits (the fitter of assets/share-cards.js)
+function fit(root) {
+    root.querySelectorAll('[data-fit]').forEach(el => { const [max, min, lines, maxH = Infinity] = el.dataset.fit.split(',').map(Number); let s = max; el.style.fontSize = s + 'px';
+        const z = el.offsetWidth ? el.getBoundingClientRect().width / el.offsetWidth : 1;
+        const over = () => { const h = el.getBoundingClientRect().height / z; return h > parseFloat(getComputedStyle(el).lineHeight) * lines + 2 || h > maxH || el.scrollWidth > el.clientWidth + 1; };
+        while (over() && s > min) { s -= 2; el.style.fontSize = s + 'px'; } });
+}
+const q = new URLSearchParams(location.search), root = document.getElementById('root');
+if (q.get('d')) {
+    root.innerHTML = D[q.get('d')][1](model(q.get('s') || 'so'), q.get('k') || 'story');
+} else {
+    const Z = .3, fr = (html, k, cap) => `<div><div class="cap">${cap}</div><div class="fr" style="width:${SIZE[k][0] * Z}px;height:${SIZE[k][1] * Z}px">${html}</div></div>`;
+    root.className = 'sheet';
+    root.innerHTML = `<h2>Series share cards</h2><p>Four designs for a shared series, real data. A · Lead, B · Shelf, C · Years, D · Branches (sub-series only). One card: ?d=a|b|c|d&amp;s=so|loh|ff|bl|mm&amp;k=story|post|wide</p>` +
+        SERIES.series.map(s => { const m = model(s.key), ds = Object.keys(D).filter(d => FOR[d].includes(s.key));
+            const cards = k => ds.filter(d => D[d][2].includes(k)).map(d => fr(D[d][1](m, k), k, `${d.toUpperCase()} · ${D[d][0]} · ${k}`)).join('');
+            return `<h3>${esc(m.name)} · ${m.total} games · ${m.started.length} started · ${m.done} done · ${m.beaten} beaten</h3><div class="srow">${cards('story')}${cards('post')}<div class="col">${cards('wide')}</div></div>`; }).join('');
+    root.querySelectorAll('.fr > .card').forEach(c => { c.style.transform = `scale(${Z})`; });
+}
+(document.fonts?.ready ?? Promise.resolve()).then(() => fit(root));
+</script>
+</body>
+</html>
