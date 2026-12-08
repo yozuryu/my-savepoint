@@ -473,31 +473,25 @@
   },
   {
     "id": "hbab9c4838",
-    "name": "FromSoftware",
+    "name": "Souls",
     "gameIds": [
-      "ra:11348",
-      "ra:3316",
-      "ra:3308",
       "steam:335300",
       "steam:374320",
       "steam:2622380",
       "xbox:790047319",
-      "xbox:1892245301"
+      "xbox:1892245301",
+      "steam:678960",
+      "steam:378540",
+      "xbox:1679589975",
+      "xbox:1682965706",
+      "steam:774361",
+      "steam:1369630"
     ],
     "showProgress": true,
     "groups": [
       {
-        "id": "armored-core",
-        "name": "Armored Core",
-        "gameIds": [
-          "ra:11348",
-          "ra:3316",
-          "ra:3308"
-        ]
-      },
-      {
-        "id": "souls",
-        "name": "Souls",
+        "id": "soulsborne",
+        "name": "Soulsborne",
         "gameIds": [
           "steam:335300",
           "steam:374320",
@@ -505,8 +499,30 @@
           "xbox:790047319",
           "xbox:1892245301"
         ]
+      },
+      {
+        "id": "souls-like",
+        "name": "Souls-like",
+        "gameIds": [
+          "steam:678960",
+          "steam:378540",
+          "xbox:1679589975",
+          "xbox:1682965706",
+          "steam:774361",
+          "steam:1369630"
+        ]
       }
     ]
+  },
+  {
+    "id": "mxehtmh6",
+    "name": "Armored Core",
+    "gameIds": [
+      "ra:11348",
+      "ra:3316",
+      "ra:3308"
+    ],
+    "showProgress": true
   },
   {
     "id": "hbab9c4841",
