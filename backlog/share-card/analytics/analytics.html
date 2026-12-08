@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Analytics share cards: five designs</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&display=swap">
+<style>
+/* ── Tokens and base classes copied from assets/share-cards.css (:host there = :root here) ── */
+:root {
+  --base: #080c14; --panel: #101724; --line: rgba(255,255,255,.12);
+  --ink: #fff; --ink2: #c6d4df; --ink3: #8f98a0;
+  --gold: #e5b143; --silver: #b8c4ce; --steam: #66c0f4; --ra: #e5b143; --xbox: #52b043;
+  --sans: 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --disp: 'Oxanium', 'Segoe UI', system-ui, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+body { background: #05070b; font-family: var(--sans); color: var(--ink); -webkit-font-smoothing: antialiased; }
+img { max-width: none; display: block; }
+.px { image-rendering: pixelated; }
+.num { font-family: var(--disp); font-weight: 700; font-variant-numeric: tabular-nums; line-height: .9; letter-spacing: -.01em; }
+.num small { font-size: .42em; font-weight: 600; margin: 0 .1em 0 .04em; letter-spacing: 0; }
+.lab { font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .18em; font-size: 28px; white-space: nowrap; }
+.lab u { text-decoration: none; color: var(--ink2); }
+.c { color: var(--c); }
+.card { position: relative; overflow: hidden; background: var(--base); color: var(--ink); --c: var(--steam); }
+.story { width: 1080px; height: 1920px; } .post { width: 1080px; height: 1350px; } .wide { width: 1200px; height: 630px; }
+.bg { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px); object-fit: cover; filter: blur(50px) brightness(.26) saturate(1.2); }
+.scrim { position: absolute; inset: 0; background: linear-gradient(rgba(8,12,20,.6), rgba(8,12,20,.25) 45%, rgba(8,12,20,.75)); }
+.safe { position: absolute; left: 72px; right: 72px; top: 262px; bottom: 250px; display: flex; flex-direction: column; }   /* Instagram's bars: content between y=262 and y=1670 */
+.post .safe { left: 64px; right: 64px; top: 64px; bottom: 60px; }
+.wide .l { position: absolute; left: 40px; top: 40px; bottom: 40px; width: 412px; display: flex; flex-direction: column; }
+.wide .rc { position: absolute; left: 492px; right: 40px; top: 40px; bottom: 40px; display: flex; flex-direction: column; }   /* 668 × 550 */
+.wide .pad { position: absolute; left: 40px; right: 40px; top: 40px; bottom: 40px; display: flex; flex-direction: column; }
+.sp { flex: 1; }
+h1 { font-weight: 800; letter-spacing: -.02em; line-height: 1.04; text-wrap: balance; }
+.id { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 600; white-space: nowrap; margin-top: 36px; flex-shrink: 0; }
+.id .av { width: 56px; height: 56px; border-radius: 50%; border: 2px solid rgba(255,255,255,.55); }
+.id i { width: 2px; height: 30px; background: currentColor; opacity: .3; }
+.id .mk { width: 38px; height: 38px; margin-right: -6px; }
+.id span { font-family: var(--disp); font-weight: 700; letter-spacing: .02em; }
+.wide .lab { font-size: 18px; letter-spacing: .14em; }
+.wide .id { font-size: 24px; gap: 12px; margin-top: 20px; } .wide .id .av { width: 44px; height: 44px; } .wide .id .mk { width: 30px; height: 30px; margin-right: -4px; } .wide .id i { height: 24px; }
+.post .id { margin-top: 28px; }
+.sub { color: var(--ink2); } .sub b { color: #fff; font-weight: 700; }
+.one { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.k { font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .16em; font-size: 24px; color: var(--c); white-space: nowrap; } .k.dim { color: var(--ink3); }
+.wide .k { font-size: 17px; }
+/* RA title syntax (assets/share-cards.css) */
+.rtag { display: inline-block; font-style: normal; font-weight: 700; font-size: .6em; line-height: 1.15; letter-spacing: .07em; text-transform: uppercase;
+  white-space: nowrap; margin-left: .45em; padding: .14em .42em .1em; border-radius: 3px; vertical-align: .12em;
+  color: rgb(var(--t)); border: 1px solid rgba(var(--t), .4); background: rgba(var(--t), .13); }
+h1 .rtag, .hn .rtag { font-size: .3em; vertical-align: .55em; }
+.rt, .rsub:not(.blk) { display: inline !important; margin: 0 !important; padding: 0 !important; font-size: inherit !important; }
+.rt { color: inherit !important; } .rsub { color: #c8a84b !important; }
+.rsub.blk { display: block; font-size: .5em; line-height: 1.25; margin-top: .22em; letter-spacing: 0; font-weight: 700; }
+.rsub.blk .rtag { font-size: .62em; margin: 0 .55em 0 0; vertical-align: .14em; }
+/* A game's picture (series.html .pic): Steam / Xbox art, or the RA icon at a whole multiple of 96px on its own blurred screenshot */
+.pic { position: relative; overflow: hidden; flex-shrink: 0; background: var(--panel); }
+.pic .fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pic .fill.blur { inset: -30px; width: calc(100% + 60px); height: calc(100% + 60px); filter: blur(22px) brightness(.5) saturate(1.2); }
+.pic .mid { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.pic .mid img { flex-shrink: 0; box-shadow: 0 8px 30px rgba(0,0,0,.5); }
+.cv { flex-shrink: 0; object-fit: cover; background: var(--panel); }
+.bar { height: 8px; background: rgba(255,255,255,.16); overflow: hidden; } .bar b { display: block; height: 100%; background: rgba(255,255,255,.82); min-width: 6px; } .bar b.on { background: var(--c); }
+/* Facts: a number over its label (the Year cards' big3) */
+.f3 { display: flex; gap: 44px; flex-shrink: 0; } .f3 > div { min-width: 0; } .f3 b { display: block; font-size: 76px; white-space: nowrap; }
+.f3 span { display: block; font-family: var(--disp); font-weight: 600; text-transform: uppercase; letter-spacing: .14em; font-size: 22px; color: var(--ink2); margin-top: 12px; white-space: nowrap; }
+.story .f3 span, .post .f3 span { font-size: 24px; }
+.wide .f3 { gap: 26px; } .wide .f3 b { font-size: 46px; } .wide .f3 span { font-size: 16px; margin-top: 8px; letter-spacing: .12em; }
+
+/* ── A · Clock: the 24 hours as a ring, the busiest two hours of the week in the middle ── */
+.ring { position: relative; flex-shrink: 0; align-self: center; } .ring svg { display: block; width: 100%; height: 100%; }
+.ring .mid { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.ring .mid .k { color: #fff; } .ring .mid .num { color: var(--c); margin: .1em 0 .12em; white-space: nowrap; } .ring .mid p { color: var(--ink2); } .ring .mid p b { color: #fff; }
+.wd { display: flex; align-items: flex-end; flex-shrink: 0; } .wd > div { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; }
+.wd s { display: block; width: 100%; background: rgba(255,255,255,.26); text-decoration: none; min-height: 4px; } .wd .on s { background: var(--c); }
+.wd span { font-family: var(--disp); font-weight: 600; color: var(--ink2); margin-top: 10px; } .wd .on span { color: #fff; } .wd em { font-style: normal; font-family: var(--disp); font-weight: 700; color: var(--c); margin-bottom: 8px; white-space: nowrap; }
+.va.story .ring { width: 770px; height: 770px; margin-top: 4px; } .va.story .ring .k { font-size: 28px; } .va.story .ring .num { font-size: 150px; } .va.story .ring p { font-size: 30px; }
+.va.story .wd { height: 230px; gap: 14px; margin-top: 14px; } .va.story .wd span { font-size: 26px; } .va.story .wd em { font-size: 28px; }
+.va.story .f3 { margin-top: 40px; justify-content: space-between; }
+.va.post .ring { width: 640px; height: 640px; margin-top: 0; } .va.post .ring .k { font-size: 24px; } .va.post .ring .num { font-size: 124px; } .va.post .ring p { font-size: 26px; }
+.va.post .wd { height: 200px; gap: 14px; margin-top: 6px; } .va.post .wd span { font-size: 26px; } .va.post .wd em { font-size: 28px; }
+.va.post .f3 { margin-top: 30px; justify-content: space-between; } .va.post .f3 b { font-size: 68px; }
+.va.wide .ring { width: 550px; height: 550px; } .va.wide .ring .k { font-size: 20px; letter-spacing: .12em; } .va.wide .ring .num { font-size: 104px; } .va.wide .ring p { font-size: 22px; }
+.va.wide .wd { height: 160px; gap: 8px; margin-top: 26px; } .va.wide .wd span { font-size: 22px; margin-top: 6px; } .va.wide .wd em { font-size: 22px; margin-bottom: 5px; }
+.va.wide .f3 { margin-top: 24px; gap: 18px 34px; flex-wrap: wrap; } .va.wide .f3 > div:first-child { flex-basis: 100%; } .va.wide .f3 b { font-size: 40px; } .va.wide .rc { align-items: center; justify-content: center; }
+
+/* ── B · Week: every hour of the week as a cell; the busiest two outlined ── */
+.vb .hero { color: var(--c); white-space: nowrap; }
+.grid { display: grid; flex-shrink: 0; } .grid i { background: rgba(255,255,255,.05); } .grid i.pk { box-shadow: 0 0 0 4px #fff; position: relative; z-index: 1; }
+.grid span { font-family: var(--disp); font-weight: 600; color: var(--ink2); white-space: nowrap; } .grid span.h { color: var(--ink3); } .grid span.on { color: var(--c); font-weight: 700; } .grid span b { display: block; color: #fff; font-weight: 700; } .grid span.on b { color: var(--c); }
+.vb.story .hero { font-size: 150px; margin: 22px 0 14px; } .vb.story .sub { font-size: 34px; }
+.vb.story .grid { grid-template-columns: 76px repeat(7, 1fr); gap: 4px 8px; margin-top: 30px; } .vb.story .grid i { height: 29px; }
+.vb.story .grid span { font-size: 24px; text-align: center; line-height: 1.25; padding-bottom: 8px; } .vb.story .grid span b { font-size: 28px; } .vb.story .grid span.h { text-align: left; padding: 0; line-height: 29px; }
+.vb.story .f3 { margin-top: 34px; } .vb.story .f3 b { font-size: 60px; }
+.vb.post .hero { font-size: 170px; margin: 20px 0 12px; } .vb.post .sub { font-size: 33px; }
+.vb.post .grid { grid-template-columns: 80px repeat(24, 1fr) 84px; gap: 6px 4px; margin-top: 44px; align-items: center; } .vb.post .grid i { height: 86px; }
+.vb.post .grid span { font-size: 26px; } .vb.post .grid span.r { text-align: right; font-size: 28px; color: #fff; font-weight: 700; } .vb.post .grid span.r.on { color: var(--c); } .vb.post .grid span.h { font-size: 24px; padding-top: 4px; }
+.vb.post .f3 { margin-top: 44px; }
+.vb.wide .top { display: flex; align-items: flex-end; gap: 40px; } .vb.wide .hero { font-size: 100px; margin: 10px 0 0; } .vb.wide .sub { font-size: 22px; padding-bottom: 6px; flex: 1; line-height: 1.4; }
+.vb.wide .grid { grid-template-columns: 62px repeat(24, 1fr) 62px; gap: 4px; margin-top: 22px; align-items: center; } .vb.wide .grid i { height: 36px; }
+.vb.wide .grid span { font-size: 22px; } .vb.wide .grid span.r { text-align: right; color: #fff; font-weight: 700; } .vb.wide .grid span.r.on { color: var(--c); } .vb.wide .grid span.h { font-size: 18px; }
+.vb.wide .foot { display: flex; align-items: flex-end; justify-content: space-between; } .vb.wide .foot .id { margin: 0; } .vb.wide .f3 { gap: 34px; } .vb.wide .f3 b { font-size: 36px; } .vb.wide .f3 span { margin-top: 5px; }
+
+/* ── C · Lead: the most played game is the card, the next ones a short list ── */
+.vc .tot { font-size: 34px; margin-top: 14px; }
+.vc .lead { margin-top: 30px; } .vc .cap { display: flex; align-items: flex-end; gap: 28px; margin-top: 24px; } .vc .cap .tx { flex: 1; min-width: 0; }
+.vc .hn { display: block; font-size: 56px; font-weight: 800; letter-spacing: -.02em; line-height: 1.06; margin: 8px 0 10px; text-wrap: balance; }
+.vc .cap p { font-size: 28px; color: var(--ink2); } .vc .cap p b { color: #fff; }
+.vc .cap .num { font-size: 132px; color: var(--c); letter-spacing: -.03em; white-space: nowrap; }
+.vc .rows { display: flex; flex-direction: column; gap: 20px; margin-top: 18px; flex-shrink: 0; }
+.vc .ln { display: flex; align-items: center; gap: 24px; } .vc .ln .tx { flex: 1; min-width: 0; } .vc .ln .tx b { display: block; font-size: 32px; font-weight: 700; } .vc .ln .bar { margin-top: 14px; }
+.vc .ln .v { text-align: right; flex-shrink: 0; width: 176px; } .vc.wide .ln .v { width: 128px; } .vc .ln .v b { display: block; font-family: var(--disp); font-weight: 700; font-size: 40px; white-space: nowrap; } .vc .ln .v span { display: block; font-family: var(--disp); font-weight: 600; font-size: 24px; color: var(--ink2); margin-top: 6px; }
+.vc .ln .rk { font-family: var(--disp); font-weight: 700; font-size: 30px; color: var(--ink3); width: 30px; flex-shrink: 0; }
+.vc.story .lead { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; } .vc.story .lead .pic { flex: 1 1 0; height: auto !important; min-height: 300px; max-height: 520px; } .vc .k.dim { margin-top: 34px; }
+.vc.post .lead { flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; margin-top: 24px; } .vc.post .lead .pic { flex: 1 1 0; height: auto !important; min-height: 240px; max-height: 440px; }
+.vc.post .cap .num { font-size: 120px; } .vc.post .hn { font-size: 50px; } .vc.post .k.dim { margin-top: 26px; } .vc.post .rows { gap: 16px; }
+.vc.wide .hn { font-size: 44px; margin: 8px 0 0; } .vc.wide .big { font-size: 104px; color: var(--c); letter-spacing: -.03em; margin-top: 22px; white-space: nowrap; } .vc.wide .l p { font-size: 22px; color: var(--ink2); margin-top: 12px; line-height: 1.4; } .vc.wide .l p b { color: #fff; }
+.vc.wide .rows { gap: 11px; margin-top: 0; } .vc.wide .ln { gap: 16px; } .vc.wide .ln .tx b { font-size: 24px; } .vc.wide .ln .bar { margin-top: 9px; height: 6px; } .vc.wide .ln .v b { font-size: 30px; } .vc.wide .ln .v span { font-size: 22px; margin-top: 2px; } .vc.wide .ln .rk { font-size: 22px; width: 20px; }
+.vc.wide .rc .pic { flex: 1 1 0; height: auto !important; min-height: 0; margin-bottom: 16px; }
+
+/* ── D · Bands: the period's play as bands, each as tall as the game's share of it ── */
+.vd .hero { font-size: 170px; margin: 22px 0 14px; } .vd .sub { font-size: 34px; }
+.bands { display: flex; flex-direction: column; gap: 8px; margin-top: 34px; flex-shrink: 0; }
+.band { position: relative; overflow: hidden; background: var(--panel); flex-shrink: 0; }
+.band .fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .band .fill.blur { inset: -30px; width: calc(100% + 60px); height: calc(100% + 60px); filter: blur(22px) brightness(.55) saturate(1.2); }
+.band .sc { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,12,20,.93), rgba(8,12,20,.78) 42%, rgba(8,12,20,.3) 68%, rgba(8,12,20,.3) 76%, rgba(8,12,20,.8)); }
+.band.tall .sc { background: linear-gradient(rgba(8,12,20,0) 30%, rgba(8,12,20,.9)); }
+.band .in { position: absolute; inset: 0; display: flex; align-items: center; gap: 22px; padding: 0 26px 0 22px; } .band.tall .in { align-items: flex-end; padding-bottom: 22px; }
+.band .ic { flex-shrink: 0; box-shadow: 0 6px 22px rgba(0,0,0,.5); }
+.band .tx { flex: 1; min-width: 0; } .band .tx b { display: block; font-size: 34px; font-weight: 700; text-shadow: 0 2px 10px rgba(0,0,0,.6); } .band .tx span { display: block; font-size: 26px; color: var(--ink2); margin-top: 4px; text-shadow: 0 2px 8px rgba(0,0,0,.6); } .band .tx span u { text-decoration: none; color: #fff; font-weight: 700; }
+.band.tall .tx b { font-size: 46px; line-height: 1.08; white-space: normal; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; } .band.tall .tx span { font-size: 30px; margin-top: 8px; }
+.band .pc { font-size: 64px; flex-shrink: 0; text-shadow: 0 2px 12px rgba(0,0,0,.6); } .band.tall .pc { font-size: 150px; } .band.first .pc { color: var(--c); }
+.band.first { box-shadow: inset 6px 0 0 var(--c); }
+.vd .more { font-size: 26px; color: var(--ink2); margin-top: 16px; } .vd .more b { color: #fff; }
+.vd.post .hero { font-size: 150px; margin: 18px 0 10px; } .vd.post .sub { font-size: 32px; } .vd.post .bands { margin-top: 28px; }
+.vd.wide .hero { font-size: 112px; margin: 14px 0 12px; } .vd.wide .sub { font-size: 22px; line-height: 1.45; } .vd.wide .bands { margin: 0; gap: 6px; }
+.vd.wide .band .tx b { font-size: 24px; } .vd.wide .band .tx span { font-size: 22px; margin-top: 2px; } .vd.wide .band .pc { font-size: 44px; } .vd.wide .band.tall .tx b { font-size: 32px; } .vd.wide .band.tall .tx span { font-size: 22px; } .vd.wide .band.tall .pc { font-size: 92px; }
+.vd.wide .band .in { gap: 16px; padding: 0 18px 0 16px; } .vd.wide .band.tall .in { padding-bottom: 14px; } .vd.wide .more { font-size: 20px; margin-top: 10px; }
+
+/* ── E · Rarest: the period's rarest unlock big, the next ones under it ── */
+.ve .top { display: flex; align-items: center; gap: 40px; margin-top: 30px; } .ve .top .bd { flex-shrink: 0; box-shadow: 0 0 0 4px var(--c), 0 16px 50px rgba(0,0,0,.5); background: var(--panel); object-fit: cover; }
+.ve .top .num { font-size: 210px; color: var(--c); letter-spacing: -.03em; white-space: nowrap; } .ve .top p { font-size: 30px; color: var(--ink2); margin-top: 14px; line-height: 1.4; } .ve .top p b { color: var(--c); font-family: var(--disp); text-transform: uppercase; letter-spacing: .12em; font-size: .9em; }
+.ve h1 { margin-top: 30px; } .ve .gm { display: flex; align-items: center; gap: 18px; font-size: 30px; color: var(--ink2); margin-top: 18px; font-weight: 600; min-width: 0; } .ve .gm img { width: 56px; height: 56px; flex-shrink: 0; border-radius: 6px; } .ve .gm img.px { border-radius: 0; width: 64px; height: 64px; } .ve .gm span.t { color: #fff; min-width: 0; }
+.ve .rows { display: flex; flex-direction: column; gap: 18px; margin-top: 16px; flex-shrink: 0; }
+.ve .ln { display: flex; align-items: center; gap: 24px; } .ve .ln .bx { flex-shrink: 0; display: grid; place-items: center; background: var(--panel); } .ve .ln .bx img { object-fit: cover; }
+.ve .ln .tx { flex: 1; min-width: 0; } .ve .ln .tx b { display: block; font-size: 34px; font-weight: 700; } .ve .ln .tx span { display: block; font-size: 26px; color: var(--ink2); margin-top: 6px; }
+.ve .ln .num { font-size: 52px; flex-shrink: 0; white-space: nowrap; } .ve .ln .num i { display: inline-block; width: .32em; height: .32em; background: var(--c); margin-right: .34em; vertical-align: .14em; }
+.ve .desc { font-size: 22px; line-height: 1.4; color: var(--ink2); margin-top: 16px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.ve .k.dim { margin-top: 34px; }
+.tiers { margin-top: 30px; flex-shrink: 0; } .tiers .tb { display: flex; height: 16px; gap: 4px; } .tiers .tb i { min-width: 6px; background: var(--c); }
+.tiers .tk { display: flex; flex-wrap: wrap; gap: 6px 30px; margin-top: 14px; font-size: 24px; color: var(--ink2); white-space: nowrap; } .tiers .tk span { display: flex; align-items: center; gap: 10px; } .tiers .tk i { width: 20px; height: 20px; background: var(--c); } .tiers .tk b { color: #fff; }
+.ve.post .top .num { font-size: 190px; } .ve.post h1 { margin-top: 24px; } .ve.post .k.dim { margin-top: 26px; } .ve.post .rows { gap: 14px; } .ve.post .tiers { margin-top: 24px; }
+.ve.wide .top { margin-top: 18px; gap: 20px; } .ve.wide .top .num { font-size: 104px; } .ve.wide .top p { font-size: 20px; margin-top: 8px; } .ve.wide .top .bd { box-shadow: 0 0 0 3px var(--c); }
+.ve.wide h1 { margin-top: 20px; } .ve.wide .gm { font-size: 22px; margin-top: 12px; gap: 12px; } .ve.wide .gm img { width: 40px; height: 40px; } .ve.wide .gm img.px { width: 32px; height: 32px; }
+.ve.wide .rows { margin: 0; gap: 10px; } .ve.wide .ln { gap: 16px; } .ve.wide .ln .tx b { font-size: 24px; } .ve.wide .ln .tx span { font-size: 22px; margin-top: 2px; } .ve.wide .ln .num { font-size: 36px; }
+.ve.wide .tiers { margin-top: 0; } .ve.wide .tiers .tb { height: 10px; gap: 3px; } .ve.wide .tiers .tk { font-size: 20px; gap: 4px 20px; margin-top: 10px; } .ve.wide .tiers .tk i { width: 14px; height: 14px; }
+
+/* ── The sheet (no query) ── */
+.sheet { padding: 36px 40px 60px; width: 2000px; }
+.sheet > h2 { font: 700 34px var(--disp); margin-bottom: 6px; } .sheet > p { color: var(--ink2); font-size: 18px; margin-bottom: 8px; }
+.sheet h3 { font: 600 22px var(--disp); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 34px 0 14px; }
+.sheet .srow { display: flex; gap: 20px; flex-wrap: wrap; } .sheet .col { display: flex; flex-direction: column; gap: 6px; }
+.sheet .fr { position: relative; overflow: hidden; flex-shrink: 0; } .sheet .fr > .card { transform-origin: 0 0; position: absolute; left: 0; top: 0; }
+.sheet .scap { font: 600 14px var(--disp); letter-spacing: .1em; text-transform: uppercase; color: var(--ink3); margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="data.js"></script>
+<script>
+// ?d=a|b|c|d|e & s=<set key> & k=story|post|wide → one card at real size (for screenshots); ?z=.417 scales it (phone check); no query → the sheet
+const ASSETS = '../../../assets/', CDN = 'https://cdn.akamai.steamstatic.com/steam/apps';
+const ctx = { user: AN.user, avatar: ASSETS + 'avatar.png', mark: ASSETS + 'favicon.svg' };
+const SIZE = { story: [1080, 1920], post: [1080, 1350], wide: [1200, 630] };
+const FOR = { a: ['d30', 'm3', 'yr', 'thin', 'one'], b: ['m3', 'yr', 'd30'], c: ['d30', 'm3', 'yr', 'one', 'ra', 'thin'], d: ['d30', 'm3', 'yr', 'one', 'ra'], e: ['d30', 'm3', 'yr', 'all', 'xb', 'ra', 'thin'] };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const xboxImg = (url, w) => !url ? url : url.includes('store-images.s-microsoft.com') ? `${url}${url.includes('?') ? '&' : '?'}w=${w}` : url.includes('images-eds') ? `${url}&w=${[64, 128, 150, 200, 208, 300, 424].find(x => x >= w) ?? 424}` : url;
+const hm = m => { m = Math.round(m); const h = Math.floor(m / 60), r = m % 60; return h ? (r ? `${h}h ${r}m` : `${h}h`) : `${r}m`; };
+const hmBig = m => { m = Math.round(m); const h = Math.floor(m / 60); return h ? `${h}<small>h</small>${m % 60}<small>m</small>` : `${m}<small>m</small>`; };
+const pctL = p => p > 0 && p < 1 ? '<1' : String(Math.round(p));
+const rr = r => r < 1 ? r.toFixed(1) : String(Math.round(r * 10) / 10);
+const hh = h => String(((h % 24) + 24) % 24).padStart(2, '0');
+const DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], DAYL = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const CON = { 'SNES/Super Famicom': 'SNES', 'NES/Famicom': 'NES', 'PlayStation Portable': 'PSP', 'PlayStation': 'PS1', 'PlayStation 2': 'PS2', 'Game Boy Advance': 'GBA', 'Game Boy Color': 'GBC', 'Nintendo DS': 'DS', 'Genesis/Mega Drive': 'Genesis' };
+const plat = g => g.p === 'steam' ? 'Steam' : g.p === 'xbox' ? 'Xbox' : CON[g.console] || g.console || 'RetroAchievements';
+// RA title syntax (assets/share-title.js, copied: this page is opened from file://, no modules)
+const TAGS = { Hack: '255,107,107', Homebrew: '102,192,244', Demo: '87,203,222', Prototype: '143,152,160' }, SUBSET = '200,168,75';
+const parseT = s => { const tags = []; const t = String(s ?? '').replace(/~([^~]+)~\s*/g, (_, x) => { tags.push(x.trim()); return ''; }).replace(/[®™]/g, '').replace(/\s+/g, ' ').trim();
+    const m = t.match(/^(.+?)\s*\[Subset\s*[-–]\s*(.+?)\]$/); return m ? { base: m[1].trim(), sub: m[2].trim(), tags } : { base: t, sub: null, tags }; };
+const tbadge = (word, rgb) => `<i class="rtag" style="--t:${rgb}">${esc(word)}</i>`;
+const titleHtml = (s, block = false) => { const p = parseT(s), tags = p.tags.map(x => tbadge(x, TAGS[x] ?? TAGS.Prototype)).join('');
+    const sub = !p.sub ? '' : block ? `<span class="rsub blk">${tbadge('Subset', SUBSET)}${esc(p.sub)}</span>` : ` <span class="rsub">${esc(p.sub)}</span>`;
+    const html = `${esc(p.base)}${tags}${sub}`; return block || (!tags && !sub) ? html : `<span class="rt">${html}</span>`; };
+window.fb = img => { const l = (img.dataset.fb || '').split('|').filter(Boolean); if (l.length) { img.dataset.fb = l.slice(1).join('|'); img.src = l[0]; } else { img.style.visibility = 'hidden'; img.dataset.failed = 1; } };
+const ident = () => `<div class="id"><img class="av" src="${ctx.avatar}" alt=""><b>${esc(ctx.user)}</b><i></i><img class="mk" src="${ctx.mark}" alt=""><span>Savepoint</span></div>`;
+const S = id => ({ hero: `${CDN}/${id}/library_hero.jpg`, cap: `${CDN}/${id}/capsule_616x353.jpg`, head: `${CDN}/${id}/header.jpg` });
+const bgUrl = g => !g ? '' : g.p === 'steam' ? (g.headerUrl || S(g.id).head) : g.p === 'xbox' ? xboxImg(g.hero || g.icon, 640) : g.shot || g.icon;
+const bgs = g => g ? `<img class="bg" src="${bgUrl(g)}" alt=""><div class="scrim"></div>` : '';
+// The period label; playtime cards say where tracking began when the period starts before it
+const per = (R, play) => play && R.since ? (R.period === 'all' ? `Since ${R.since}` : `${R.label.replace(' so far', '')} · since ${R.since}`) : R.label;
+// A game's art in a w × h box (series.html pic): Steam hero above the banner's 460px, else the banner; RA icon at n × 96 on its blurred screenshot
+function pic(g, w, h) {
+    const st = `width:${w}px;height:${h}px`;
+    if (g.p === 'steam') { const a = S(g.id), l = w > 470 ? [a.hero, a.cap, g.headerUrl || a.head] : [g.headerUrl || a.head, a.cap];
+        return `<div class="pic" style="${st}"><img class="fill" src="${l[0]}" data-fb="${l.slice(1).join('|')}" onerror="fb(this)" alt=""></div>`; }
+    if (g.p === 'xbox') return `<div class="pic" style="${st}"><img class="fill" src="${xboxImg(g.hero, w > 640 ? 1080 : 640)}" alt=""></div>`;
+    return `<div class="pic" data-ra="1" style="${st}"><img class="fill blur" src="${g.shot || g.icon}" alt=""><div class="mid"><img class="px" data-icon="1" style="width:96px;height:96px" src="${g.icon}" alt=""></div></div>`;
+}
+// After layout: an RA icon takes the largest whole multiple of 96px its (flexible) box has room for
+function fitIcons(root) { root.querySelectorAll('.pic[data-ra]').forEach(p => { const z = p.offsetWidth ? p.getBoundingClientRect().width / p.offsetWidth : 1, h = p.getBoundingClientRect().height / z;
+    const n = Math.max(1, Math.min(4, Math.floor((h - 24) / 96))), i = p.querySelector('[data-icon]'); i.style.width = i.style.height = n * 96 + 'px'; }); }
+const covW = (g, h) => g.p === 'steam' ? Math.round(h * 460 / 215) : h;
+const cov = (g, h) => g.p === 'steam' ? `<img class="cv" style="width:${covW(g, h)}px;height:${h}px" src="${g.headerUrl || S(g.id).head}" data-fb="${S(g.id).cap}" onerror="fb(this)" alt="">`
+    : `<img class="cv px" style="width:${h}px;height:${h}px" src="${g.icon}" alt="">`;
+
+// ── A · Clock ──
+// 24 wedges, midnight at the top. Length = minutes in that hour (all days). The part of the day with the most play (the page's
+// DAY_PARTS: morning 05–12, afternoon 12–17, evening 17–22, night 22–05) is in the accent and named in the middle; the rest is white.
+// fs = label size in px on the card (the svg is scaled to `size`)
+const PART_HOURS = { Morning: [5, 6, 7, 8, 9, 10, 11], Afternoon: [12, 13, 14, 15, 16], Evening: [17, 18, 19, 20, 21], Night: [22, 23, 0, 1, 2, 3, 4] };
+const topPart = R => R.parts.reduce((m, x) => (x.share > m.share ? x : m));
+function ringSvg(R, size, fs) {
+    const C = 500, R0 = 236, R1 = 436, max = Math.max(1, ...R.hours), k = 1020 / size, on = PART_HOURS[topPart(R).name];
+    const pt = (r, h) => { const a = h / 24 * 2 * Math.PI - Math.PI / 2; return [(C + r * Math.cos(a)).toFixed(1), (C + r * Math.sin(a)).toFixed(1)]; };
+    const wedge = (h, r2) => { const [a, b, c, d] = [pt(r2, h + .06), pt(r2, h + .94), pt(R0, h + .94), pt(R0, h + .06)]; return `M${a} A${r2},${r2} 0 0 1 ${b} L${c} A${R0},${R0} 0 0 0 ${d} Z`; };
+    const bars = R.hours.map((v, h) => `<path d="${wedge(h, R1)}" fill="${on.includes(h) ? 'color-mix(in srgb, var(--c) 16%, transparent)' : 'rgba(255,255,255,.055)'}"/>` + (v ? `<path d="${wedge(h, R0 + Math.max(12, (R1 - R0) * v / max))}" fill="${on.includes(h) ? 'var(--c)' : 'rgba(255,255,255,.34)'}"/>` : '')).join('');
+    const labs = [0, 6, 12, 18].map(h => { const [x, y] = pt(R1 + fs * k * 1.05, h); return `<text x="${x}" y="${y}" font-size="${fs * k}" font-family="Oxanium, sans-serif" font-weight="600" fill="#c6d4df" text-anchor="middle" dominant-baseline="central">${hh(h)}</text>`; }).join('');
+    return `<svg viewBox="-10 -10 1020 1020">${bars}${labs}</svg>`;
+}
+const peakL = R => `${hh(R.peak.hour)}–${hh(R.peak.hour + 2)}`;
+const ring = (P, size, fs) => { const R = P.rhythm, t = topPart(R); return `<div class="ring">${ringSvg(R, size, fs)}<div class="mid"><div class="k">${t.name} · ${t.range}</div><div class="num">${t.share}<small>%</small></div><p>of <b>${hm(R.total)}</b></p></div></div>`; };
+const weekdays = R => { const mx = Math.max(1, ...R.weekdays); return `<div class="wd">${R.weekdays.map((v, i) => `<div class="${i === R.fav ? 'on' : ''}">${i === R.fav ? `<em>${R.favShare}%</em>` : ''}<s style="height:${(74 * v / mx).toFixed(1)}%"></s><span>${DAYS[i]}</span></div>`).join('')}</div>`; };
+const startL = R => R.start == null ? '' : `${hh(Math.floor(R.start / 60))}:${String(R.start % 60).padStart(2, '0')}`;
+// which = 'peak' (Clock: the peak is not its hero) or 'start' (Week: the peak is)
+const facts = (R, which) => `<div class="f3">${which === 'peak' ? `<div><b class="num">${DAYS[R.peak.day]} ${peakL(R)}</b><span>Peak two hours</span></div>` : ''}<div><b class="num">${R.weekend}<small>%</small></b><span>Weekends</span></div><div><b class="num">${R.late}<small>%</small></b><span>After midnight</span></div>${which === 'start' && R.start != null ? `<div><b class="num">${startL(R)}</b><span>Usual start</span></div>` : ''}</div>`;
+function clockCard(P, k) {
+    const R = P.rhythm, lab = `<div class="lab c">Play rhythm <u>· ${esc(per(P, true))}</u></div>`, bg = bgs(P.games.top[0]);
+    if (k === 'wide') return `<div class="card wide va">${bg}<div class="l">${lab}${weekdays(R)}${facts(R, 'peak')}<div class="sp"></div>${ident()}</div><div class="rc">${ring(P, 550, 22)}</div></div>`;
+    return `<div class="card ${k} va">${bg}<div class="safe">${lab}${ring(P, k === 'post' ? 640 : 770, k === 'post' ? 24 : 26)}${weekdays(R)}${facts(R, 'peak')}<div class="sp"></div>${ident()}</div></div>`;
+}
+
+// ── B · Week ──
+// Shade like the page's punchcard: √(value ÷ highest) cut at .25 / .5 / .75, one hue
+const shade = (v, max) => { if (!v) return ''; const r = Math.sqrt(v / max), o = r >= .75 ? 1 : r >= .5 ? .62 : r >= .25 ? .36 : .18; return `background:color-mix(in srgb, var(--c) ${o * 100}%, transparent)`; };
+const HOURS = Array.from({ length: 24 }, (_, i) => (i + 5) % 24);   // the day runs 05:00 → 05:00, as the page's parts of the day do
+function weekCard(P, k) {
+    const R = P.rhythm, max = Math.max(1, ...R.grid.flat()), tot = R.weekdays.reduce((a, v) => a + v, 0) || 1;
+    const pk = new Set([R.peak.day * 24 + R.peak.hour, (R.peak.day * 24 + R.peak.hour + 1) % 168]);
+    const cell = (d, h) => `<i class="${pk.has(d * 24 + h) ? 'pk' : ''}" style="${shade(R.grid[d][h], max)}"></i>`, sh = d => Math.round(100 * R.weekdays[d] / tot);
+    const hero = `<div class="num hero">${DAYS[R.peak.day]} ${peakL(R)}</div>`, sub = `busiest two hours · <b>${R.peak.share}%</b> of ${hm(R.total)}`;
+    const lab = `<div class="lab c">My week <u>· ${esc(per(P, true))}</u></div>`, bg = bgs(P.games.top[0]);
+    if (k === 'story') { const grid = `<div class="grid"><span></span>${DAYS.map((d, i) => `<span class="${i === R.fav ? 'on' : ''}">${d}<b>${sh(i)}%</b></span>`).join('')}${HOURS.map(h => `<span class="h">${h % 6 === 0 ? hh(h) + ':00' : ''}</span>${DAYS.map((_, d) => cell(d, h)).join('')}`).join('')}</div>`;
+        return `<div class="card story vb">${bg}<div class="safe">${lab}${hero}<div class="sub">${sub}</div>${grid}${facts(R, 'start')}<div class="sp"></div>${ident()}</div></div>`; }
+    const grid = `<div class="grid">${DAYS.map((dn, d) => `<span class="${d === R.fav ? 'on' : ''}">${dn}</span>${HOURS.map(h => cell(d, h)).join('')}<span class="r ${d === R.fav ? 'on' : ''}">${sh(d)}%</span>`).join('')}<span></span><span></span>${[6, 12, 18, 0].map((h, i) => `<span class="h" style="grid-column:span ${i === 3 ? 5 : 6}">${hh(h)}:00</span>`).join('')}<span></span></div>`;
+    if (k === 'post') return `<div class="card post vb">${bg}<div class="safe">${lab}${hero}<div class="sub">${sub}</div>${grid}${facts(R, 'start')}<div class="sp"></div>${ident()}</div></div>`;
+    return `<div class="card wide vb">${bg}<div class="pad">${lab}<div class="top">${hero}<div class="sub">busiest two hours<br><b>${R.peak.share}%</b> of ${hm(R.total)}</div></div>${grid}<div class="sp"></div><div class="foot">${ident()}${facts(R, 'start')}</div></div></div>`;
+}
+
+// ── C · Lead ──
+const gameFacts = g => [`<b>${pctL(g.share)}%</b> of play`, `<b>${g.days}</b> day${g.days === 1 ? '' : 's'}`, g.unlocks ? `<b>${g.unlocks}</b> unlock${g.unlocks === 1 ? '' : 's'}` : ''].filter(Boolean);
+function leadCard(P, k) {
+    const T = P.games.top, g = T[0], n = k === 'wide' ? 3 : 4, others = T.slice(1, 1 + n), big = k !== 'wide' && others.length <= 2, ch = big && others.every(o => o.p === 'ra') ? 192 : big ? 146 : 96;
+    const lab = `<div class="lab c">Most played <u>· ${esc(per(P, true))}</u></div>`;
+    const rows = others.length ? `<div class="rows">${others.map((o, i) => `<div class="ln"><span class="rk">${i + 2}</span>${cov(o, o.p === 'ra' ? (ch >= 192 ? 192 : 96) : ch)}<div class="tx"><b class="one">${titleHtml(o.name)}</b><div class="bar"><b style="width:${100 * o.m / g.m}%"></b></div></div><div class="v"><b>${hm(o.m)}</b><span>${pctL(o.share)}%</span></div></div>`).join('')}</div>` : '';
+    const tot = `<b>${hm(P.minutes)}</b> across <b>${P.games.count}</b> game${P.games.count === 1 ? '' : 's'}`;
+    if (k === 'wide') return `<div class="card wide vc">${bgs(g)}<div class="l">${lab}<div class="k" style="margin-top:22px">No. 1 · ${esc(plat(g))}${g.done ? ' · ★ completed' : ''}</div><b class="hn" data-fit="44,26,2">${titleHtml(g.name, true)}</b><div class="num big">${hmBig(g.m)}</div><p>${gameFacts(g).join(' · ')}<br>${tot}</p><div class="sp"></div>${ident()}</div>
+        <div class="rc">${pic(g, 668, 216)}${rows}</div></div>`;
+    const cap = `<div class="cap"><div class="tx"><div class="k">No. 1 · ${esc(plat(g))}${g.done ? ' · ★ completed' : ''}</div><b class="hn" data-fit="${k === 'post' ? '50,34,2' : '56,36,2'}">${titleHtml(g.name, true)}</b><p>${gameFacts(g).join(' · ')}</p></div><div class="num">${hmBig(g.m)}</div></div>`;
+    return `<div class="card ${k} vc">${bgs(g)}<div class="safe">${lab}<div class="sub tot">${tot}</div><div class="lead">${pic(g, k === 'post' ? 952 : 936, 400)}${cap}</div>${rows ? `<div class="k dim">Then</div>${rows}` : ''}${ident()}</div></div>`;
+}
+
+// ── D · Bands ──
+// Heights follow the share of play; every band keeps room for its text (and an RA icon at 96px), the rest is shared out by minutes
+function bandHeights(list, H, gap, min) { const free = H - gap * (list.length - 1) - min * list.length, tot = list.reduce((a, g) => a + g.m, 0) || 1; return list.map(g => Math.round(min + Math.max(0, free) * g.m / tot)); }
+function band(g, h, w, first, wide) {
+    const tall = h >= (wide ? 190 : 300), n = Math.max(1, Math.min(tall ? 2 : 3, Math.floor((h - 16) / 96)));
+    const art = g.p === 'steam' ? (() => { const a = S(g.id), l = [a.hero, a.cap, g.headerUrl || a.head]; return `<img class="fill" src="${l[0]}" data-fb="${l.slice(1).join('|')}" onerror="fb(this)" alt="">`; })() : `<img class="fill blur" src="${g.shot || g.icon}" alt="">`;
+    const icon = g.p === 'ra' ? `<img class="ic px" style="width:${n * 96}px;height:${n * 96}px" src="${g.icon}" alt="">` : '';
+    return `<div class="band${tall ? ' tall' : ''}${first ? ' first' : ''}" style="height:${h}px">${art}<div class="sc"></div><div class="in">${icon}<div class="tx"><b class="${tall ? '' : 'one'}">${titleHtml(g.name)}</b><span class="one"><u>${hm(g.m)}</u> · ${g.days} day${g.days === 1 ? '' : 's'} · ${esc(plat(g))}</span></div><div class="num pc">${pctL(g.share)}<small>%</small></div></div></div>`;
+}
+function bandsCard(P, k) {
+    const wide = k === 'wide', T = P.games.top.slice(0, wide ? 4 : 5), more = P.games.count > T.length, H = wide ? 550 - (more ? 36 : 0) : (k === 'post' ? 838 : 1020) - (more ? 50 : 0), hs = bandHeights(T, H, wide ? 6 : 8, wide ? 108 : 116);
+    const restN = P.games.count - T.length, restM = P.minutes - T.reduce((a, g) => a + g.m, 0);
+    const bands = `<div class="bands">${T.map((g, i) => band(g, hs[i], wide ? 668 : 936, i === 0, wide)).join('')}</div>${restN > 0 ? `<p class="more"><b>+${restN}</b> more game${restN === 1 ? '' : 's'} · <b>${hm(Math.max(0, restM))}</b></p>` : ''}`;
+    const lab = `<div class="lab c">Where the time went</div>`, hero = `<div class="num hero">${hmBig(P.minutes)}</div>`, days = `played on <b>${P.active} days</b>`;
+    if (wide) return `<div class="card wide vd">${bgs(T[0])}<div class="l">${lab}<div class="k dim" style="margin-top:8px">${esc(per(P, true))}</div>${hero}<div class="sub"><b>${P.games.count} games</b> · ${P.sessions} sessions</div><div class="sp"></div>${ident()}</div><div class="rc">${bands}</div></div>`;
+    return `<div class="card ${k} vd">${bgs(T[0])}<div class="safe"><div class="lab c">Where the time went <u>· ${esc(per(P, true))}</u></div>${hero}<div class="sub"><b>${P.games.count} games</b> · ${P.sessions} sessions</div>${bands}<div class="sp"></div>${ident()}</div></div>`;
+}
+
+// ── E · Rarest ──
+// The site's rarity tiers (analytics/utils.js RARITY_TIERS). The card's accent is the tier of its rarest unlock
+const TIERS = [{ label: 'Ultra rare', max: 5, color: '#e5b143' }, { label: 'Very rare', max: 10, color: '#c8901a' }, { label: 'Rare', max: 25, color: '#66c0f4' }, { label: 'Uncommon', max: 50, color: '#8f98a0' }, { label: 'Common', max: Infinity, color: '#546270' }];
+const tier = r => TIERS.find(t => r < t.max) ?? TIERS[4];
+// A badge in a box: RA 64px badges at a whole multiple (pixelated), Steam icons up to their 256px, Xbox pictures 16:9 through &w=
+function badgeImg(u, s, cls = '') { if (u.p === 'xbox') return `<img class="${cls}" style="width:${Math.round(s * 16 / 9)}px;height:${s}px" src="${xboxImg(u.img, Math.round(s * 16 / 9))}" alt="">`;
+    if (u.p === 'ra') { const n = Math.max(1, Math.floor(s / 64)) * 64; return `<img class="${cls} px" style="width:${n}px;height:${n}px" src="${u.img}" alt="">`; }
+    return `<img class="${cls}" style="width:${s}px;height:${s}px" src="${u.img || u.icon}" alt="">`; }
+const gameLine = u => `<div class="gm"><img class="${u.p === 'ra' ? 'px' : ''}" src="${u.p === 'xbox' ? xboxImg(u.icon, 128) : u.icon}" alt=""><span class="t one">${titleHtml(u.game)}</span><span style="flex-shrink:0;margin-left:-6px">· ${esc(plat(u))}</span></div>`;
+const OP = [1, .7, .45, .26, .14];
+function tiersStrip(P, n = 3) { const t = P.rare.tiers, tot = P.rare.rated || 1, shown = t.map((v, i) => [v, i]).filter(([v]) => v).slice(0, n);
+    const restN = tot - shown.reduce((a, [v]) => a + v, 0);
+    return `<div class="tiers"><div class="tb">${t.map((v, i) => v ? `<i style="flex:${v};opacity:${OP[i]}"></i>` : '').join('')}</div><div class="tk">${shown.map(([v, i]) => `<span><i style="opacity:${OP[i]}"></i><b>${v.toLocaleString('en')}</b> ${TIERS[i].label.toLowerCase()}</span>`).join('')}${restN > 0 ? `<span><b>${restN.toLocaleString('en')}</b> more common</span>` : ''}</div></div>`; }
+function rarestCard(P, k) {
+    const L = P.rare.list, u = L[0], T = tier(u.r), wide = k === 'wide', n = (wide ? 4 : k === 'post' ? 3 : 4) - (!wide && u.n.length > 22 ? 1 : 0), others = L.slice(1, 1 + n);
+    const xb = u.p === 'xbox', hs = wide ? (xb ? 100 : 128) : xb ? 238 : 256;
+    const lab = `<div class="lab c">Rarest finds <u>· ${esc(per(P, false))}</u></div>`;
+    const top = `<div class="top">${badgeImg(u, hs, 'bd')}<div><div class="num">${rr(u.r)}<small>%</small></div><p>of players have this<br><b>${T.label}</b></p></div></div>`;
+    const rs = wide ? 96 : 128, rowBadge = o => o.p === 'xbox' ? badgeImg(o, wide ? 72 : 112) : `<div class="bx" style="width:${rs}px;height:${rs}px">${badgeImg(o, o.p === 'ra' ? (wide ? 64 : 128) : rs)}</div>`;
+    const rows = `<div class="rows">${others.map(o => `<div class="ln">${rowBadge(o)}<div class="tx"><b class="one">${esc(o.n)}</b><span class="one">${titleHtml(o.game)} · ${esc(plat(o))}</span></div><div class="num"><i style="opacity:${OP[TIERS.indexOf(tier(o.r))]}"></i>${rr(o.r)}<small>%</small></div></div>`).join('')}</div>`;
+    const h1 = f => `<h1 data-fit="${f}">${esc(u.n)}</h1>`;
+    if (wide) return `<div class="card wide ve" style="--c:${T.color}">${bgs(u)}<div class="l">${lab}${top}${h1('44,28,2')}${gameLine(u)}${u.d ? `<p class="desc">${esc(u.d)}</p>` : ''}<div class="sp"></div>${ident()}</div><div class="rc">${rows}<div class="sp"></div>${tiersStrip(P)}</div></div>`;
+    return `<div class="card ${k} ve" style="--c:${T.color}">${bgs(u)}<div class="safe">${lab}${top}${h1(k === 'post' ? '72,44,2' : '80,48,2')}${gameLine(u)}${others.length ? `<div class="k dim">Then</div>${rows}` : ''}${tiersStrip(P)}<div class="sp"></div>${ident()}</div></div>`;
+}
+
+const D = { a: ['Clock', clockCard, ['story', 'post', 'wide'], P => P.rhythm], b: ['Week', weekCard, ['story', 'post', 'wide'], P => P.rhythm], c: ['Lead', leadCard, ['story', 'post', 'wide'], P => P.games.top.length],
+    d: ['Bands', bandsCard, ['story', 'post', 'wide'], P => P.games.top.length >= 2], e: ['Rarest', rarestCard, ['story', 'post', 'wide'], P => P.rare.list.length] };
+
+// data-fit="max,min,lines": shrink from max until it fits (the fitter of assets/share-cards.js)
+function fit(root) {
+    root.querySelectorAll('[data-fit]').forEach(el => { const [max, min, lines, maxH = Infinity] = el.dataset.fit.split(',').map(Number); let s = max; el.style.fontSize = s + 'px';
+        const z = el.offsetWidth ? el.getBoundingClientRect().width / el.offsetWidth : 1;
+        const over = () => { const h = el.getBoundingClientRect().height / z; return h > parseFloat(getComputedStyle(el).lineHeight) * lines + 2 || h > maxH || el.scrollWidth > el.clientWidth + 1; };
+        while (over() && s > min) { s -= 2; el.style.fontSize = s + 'px'; } });
+}
+const q = new URLSearchParams(location.search), root = document.getElementById('root'), set = k => AN.sets.find(s => s.key === k);
+if (q.get('d')) {
+    root.innerHTML = D[q.get('d')][1](set(q.get('s') || 'd30'), q.get('k') || 'story');
+    if (q.get('z')) { root.firstElementChild.style.transformOrigin = '0 0'; root.firstElementChild.style.transform = `scale(${q.get('z')})`; }
+} else {
+    const Z = .27, fr = (html, k, cap) => `<div><div class="scap">${cap}</div><div class="fr" style="width:${SIZE[k][0] * Z}px;height:${SIZE[k][1] * Z}px">${html}</div></div>`;
+    root.className = 'sheet';
+    root.innerHTML = `<h2>Analytics share cards</h2><p>Five designs for a period, real data (${AN.today}, Asia/Jakarta). A · Clock and B · Week (rhythm), C · Lead and D · Bands (top games), E · Rarest. One card: ?d=a|b|c|d|e&amp;s=${AN.sets.map(s => s.key).join('|')}&amp;k=story|post|wide</p>` +
+        Object.entries(D).map(([d, [name, fn, kinds]]) => `<h3>${d.toUpperCase()} · ${name}</h3><div class="srow" style="gap:26px 20px">` + FOR[d].map(sk => { const P = set(sk);
+            return `<div class="srow" style="flex-wrap:nowrap;gap:12px">${kinds.filter(k => k !== 'wide').map(k => fr(fn(P, k), k, `${P.note} · ${k}`)).join('')}${fr(fn(P, 'wide'), 'wide', 'wide')}</div>`; }).join('') + '</div>').join('');
+    root.querySelectorAll('.fr > .card').forEach(c => { c.style.transform = `scale(${Z})`; });
+}
+(document.fonts?.ready ?? Promise.resolve()).then(() => { fit(root); fitIcons(root); });
+// ?check=1: after load, list in <body data-over> every piece that leaves its safe box (render.cjs check)
+if (q.get('check')) window.addEventListener('load', () => setTimeout(() => { const bad = [];
+    root.querySelectorAll('.safe, .l, .rc, .pad').forEach(box => { const B = box.getBoundingClientRect();
+        box.querySelectorAll('*').forEach(el => { const r = el.getBoundingClientRect(); if (!r.width || el.closest('.pic, .band, .ring svg') && !el.matches('.pic, .band')) return;
+            if (r.bottom > B.bottom + 1 || r.right > B.right + 1 || r.top < B.top - 1) bad.push(`${el.className || el.tagName}:${Math.round(r.right - B.right)},${Math.round(r.bottom - B.bottom)}`); }); });
+    document.body.dataset.over = bad.join(' ') || 'ok'; }, 300));
+window.addEventListener('load', () => fitIcons(root));
+</script>
+</body>
+</html>

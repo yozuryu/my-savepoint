@@ -47,6 +47,9 @@ The page is split into tabs (the profiles' `TabBar` + `useSwipeTabs` + `scrollTo
 - **Completion:** all-time funnel per platform (RA started → beaten → mastered; Steam owned → played → started → beaten → perfect; Xbox owned → started → beaten → completed). Steam/Xbox beaten = the win condition in `../data/{steam,xbox}/win-conditions.json` (same rule as the Completions page: `or` any / `and` all of the listed achievements) is met in the unlock history, plus every 100% game so Beaten never falls below Perfect/Completed, plus completions in the period and median days from a game's first unlock to completion
 - **RA by console:** hours and achievements per console
 
+## Share
+The share button beside the dates (`.share-btn`) opens `assets/share.js` with `view.shareRecap`: the period by the page's rules (filters, farms, idle, hidden), for every period including All time. Besides the totals and the period's own card data it carries `rhythm` (the playtime grid, peak, weekdays, weekend / after-midnight shares, typical start, parts of the day), `played` (top 5 games with days played, unlocks, ★ completed in the period) and `rare` (the rarest unlocks, one per game, and the tier counts) for the period cards of `assets/share-period.js`. Keep them in step with the page's own numbers.
+
 ## Charts (hand-written, no chart library)
 - `StackedColumns` / `Column`: bars cap at 24px, 2px surface gap between segments, rounded top only, 3 recessive gridlines, labels thinned to ~8
 - `TitleMarks`: RA subset badge + subset name + tilde tags (`TILDE_TAG_COLORS`), shown wherever an RA game name appears (Top games rows via `gameRow`'s `marks`, rarest unlocks, longest session); pair it with `parseTitle(name).baseTitle`
