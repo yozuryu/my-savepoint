@@ -432,7 +432,7 @@
             "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
             "hidden": false,
-            "globalPct": 16.3
+            "globalPct": 16.2
         },
         {
             "apiName": "ACH_TERRA_050",
@@ -490,8 +490,8 @@
             "globalPct": 2.9
         }
     ],
-    "playtimeForever": 641,
-    "lastPlayedTs": "2026-12-12T02:13:31.000Z",
+    "playtimeForever": 671,
+    "lastPlayedTs": "2026-12-12T02:43:31.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
     "lastUnlockedAt": "2026-12-12T02:03:11.000Z",
     "lastUnlockName": "Gearhead",

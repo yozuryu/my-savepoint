@@ -38380,7 +38380,7 @@
                     "unlockedAt": "2026-12-05T16:55:45.000Z",
                     "iconUrl": "7813495782ac628cd48d32498280411ff6fbee45.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 37.2
+                    "globalPct": 37.3
                 }
             ]
         },
@@ -39776,7 +39776,7 @@
                     "unlockedAt": "2026-11-28T08:22:41.000Z",
                     "iconUrl": "b03a557e558c33a9d947ea2e71c58e2a9cc01f98.jpg",
                     "iconGrayUrl": "45f14741bcf36deabec419836fc14e302eeb9c90.jpg",
-                    "globalPct": 47.9
+                    "globalPct": 48
                 },
                 {
                     "apiName": "ach009",
@@ -39794,7 +39794,7 @@
                     "unlockedAt": "2026-11-08T10:28:13.000Z",
                     "iconUrl": "b245962141c9669bb20a21ba27555345f47a561b.jpg",
                     "iconGrayUrl": "f2bf8289ba403366ce0d5bbf859d9898eb73315e.jpg",
-                    "globalPct": 39
+                    "globalPct": 39.1
                 },
                 {
                     "apiName": "ach018",
@@ -39812,7 +39812,7 @@
                     "unlockedAt": "2026-11-08T08:42:30.000Z",
                     "iconUrl": "17e789a521f6608d66186236f2f1ccfc7a2b1e6a.jpg",
                     "iconGrayUrl": "476238d80f1ee7bac2995ebf9c7a7dcf435a1bff.jpg",
-                    "globalPct": 23.9
+                    "globalPct": 24
                 },
                 {
                     "apiName": "ach001",
@@ -39821,7 +39821,7 @@
                     "unlockedAt": "2026-11-08T05:05:26.000Z",
                     "iconUrl": "f7ed43ebaffa7609f7161e2acae4cd3415f1967c.jpg",
                     "iconGrayUrl": "27fb3f587ff5db0f90bca6117beb1b2163ae3445.jpg",
-                    "globalPct": 78.9
+                    "globalPct": 79
                 }
             ]
         },
@@ -39901,8 +39901,8 @@
             "total": 44,
             "unlocked": 8,
             "gameName": "Sonic Racing: CrossWorlds",
-            "playtimeForever": 641,
-            "lastPlayedTs": "2026-12-12T02:13:31.000Z",
+            "playtimeForever": 671,
+            "lastPlayedTs": "2026-12-12T02:43:31.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
             "lastUnlockedAt": "2026-12-12T02:03:11.000Z",
             "lastUnlockName": "Gearhead",

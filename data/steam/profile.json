@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-12T02:17:01.159Z"
+        "extractionTimestamp": "2026-12-12T02:46:47.204Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,8 +13,8 @@
     },
     "stats": {
         "totalGames": 1299,
-        "totalPlaytimeMin": 354025,
-        "totalPlaytimeHrs": 5900,
+        "totalPlaytimeMin": 354055,
+        "totalPlaytimeHrs": 5901,
         "gamesWithPlaytime": 826,
         "totalAchievements": 10451,
         "unlockedAchievements": 2908,
@@ -27,11 +27,11 @@
         {
             "appId": 2486820,
             "name": "Sonic Racing: CrossWorlds",
-            "playtime2Weeks": 30,
-            "playtimeForever": 641,
+            "playtime2Weeks": 60,
+            "playtimeForever": 671,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
             "storeUrl": "https://store.steampowered.com/app/2486820",
-            "lastPlayedTs": "2026-12-12T02:13:31.000Z",
+            "lastPlayedTs": "2026-12-12T02:43:31.000Z",
             "achUnlocked": 8,
             "achTotal": 44
         },
@@ -82,7 +82,7 @@
         {
             "appId": 2322380,
             "name": "SpongeBob SquarePants™: The Patrick Star Game",
-            "playtime2Weeks": 336,
+            "playtime2Weeks": 306,
             "playtimeForever": 787,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2322380/9f8057e0ae8a626a2f48eb6227b5331db304ab82.jpg",
             "storeUrl": "https://store.steampowered.com/app/2322380",
@@ -94,11 +94,11 @@
     "mostRecentGame": {
         "appId": 2486820,
         "name": "Sonic Racing: CrossWorlds",
-        "playtime2Weeks": 30,
-        "playtimeForever": 641,
+        "playtime2Weeks": 60,
+        "playtimeForever": 671,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
         "storeUrl": "https://store.steampowered.com/app/2486820",
-        "lastPlayedTs": "2026-12-12T02:13:31.000Z"
+        "lastPlayedTs": "2026-12-12T02:43:31.000Z"
     },
     "mostRecentUnlock": {
         "appId": 2486820,
