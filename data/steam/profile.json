@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-12T14:16:47.529Z"
+        "extractionTimestamp": "2026-12-12T14:46:55.186Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,8 +13,8 @@
     },
     "stats": {
         "totalGames": 1299,
-        "totalPlaytimeMin": 354060,
-        "totalPlaytimeHrs": 5901,
+        "totalPlaytimeMin": 354090,
+        "totalPlaytimeHrs": 5902,
         "gamesWithPlaytime": 826,
         "totalAchievements": 10451,
         "unlockedAchievements": 2908,
@@ -24,6 +24,17 @@
         "avgPlaytimeMin": 428
     },
     "recentlyPlayed": [
+        {
+            "appId": 2515020,
+            "name": "FINAL FANTASY XVI",
+            "playtime2Weeks": 30,
+            "playtimeForever": 1012,
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
+            "storeUrl": "https://store.steampowered.com/app/2515020",
+            "lastPlayedTs": "2026-12-12T14:33:59.000Z",
+            "achUnlocked": 8,
+            "achTotal": 69
+        },
         {
             "appId": 2486820,
             "name": "Sonic Racing: CrossWorlds",
@@ -81,13 +92,13 @@
         }
     ],
     "mostRecentGame": {
-        "appId": 2486820,
-        "name": "Sonic Racing: CrossWorlds",
-        "playtime2Weeks": 64,
-        "playtimeForever": 676,
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
-        "storeUrl": "https://store.steampowered.com/app/2486820",
-        "lastPlayedTs": "2026-12-12T02:48:22.000Z"
+        "appId": 2515020,
+        "name": "FINAL FANTASY XVI",
+        "playtime2Weeks": 30,
+        "playtimeForever": 1012,
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
+        "storeUrl": "https://store.steampowered.com/app/2515020",
+        "lastPlayedTs": "2026-12-12T14:33:59.000Z"
     },
     "mostRecentUnlock": {
         "appId": 2486820,
@@ -97,7 +108,7 @@
         "description": "Obtain all rewards granted by race count",
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
         "unlockedAt": "2026-12-12T02:03:11.000Z",
-        "globalPct": 39.4
+        "globalPct": 39.5
     },
     "perfectGames": [
         {
