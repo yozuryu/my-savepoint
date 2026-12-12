@@ -135,7 +135,7 @@
             "iconUrl": "8289deab066f28263e8f73ba929fd68958b040a2.jpg",
             "iconGrayUrl": "ddd944bafb49b5f7f13dd8333a4e5add32828825.jpg",
             "hidden": true,
-            "globalPct": 34.5
+            "globalPct": 34.6
         },
         {
             "apiName": "1012",
@@ -157,7 +157,7 @@
             "iconUrl": "a76b868f5477a4b9ad02d8c72ef9788d31910156.jpg",
             "iconGrayUrl": "49290fb439b9cec624f808daf8e3c028d808b4b7.jpg",
             "hidden": false,
-            "globalPct": 78.1
+            "globalPct": 78.2
         },
         {
             "apiName": "1016",
@@ -300,7 +300,7 @@
             "iconUrl": "7f8cdc9da795c9d12ca26950b6da436cf329d089.jpg",
             "iconGrayUrl": "6c46e4ba212cc11722d0878296c5bf057c3a0557.jpg",
             "hidden": true,
-            "globalPct": 19.4
+            "globalPct": 19.5
         },
         {
             "apiName": "1029",
@@ -509,7 +509,7 @@
             "iconUrl": "908aabe981a03da3fbd71dce1abaab3b2d954877.jpg",
             "iconGrayUrl": "f3e42a53db2c3007c1dd3301fc5f306ecba4605b.jpg",
             "hidden": true,
-            "globalPct": 65.4
+            "globalPct": 65.5
         },
         {
             "apiName": "1047",
@@ -765,8 +765,8 @@
             "globalPct": 4.6
         }
     ],
-    "playtimeForever": 1072,
-    "lastPlayedTs": "2026-12-12T15:34:00.000Z",
+    "playtimeForever": 1102,
+    "lastPlayedTs": "2026-12-12T16:04:00.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
     "lastUnlockedAt": "2026-09-27T14:31:57.000Z",
     "lastUnlockName": "When You Ride Alone",
@@ -814,7 +814,7 @@
             "unlockedAt": "2026-05-03T14:37:10.000Z",
             "iconUrl": "a76b868f5477a4b9ad02d8c72ef9788d31910156.jpg",
             "iconGrayUrl": "49290fb439b9cec624f808daf8e3c028d808b4b7.jpg",
-            "globalPct": 78.1
+            "globalPct": 78.2
         },
         {
             "apiName": "1013",

@@ -8,7 +8,7 @@
             "description": "Obtain all rewards granted by race count",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "unlockedAt": "2026-12-12T02:03:11.000Z",
-            "globalPct": 39.5
+            "globalPct": 39.4
         },
         {
             "appId": 4150720,
@@ -98,7 +98,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/82aceddc115f0d7e46fb83235e4552a333cb7cba.jpg",
             "unlockedAt": "2026-12-06T12:29:38.000Z",
-            "globalPct": 32.4
+            "globalPct": 32.5
         },
         {
             "appId": 1658290,

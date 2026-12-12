@@ -58,7 +58,7 @@
             "description": "Punish 10 enemies (excluding battles in the Hall of Virtue).",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/a76b868f5477a4b9ad02d8c72ef9788d31910156.jpg",
             "unlockedAt": "2026-05-03T14:37:10.000Z",
-            "globalPct": 78.1
+            "globalPct": 78.2
         },
         {
             "appId": 2515020,
@@ -78,7 +78,7 @@
             "description": "Rank up the Gadget Plate until 6 slots are unlocked",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "unlockedAt": "2026-04-26T13:03:01.000Z",
-            "globalPct": 56
+            "globalPct": 55.9
         },
         {
             "appId": 539330,
