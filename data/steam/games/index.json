@@ -39969,8 +39969,8 @@
             "total": 69,
             "unlocked": 8,
             "gameName": "FINAL FANTASY XVI",
-            "playtimeForever": 1012,
-            "lastPlayedTs": "2026-12-12T14:33:59.000Z",
+            "playtimeForever": 1042,
+            "lastPlayedTs": "2026-12-12T15:03:59.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
             "lastUnlockedAt": "2026-09-27T14:31:57.000Z",
             "lastUnlockName": "When You Ride Alone",
@@ -40018,7 +40018,7 @@
                     "unlockedAt": "2026-05-03T14:37:10.000Z",
                     "iconUrl": "a76b868f5477a4b9ad02d8c72ef9788d31910156.jpg",
                     "iconGrayUrl": "49290fb439b9cec624f808daf8e3c028d808b4b7.jpg",
-                    "globalPct": 78.2
+                    "globalPct": 78.1
                 },
                 {
                     "apiName": "1013",
@@ -40324,7 +40324,7 @@
                     "unlockedAt": "2026-12-11T16:21:48.000Z",
                     "iconUrl": "8ed6c2108c44cd8e572219b28921da167c6c4324.jpg",
                     "iconGrayUrl": "b50db440f92cc4cce1c24685d365ca00407c9693.jpg",
-                    "globalPct": 88.6
+                    "globalPct": 88.4
                 },
                 {
                     "apiName": "TROPHY_04",
@@ -40333,7 +40333,7 @@
                     "unlockedAt": "2026-12-11T16:19:55.000Z",
                     "iconUrl": "86f4be4bf84ff28915756a1eb5c3e8e06d6ad415.jpg",
                     "iconGrayUrl": "5e538154eab5a6beb25eceb92406f52dc4afdbad.jpg",
-                    "globalPct": 85.2
+                    "globalPct": 84.5
                 },
                 {
                     "apiName": "TROPHY_15",
@@ -40342,7 +40342,7 @@
                     "unlockedAt": "2026-12-11T16:08:42.000Z",
                     "iconUrl": "0adb8bbd6c033cef96326da2733d7b37e9e8edc2.jpg",
                     "iconGrayUrl": "945d52ab946ea694eff837fb35b1930e2a682270.jpg",
-                    "globalPct": 82
+                    "globalPct": 81.6
                 },
                 {
                     "apiName": "TROPHY_32",
@@ -40351,7 +40351,7 @@
                     "unlockedAt": "2026-12-11T16:05:37.000Z",
                     "iconUrl": "2f102de792bfc3edcb37006e7bb926a86b552312.jpg",
                     "iconGrayUrl": "a0de19b841bd306d2f130e26a542402f39712045.jpg",
-                    "globalPct": 88.9
+                    "globalPct": 88.6
                 },
                 {
                     "apiName": "TROPHY_02",
@@ -40360,7 +40360,7 @@
                     "unlockedAt": "2026-12-11T16:04:41.000Z",
                     "iconUrl": "ce7bf23e0b11f7dbf5aaab25c8c91f73c9ee2275.jpg",
                     "iconGrayUrl": "271934ad8e32b1a84877ebc886b5408bf3b5fe24.jpg",
-                    "globalPct": 99.5
+                    "globalPct": 98.3
                 },
                 {
                     "apiName": "TROPHY_03",
@@ -40369,7 +40369,7 @@
                     "unlockedAt": "2026-12-11T16:04:22.000Z",
                     "iconUrl": "8ff89469008456e2e264af16515cf47dca4afe4c.jpg",
                     "iconGrayUrl": "cbe875100a89b7c14f73b809c951632528c05fa2.jpg",
-                    "globalPct": 99
+                    "globalPct": 98
                 }
             ]
         }

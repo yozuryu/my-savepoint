@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-12T14:46:55.186Z"
+        "extractionTimestamp": "2026-12-12T15:16:52.282Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,7 +13,7 @@
     },
     "stats": {
         "totalGames": 1299,
-        "totalPlaytimeMin": 354090,
+        "totalPlaytimeMin": 354120,
         "totalPlaytimeHrs": 5902,
         "gamesWithPlaytime": 826,
         "totalAchievements": 10451,
@@ -27,11 +27,11 @@
         {
             "appId": 2515020,
             "name": "FINAL FANTASY XVI",
-            "playtime2Weeks": 30,
-            "playtimeForever": 1012,
+            "playtime2Weeks": 60,
+            "playtimeForever": 1042,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
             "storeUrl": "https://store.steampowered.com/app/2515020",
-            "lastPlayedTs": "2026-12-12T14:33:59.000Z",
+            "lastPlayedTs": "2026-12-12T15:03:59.000Z",
             "achUnlocked": 8,
             "achTotal": 69
         },
@@ -94,11 +94,11 @@
     "mostRecentGame": {
         "appId": 2515020,
         "name": "FINAL FANTASY XVI",
-        "playtime2Weeks": 30,
-        "playtimeForever": 1012,
+        "playtime2Weeks": 60,
+        "playtimeForever": 1042,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
         "storeUrl": "https://store.steampowered.com/app/2515020",
-        "lastPlayedTs": "2026-12-12T14:33:59.000Z"
+        "lastPlayedTs": "2026-12-12T15:03:59.000Z"
     },
     "mostRecentUnlock": {
         "appId": 2486820,
