@@ -36,7 +36,7 @@
             "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
             "hidden": false,
-            "globalPct": 47.5
+            "globalPct": 47.4
         },
         {
             "apiName": "ACH_TERRA_014",
@@ -377,7 +377,7 @@
             "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
             "hidden": false,
-            "globalPct": 9.1
+            "globalPct": 9
         },
         {
             "apiName": "ACH_TERRA_045",
@@ -432,7 +432,7 @@
             "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
             "hidden": false,
-            "globalPct": 16.3
+            "globalPct": 16.2
         },
         {
             "apiName": "ACH_TERRA_050",
@@ -465,7 +465,7 @@
             "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
             "hidden": false,
-            "globalPct": 56
+            "globalPct": 55.9
         },
         {
             "apiName": "ACH_TERRA_060",
@@ -476,7 +476,7 @@
             "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
             "hidden": false,
-            "globalPct": 39.5
+            "globalPct": 39.4
         },
         {
             "apiName": "ACH_TERRA_000",
@@ -503,7 +503,7 @@
             "unlockedAt": "2026-12-12T02:03:11.000Z",
             "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-            "globalPct": 39.5
+            "globalPct": 39.4
         },
         {
             "apiName": "ACH_TERRA_059",
@@ -512,7 +512,7 @@
             "unlockedAt": "2026-04-26T13:03:01.000Z",
             "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-            "globalPct": 56
+            "globalPct": 55.9
         },
         {
             "apiName": "ACH_TERRA_012",
@@ -530,7 +530,7 @@
             "unlockedAt": "2026-03-08T06:09:45.000Z",
             "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-            "globalPct": 47.5
+            "globalPct": 47.4
         },
         {
             "apiName": "ACH_TERRA_058",
