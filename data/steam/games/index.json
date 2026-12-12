@@ -39776,7 +39776,7 @@
                     "unlockedAt": "2026-11-28T08:22:41.000Z",
                     "iconUrl": "b03a557e558c33a9d947ea2e71c58e2a9cc01f98.jpg",
                     "iconGrayUrl": "45f14741bcf36deabec419836fc14e302eeb9c90.jpg",
-                    "globalPct": 48
+                    "globalPct": 47.8
                 },
                 {
                     "apiName": "ach009",
@@ -39785,7 +39785,7 @@
                     "unlockedAt": "2026-11-28T06:38:00.000Z",
                     "iconUrl": "971eaac7613797af14ccdefca1e768ca7fc0e53e.jpg",
                     "iconGrayUrl": "6cc0f73428f9d050442322497f692ef256831964.jpg",
-                    "globalPct": 25.6
+                    "globalPct": 25.5
                 },
                 {
                     "apiName": "ach010",
@@ -39794,7 +39794,7 @@
                     "unlockedAt": "2026-11-08T10:28:13.000Z",
                     "iconUrl": "b245962141c9669bb20a21ba27555345f47a561b.jpg",
                     "iconGrayUrl": "f2bf8289ba403366ce0d5bbf859d9898eb73315e.jpg",
-                    "globalPct": 39.1
+                    "globalPct": 39
                 },
                 {
                     "apiName": "ach018",
@@ -39803,7 +39803,7 @@
                     "unlockedAt": "2026-11-08T09:14:51.000Z",
                     "iconUrl": "a639220b40c5915d50085b5aa33e491a15b37333.jpg",
                     "iconGrayUrl": "86898118201b8d641831e11ce26a2f5f4939f35c.jpg",
-                    "globalPct": 26.9
+                    "globalPct": 26.8
                 },
                 {
                     "apiName": "ach017",
@@ -39812,7 +39812,7 @@
                     "unlockedAt": "2026-11-08T08:42:30.000Z",
                     "iconUrl": "17e789a521f6608d66186236f2f1ccfc7a2b1e6a.jpg",
                     "iconGrayUrl": "476238d80f1ee7bac2995ebf9c7a7dcf435a1bff.jpg",
-                    "globalPct": 24
+                    "globalPct": 23.9
                 },
                 {
                     "apiName": "ach001",
@@ -39821,7 +39821,7 @@
                     "unlockedAt": "2026-11-08T05:05:26.000Z",
                     "iconUrl": "f7ed43ebaffa7609f7161e2acae4cd3415f1967c.jpg",
                     "iconGrayUrl": "27fb3f587ff5db0f90bca6117beb1b2163ae3445.jpg",
-                    "globalPct": 79
+                    "globalPct": 78.8
                 }
             ]
         },
@@ -39901,8 +39901,8 @@
             "total": 44,
             "unlocked": 8,
             "gameName": "Sonic Racing: CrossWorlds",
-            "playtimeForever": 671,
-            "lastPlayedTs": "2026-12-12T02:43:31.000Z",
+            "playtimeForever": 676,
+            "lastPlayedTs": "2026-12-12T02:48:22.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
             "lastUnlockedAt": "2026-12-12T02:03:11.000Z",
             "lastUnlockName": "Gearhead",
@@ -40324,7 +40324,7 @@
                     "unlockedAt": "2026-12-11T16:21:48.000Z",
                     "iconUrl": "8ed6c2108c44cd8e572219b28921da167c6c4324.jpg",
                     "iconGrayUrl": "b50db440f92cc4cce1c24685d365ca00407c9693.jpg",
-                    "globalPct": 87.7
+                    "globalPct": 87.3
                 },
                 {
                     "apiName": "TROPHY_04",
@@ -40333,7 +40333,7 @@
                     "unlockedAt": "2026-12-11T16:19:55.000Z",
                     "iconUrl": "86f4be4bf84ff28915756a1eb5c3e8e06d6ad415.jpg",
                     "iconGrayUrl": "5e538154eab5a6beb25eceb92406f52dc4afdbad.jpg",
-                    "globalPct": 84.3
+                    "globalPct": 83.8
                 },
                 {
                     "apiName": "TROPHY_15",
@@ -40342,7 +40342,7 @@
                     "unlockedAt": "2026-12-11T16:08:42.000Z",
                     "iconUrl": "0adb8bbd6c033cef96326da2733d7b37e9e8edc2.jpg",
                     "iconGrayUrl": "945d52ab946ea694eff837fb35b1930e2a682270.jpg",
-                    "globalPct": 81
+                    "globalPct": 80.6
                 },
                 {
                     "apiName": "TROPHY_32",
@@ -40351,7 +40351,7 @@
                     "unlockedAt": "2026-12-11T16:05:37.000Z",
                     "iconUrl": "2f102de792bfc3edcb37006e7bb926a86b552312.jpg",
                     "iconGrayUrl": "a0de19b841bd306d2f130e26a542402f39712045.jpg",
-                    "globalPct": 88.1
+                    "globalPct": 87.7
                 },
                 {
                     "apiName": "TROPHY_02",
@@ -40360,7 +40360,7 @@
                     "unlockedAt": "2026-12-11T16:04:41.000Z",
                     "iconUrl": "ce7bf23e0b11f7dbf5aaab25c8c91f73c9ee2275.jpg",
                     "iconGrayUrl": "271934ad8e32b1a84877ebc886b5408bf3b5fe24.jpg",
-                    "globalPct": 98.7
+                    "globalPct": 98.1
                 },
                 {
                     "apiName": "TROPHY_03",
@@ -40369,7 +40369,7 @@
                     "unlockedAt": "2026-12-11T16:04:22.000Z",
                     "iconUrl": "8ff89469008456e2e264af16515cf47dca4afe4c.jpg",
                     "iconGrayUrl": "cbe875100a89b7c14f73b809c951632528c05fa2.jpg",
-                    "globalPct": 98.2
+                    "globalPct": 97.5
                 }
             ]
         }
