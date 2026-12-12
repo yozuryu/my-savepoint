@@ -1,19 +1,19 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-12T17:16:47.496Z"
+        "extractionTimestamp": "2026-12-12T17:46:49.030Z"
     },
     "profile": {
         "steamId": "76561198188939413",
         "displayName": "Yozuryu",
         "avatar": "https://avatars.steamstatic.com/3f5e9daea59216d7fe13df4e031d3537580e5e21_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/yozuryu/",
-        "status": 1,
-        "lastOnline": "2026-12-12T04:00:44.000Z",
+        "status": 0,
+        "lastOnline": "2026-12-12T17:28:57.000Z",
         "countryCode": "ID"
     },
     "stats": {
         "totalGames": 1299,
-        "totalPlaytimeMin": 354240,
+        "totalPlaytimeMin": 354262,
         "totalPlaytimeHrs": 5904,
         "gamesWithPlaytime": 826,
         "totalAchievements": 10451,
@@ -27,11 +27,11 @@
         {
             "appId": 2515020,
             "name": "FINAL FANTASY XVI",
-            "playtime2Weeks": 180,
-            "playtimeForever": 1162,
+            "playtime2Weeks": 202,
+            "playtimeForever": 1184,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
             "storeUrl": "https://store.steampowered.com/app/2515020",
-            "lastPlayedTs": "2026-12-12T17:04:01.000Z",
+            "lastPlayedTs": "2026-12-12T17:26:23.000Z",
             "achUnlocked": 9,
             "achTotal": 69
         },
@@ -94,11 +94,11 @@
     "mostRecentGame": {
         "appId": 2515020,
         "name": "FINAL FANTASY XVI",
-        "playtime2Weeks": 180,
-        "playtimeForever": 1162,
+        "playtime2Weeks": 202,
+        "playtimeForever": 1184,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
         "storeUrl": "https://store.steampowered.com/app/2515020",
-        "lastPlayedTs": "2026-12-12T17:04:01.000Z"
+        "lastPlayedTs": "2026-12-12T17:26:23.000Z"
     },
     "mostRecentUnlock": {
         "appId": 2515020,
