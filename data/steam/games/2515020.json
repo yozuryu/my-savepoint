@@ -2,7 +2,7 @@
     "appId": 2515020,
     "hasAchievements": true,
     "total": 69,
-    "unlocked": 8,
+    "unlocked": 9,
     "gameName": "FINAL FANTASY XVI",
     "achievements": [
         {
@@ -249,8 +249,8 @@
         },
         {
             "apiName": "1024",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-12T16:58:39.000Z",
             "displayName": "Rod to Redemption",
             "description": "Lure an enemy into striking a Lightning Rod 3 times before it dissipates (excluding battles in the Hall of Virtue).",
             "iconUrl": "88de4b4b7ca527e78adb007284ccfaeb3a2636e6.jpg",
@@ -765,12 +765,21 @@
             "globalPct": 4.6
         }
     ],
-    "playtimeForever": 1132,
-    "lastPlayedTs": "2026-12-12T16:34:01.000Z",
+    "playtimeForever": 1162,
+    "lastPlayedTs": "2026-12-12T17:04:01.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
-    "lastUnlockedAt": "2026-09-27T14:31:57.000Z",
-    "lastUnlockName": "When You Ride Alone",
+    "lastUnlockedAt": "2026-12-12T16:58:39.000Z",
+    "lastUnlockName": "Rod to Redemption",
     "preview": [
+        {
+            "apiName": "1024",
+            "displayName": "Rod to Redemption",
+            "unlocked": true,
+            "unlockedAt": "2026-12-12T16:58:39.000Z",
+            "iconUrl": "88de4b4b7ca527e78adb007284ccfaeb3a2636e6.jpg",
+            "iconGrayUrl": "d6be0dba1be29adbee96e23e5fe56bbb7c463e74.jpg",
+            "globalPct": 19
+        },
         {
             "apiName": "1047",
             "displayName": "When You Ride Alone",
@@ -815,15 +824,6 @@
             "iconUrl": "a76b868f5477a4b9ad02d8c72ef9788d31910156.jpg",
             "iconGrayUrl": "49290fb439b9cec624f808daf8e3c028d808b4b7.jpg",
             "globalPct": 78.1
-        },
-        {
-            "apiName": "1013",
-            "displayName": "Dressed to the Fives",
-            "unlocked": true,
-            "unlockedAt": "2026-05-03T14:22:24.000Z",
-            "iconUrl": "bc61b9e62ebb09cbc34fd311b7f5d5ca7918869b.jpg",
-            "iconGrayUrl": "b0449b2e0b3bb2d9b99c8359b5514886d7474819.jpg",
-            "globalPct": 67.4
         }
     ]
 }

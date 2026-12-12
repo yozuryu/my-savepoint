@@ -1,6 +1,16 @@
 {
     "recentAchievements": [
         {
+            "appId": 2515020,
+            "gameName": "FINAL FANTASY XVI",
+            "apiName": "1024",
+            "displayName": "Rod to Redemption",
+            "description": "Lure an enemy into striking a Lightning Rod 3 times before it dissipates (excluding battles in the Hall of Virtue).",
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/88de4b4b7ca527e78adb007284ccfaeb3a2636e6.jpg",
+            "unlockedAt": "2026-12-12T16:58:39.000Z",
+            "globalPct": 19
+        },
+        {
             "appId": 2486820,
             "gameName": "Sonic Racing: CrossWorlds",
             "apiName": "ACH_TERRA_060",
