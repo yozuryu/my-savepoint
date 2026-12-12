@@ -2,7 +2,7 @@
     "appId": 2486820,
     "hasAchievements": true,
     "total": 44,
-    "unlocked": 7,
+    "unlocked": 8,
     "gameName": "Sonic Racing: CrossWorlds",
     "achievements": [
         {
@@ -432,7 +432,7 @@
             "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
             "hidden": false,
-            "globalPct": 16.2
+            "globalPct": 16.3
         },
         {
             "apiName": "ACH_TERRA_050",
@@ -469,8 +469,8 @@
         },
         {
             "apiName": "ACH_TERRA_060",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-12T02:03:11.000Z",
             "displayName": "Gearhead",
             "description": "Obtain all rewards granted by race count",
             "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
@@ -490,12 +490,21 @@
             "globalPct": 2.9
         }
     ],
-    "playtimeForever": 611,
-    "lastPlayedTs": "2026-12-12T01:43:30.000Z",
+    "playtimeForever": 641,
+    "lastPlayedTs": "2026-12-12T02:13:31.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
-    "lastUnlockedAt": "2026-04-26T13:03:01.000Z",
-    "lastUnlockName": "Fully Licensed",
+    "lastUnlockedAt": "2026-12-12T02:03:11.000Z",
+    "lastUnlockName": "Gearhead",
     "preview": [
+        {
+            "apiName": "ACH_TERRA_060",
+            "displayName": "Gearhead",
+            "unlocked": true,
+            "unlockedAt": "2026-12-12T02:03:11.000Z",
+            "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
+            "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
+            "globalPct": 39.5
+        },
         {
             "apiName": "ACH_TERRA_059",
             "displayName": "Fully Licensed",
@@ -540,15 +549,6 @@
             "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
             "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
             "globalPct": 61.8
-        },
-        {
-            "apiName": "ACH_TERRA_014",
-            "displayName": "Star Seeker",
-            "unlocked": true,
-            "unlockedAt": "2026-02-27T12:21:02.000Z",
-            "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
-            "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-            "globalPct": 67.1
         }
     ]
 }

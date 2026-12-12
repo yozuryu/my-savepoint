@@ -25,7 +25,7 @@
             "iconUrl": "456a7b18c693ee078a98502b9ef2e826df52cca5.jpg",
             "iconGrayUrl": "3fbad12e5dcbe011b9220d1afe35f3e0c6a0bdbf.jpg",
             "hidden": false,
-            "globalPct": 20
+            "globalPct": 20.1
         },
         {
             "apiName": "ach003",
@@ -102,7 +102,7 @@
             "iconUrl": "971eaac7613797af14ccdefca1e768ca7fc0e53e.jpg",
             "iconGrayUrl": "6cc0f73428f9d050442322497f692ef256831964.jpg",
             "hidden": false,
-            "globalPct": 25.5
+            "globalPct": 25.6
         },
         {
             "apiName": "ach010",
@@ -366,7 +366,7 @@
             "iconUrl": "820f4f656152de1230c7526ba2be2897551175d7.jpg",
             "iconGrayUrl": "0492638b1267c0474dd0bf9a71af5704b52a1f34.jpg",
             "hidden": false,
-            "globalPct": 12.9
+            "globalPct": 13
         },
         {
             "apiName": "ach034",
@@ -402,7 +402,7 @@
             "unlockedAt": "2026-11-28T06:38:00.000Z",
             "iconUrl": "971eaac7613797af14ccdefca1e768ca7fc0e53e.jpg",
             "iconGrayUrl": "6cc0f73428f9d050442322497f692ef256831964.jpg",
-            "globalPct": 25.5
+            "globalPct": 25.6
         },
         {
             "apiName": "ach010",

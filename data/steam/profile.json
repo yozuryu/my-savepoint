@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-12T01:46:50.247Z"
+        "extractionTimestamp": "2026-12-12T02:17:01.159Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,17 +13,28 @@
     },
     "stats": {
         "totalGames": 1299,
-        "totalPlaytimeMin": 353995,
+        "totalPlaytimeMin": 354025,
         "totalPlaytimeHrs": 5900,
         "gamesWithPlaytime": 826,
         "totalAchievements": 10451,
-        "unlockedAchievements": 2907,
+        "unlockedAchievements": 2908,
         "gamesWithAchievements": 176,
         "perfectCount": 17,
         "completionPct": 27,
         "avgPlaytimeMin": 428
     },
     "recentlyPlayed": [
+        {
+            "appId": 2486820,
+            "name": "Sonic Racing: CrossWorlds",
+            "playtime2Weeks": 30,
+            "playtimeForever": 641,
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
+            "storeUrl": "https://store.steampowered.com/app/2486820",
+            "lastPlayedTs": "2026-12-12T02:13:31.000Z",
+            "achUnlocked": 8,
+            "achTotal": 44
+        },
         {
             "appId": 4150720,
             "name": "PUKEY GODDESS SHOT TRICK",
@@ -81,23 +92,23 @@
         }
     ],
     "mostRecentGame": {
-        "appId": 4150720,
-        "name": "PUKEY GODDESS SHOT TRICK",
-        "playtime2Weeks": 25,
-        "playtimeForever": 25,
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
-        "storeUrl": "https://store.steampowered.com/app/4150720",
-        "lastPlayedTs": "2026-12-11T16:23:41.000Z"
+        "appId": 2486820,
+        "name": "Sonic Racing: CrossWorlds",
+        "playtime2Weeks": 30,
+        "playtimeForever": 641,
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
+        "storeUrl": "https://store.steampowered.com/app/2486820",
+        "lastPlayedTs": "2026-12-12T02:13:31.000Z"
     },
     "mostRecentUnlock": {
-        "appId": 4150720,
-        "gameName": "PUKEY GODDESS SHOT TRICK",
-        "apiName": "TROPHY_29",
-        "displayName": "Silver Key",
-        "description": "",
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/8ed6c2108c44cd8e572219b28921da167c6c4324.jpg",
-        "unlockedAt": "2026-12-11T16:21:48.000Z",
-        "globalPct": 87.3
+        "appId": 2486820,
+        "gameName": "Sonic Racing: CrossWorlds",
+        "apiName": "ACH_TERRA_060",
+        "displayName": "Gearhead",
+        "description": "Obtain all rewards granted by race count",
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
+        "unlockedAt": "2026-12-12T02:03:11.000Z",
+        "globalPct": 39.5
     },
     "perfectGames": [
         {

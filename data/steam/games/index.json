@@ -38380,7 +38380,7 @@
                     "unlockedAt": "2026-12-05T16:55:45.000Z",
                     "iconUrl": "7813495782ac628cd48d32498280411ff6fbee45.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 37.3
+                    "globalPct": 37.2
                 }
             ]
         },
@@ -39785,7 +39785,7 @@
                     "unlockedAt": "2026-11-28T06:38:00.000Z",
                     "iconUrl": "971eaac7613797af14ccdefca1e768ca7fc0e53e.jpg",
                     "iconGrayUrl": "6cc0f73428f9d050442322497f692ef256831964.jpg",
-                    "globalPct": 25.5
+                    "globalPct": 25.6
                 },
                 {
                     "apiName": "ach010",
@@ -39899,14 +39899,23 @@
             "appId": 2486820,
             "hasAchievements": true,
             "total": 44,
-            "unlocked": 7,
+            "unlocked": 8,
             "gameName": "Sonic Racing: CrossWorlds",
-            "playtimeForever": 611,
-            "lastPlayedTs": "2026-12-12T01:43:30.000Z",
+            "playtimeForever": 641,
+            "lastPlayedTs": "2026-12-12T02:13:31.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/b1ae28acb49215b4d5d94ecc752d377500c44057.jpg",
-            "lastUnlockedAt": "2026-04-26T13:03:01.000Z",
-            "lastUnlockName": "Fully Licensed",
+            "lastUnlockedAt": "2026-12-12T02:03:11.000Z",
+            "lastUnlockName": "Gearhead",
             "preview": [
+                {
+                    "apiName": "ACH_TERRA_060",
+                    "displayName": "Gearhead",
+                    "unlocked": true,
+                    "unlockedAt": "2026-12-12T02:03:11.000Z",
+                    "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
+                    "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
+                    "globalPct": 39.5
+                },
                 {
                     "apiName": "ACH_TERRA_059",
                     "displayName": "Fully Licensed",
@@ -39951,15 +39960,6 @@
                     "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
                     "globalPct": 61.8
-                },
-                {
-                    "apiName": "ACH_TERRA_014",
-                    "displayName": "Star Seeker",
-                    "unlocked": true,
-                    "unlockedAt": "2026-02-27T12:21:02.000Z",
-                    "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
-                    "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 67.1
                 }
             ]
         },
@@ -40324,7 +40324,7 @@
                     "unlockedAt": "2026-12-11T16:21:48.000Z",
                     "iconUrl": "8ed6c2108c44cd8e572219b28921da167c6c4324.jpg",
                     "iconGrayUrl": "b50db440f92cc4cce1c24685d365ca00407c9693.jpg",
-                    "globalPct": 87.3
+                    "globalPct": 87.7
                 },
                 {
                     "apiName": "TROPHY_04",
@@ -40333,7 +40333,7 @@
                     "unlockedAt": "2026-12-11T16:19:55.000Z",
                     "iconUrl": "86f4be4bf84ff28915756a1eb5c3e8e06d6ad415.jpg",
                     "iconGrayUrl": "5e538154eab5a6beb25eceb92406f52dc4afdbad.jpg",
-                    "globalPct": 83.8
+                    "globalPct": 84.3
                 },
                 {
                     "apiName": "TROPHY_15",
@@ -40342,7 +40342,7 @@
                     "unlockedAt": "2026-12-11T16:08:42.000Z",
                     "iconUrl": "0adb8bbd6c033cef96326da2733d7b37e9e8edc2.jpg",
                     "iconGrayUrl": "945d52ab946ea694eff837fb35b1930e2a682270.jpg",
-                    "globalPct": 80.6
+                    "globalPct": 81
                 },
                 {
                     "apiName": "TROPHY_32",
@@ -40351,7 +40351,7 @@
                     "unlockedAt": "2026-12-11T16:05:37.000Z",
                     "iconUrl": "2f102de792bfc3edcb37006e7bb926a86b552312.jpg",
                     "iconGrayUrl": "a0de19b841bd306d2f130e26a542402f39712045.jpg",
-                    "globalPct": 87.7
+                    "globalPct": 88.1
                 },
                 {
                     "apiName": "TROPHY_02",
@@ -40360,7 +40360,7 @@
                     "unlockedAt": "2026-12-11T16:04:41.000Z",
                     "iconUrl": "ce7bf23e0b11f7dbf5aaab25c8c91f73c9ee2275.jpg",
                     "iconGrayUrl": "271934ad8e32b1a84877ebc886b5408bf3b5fe24.jpg",
-                    "globalPct": 98.1
+                    "globalPct": 98.7
                 },
                 {
                     "apiName": "TROPHY_03",
@@ -40369,7 +40369,7 @@
                     "unlockedAt": "2026-12-11T16:04:22.000Z",
                     "iconUrl": "8ff89469008456e2e264af16515cf47dca4afe4c.jpg",
                     "iconGrayUrl": "cbe875100a89b7c14f73b809c951632528c05fa2.jpg",
-                    "globalPct": 97.5
+                    "globalPct": 98.2
                 }
             ]
         }
