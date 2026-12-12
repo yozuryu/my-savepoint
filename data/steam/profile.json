@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-12T16:17:00.640Z"
+        "extractionTimestamp": "2026-12-12T16:46:49.565Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,8 +13,8 @@
     },
     "stats": {
         "totalGames": 1299,
-        "totalPlaytimeMin": 354180,
-        "totalPlaytimeHrs": 5903,
+        "totalPlaytimeMin": 354210,
+        "totalPlaytimeHrs": 5904,
         "gamesWithPlaytime": 826,
         "totalAchievements": 10451,
         "unlockedAchievements": 2908,
@@ -27,11 +27,11 @@
         {
             "appId": 2515020,
             "name": "FINAL FANTASY XVI",
-            "playtime2Weeks": 120,
-            "playtimeForever": 1102,
+            "playtime2Weeks": 150,
+            "playtimeForever": 1132,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
             "storeUrl": "https://store.steampowered.com/app/2515020",
-            "lastPlayedTs": "2026-12-12T16:04:00.000Z",
+            "lastPlayedTs": "2026-12-12T16:34:01.000Z",
             "achUnlocked": 8,
             "achTotal": 69
         },
@@ -94,11 +94,11 @@
     "mostRecentGame": {
         "appId": 2515020,
         "name": "FINAL FANTASY XVI",
-        "playtime2Weeks": 120,
-        "playtimeForever": 1102,
+        "playtime2Weeks": 150,
+        "playtimeForever": 1132,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
         "storeUrl": "https://store.steampowered.com/app/2515020",
-        "lastPlayedTs": "2026-12-12T16:04:00.000Z"
+        "lastPlayedTs": "2026-12-12T16:34:01.000Z"
     },
     "mostRecentUnlock": {
         "appId": 2486820,
@@ -108,7 +108,7 @@
         "description": "Obtain all rewards granted by race count",
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
         "unlockedAt": "2026-12-12T02:03:11.000Z",
-        "globalPct": 39.4
+        "globalPct": 39.5
     },
     "perfectGames": [
         {

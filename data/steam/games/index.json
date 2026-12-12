@@ -38344,7 +38344,7 @@
                     "unlockedAt": "2026-12-06T12:29:38.000Z",
                     "iconUrl": "82aceddc115f0d7e46fb83235e4552a333cb7cba.jpg",
                     "iconGrayUrl": "fd43889618933cf736186c5a823daf9080908446.jpg",
-                    "globalPct": 32.5
+                    "globalPct": 32.4
                 },
                 {
                     "apiName": "ACHIEVEMENT032",
@@ -39914,7 +39914,7 @@
                     "unlockedAt": "2026-12-12T02:03:11.000Z",
                     "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 39.4
+                    "globalPct": 39.5
                 },
                 {
                     "apiName": "ACH_TERRA_059",
@@ -39923,7 +39923,7 @@
                     "unlockedAt": "2026-04-26T13:03:01.000Z",
                     "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 55.9
+                    "globalPct": 56
                 },
                 {
                     "apiName": "ACH_TERRA_012",
@@ -39941,7 +39941,7 @@
                     "unlockedAt": "2026-03-08T06:09:45.000Z",
                     "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 47.4
+                    "globalPct": 47.5
                 },
                 {
                     "apiName": "ACH_TERRA_058",
@@ -39950,7 +39950,7 @@
                     "unlockedAt": "2026-02-27T12:21:06.000Z",
                     "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 85.8
+                    "globalPct": 85.9
                 },
                 {
                     "apiName": "ACH_TERRA_041",
@@ -39969,8 +39969,8 @@
             "total": 69,
             "unlocked": 8,
             "gameName": "FINAL FANTASY XVI",
-            "playtimeForever": 1102,
-            "lastPlayedTs": "2026-12-12T16:04:00.000Z",
+            "playtimeForever": 1132,
+            "lastPlayedTs": "2026-12-12T16:34:01.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2515020/0ce29700a22fea9eb270b276fa157b79511365e6.jpg",
             "lastUnlockedAt": "2026-09-27T14:31:57.000Z",
             "lastUnlockName": "When You Ride Alone",
@@ -40018,7 +40018,7 @@
                     "unlockedAt": "2026-05-03T14:37:10.000Z",
                     "iconUrl": "a76b868f5477a4b9ad02d8c72ef9788d31910156.jpg",
                     "iconGrayUrl": "49290fb439b9cec624f808daf8e3c028d808b4b7.jpg",
-                    "globalPct": 78.2
+                    "globalPct": 78.1
                 },
                 {
                     "apiName": "1013",
