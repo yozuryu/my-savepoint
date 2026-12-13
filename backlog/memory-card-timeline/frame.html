@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<!-- Screenshot helper: shows timeline.html in an iframe of an exact CSS width (?w=450&q=<its query>), because a headless
+     Chrome window can't be narrower than 500px. Also handy by hand: frame.html?w=450&q=y%3D2017 -->
+<html><head><meta charset="UTF-8"><style>html, body { margin: 0; background: #000; } iframe { display: block; border: 0; margin: 0 auto; }</style></head>
+<body><script>
+const Q = new URLSearchParams(location.search), w = +Q.get('w') || 450;
+const f = document.createElement('iframe'); f.style.width = w + 'px'; f.style.height = '100px';
+f.src = 'timeline.html?' + (Q.get('q') || '');
+f.onload = () => { const t = setInterval(() => { const d = f.contentDocument; if (d.body.dataset.ready !== '1') return; clearInterval(t);
+    f.style.height = d.documentElement.scrollHeight + 'px'; document.documentElement.dataset.h = d.documentElement.scrollHeight; }, 80); };
+document.body.append(f);
+</script></body></html>

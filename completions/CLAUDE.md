@@ -33,6 +33,7 @@ Two normalizers in `app.js`:
 - Platform filter: All / RA / Steam / Xbox
 - Hidden tags filter (Homebrew, Demo, Prototype, Hack tilde tags)
 - Mastered/Perfect → gold `#e5b143`. Beaten → `#b8c4ce` silver (badge `#2a3440` / `#c6d4df`).
+- **Share:** the header's share button opens the share sheet on All years, each open year's own button (beside its fold chevron, a sibling of the year line's button) on that year; the sheet's year row picks any year. `shareShelf` passes every game the filters show in the shape `assets/share-done.js` reads (see the root CLAUDE.md, Share cards)
 
 ## Terminology
 - RA Mastered = full 100% achievement completion (hardcore)

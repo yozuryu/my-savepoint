@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Memory Card · Seen through as a timeline (mockup)</title>
+<!-- Design mockup, not site code. Loads the real recap from ../../memory-card/{year}/index.html (run `npm run data:pull`
+     or `node scripts/build-recap.js` first) and draws only the "Seen through" section, in Memory Card's own CSS context.
+     Serve the repo root (python3 -m http.server 8765) and open
+       /backlog/memory-card-timeline/timeline.html?y=2017            variant A (save log), oldest first
+       …&v=b      variant B (completed games as banner cards)         …&v=tiles  today's tiles, for comparison
+       …&order=desc  newest first      …&edge=1  adds one made-up RA subset entry      …&still=1  no reveal (screenshots) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&family=Silkscreen&display=swap">
+<style>
+    /* ── Copied from memory-card/page.html unchanged (tokens, base, section header, tags, today's tiles, reveal) ── */
+    :root {
+        --bg: #090b12; --panel: rgba(255, 255, 255, 0.045); --line: rgba(255, 255, 255, 0.09);
+        --text: #edf0f7; --dim: #a3abbd; --mute: #646d82;
+        --gold: #e5b143; --silver: #b8c4ce; --ra: #e5b143; --steam: #66c0f4; --xbox: #52b043;
+        --a: 63, 224, 197;
+        --display: 'Oxanium', 'Segoe UI', Arial, sans-serif;
+        --body: 'Figtree', 'Segoe UI', Arial, sans-serif;
+        --pixel: 'Silkscreen', 'Courier New', monospace;
+        color-scheme: dark;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; overflow-x: clip; }
+    body { background: var(--bg); color: var(--text); font: 400 15px/1.45 var(--body); -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: none; }
+    .num { font-family: var(--display); font-variant-numeric: tabular-nums; }
+    .px { font: 400 10px/1 var(--pixel); letter-spacing: 0.06em; text-transform: uppercase; }
+    .wrap { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    section { padding: 44px 0 0; }
+    .sh { display: flex; align-items: baseline; gap: 10px; margin: 0 0 16px; }
+    .sh h2 { margin: 0; font: 800 26px/1 var(--display); letter-spacing: 0.01em; text-transform: uppercase; text-wrap: balance; }
+    .sh .px { color: rgb(var(--a)); margin-left: auto; text-align: right; line-height: 1.5; }
+    .tag { display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 8px; border-radius: 5px; font: 700 10.5px/1 var(--body); letter-spacing: 0.07em; text-transform: uppercase; background: rgba(0, 0, 0, 0.55); border: 1px solid var(--line); color: var(--dim); backdrop-filter: blur(6px); }
+    .tag.completed { color: var(--gold); border-color: rgba(229, 177, 67, 0.55); background: rgba(24, 19, 8, 0.82); }
+    .tag.beaten { color: var(--silver); border-color: rgba(184, 196, 206, 0.5); background: rgba(14, 17, 24, 0.82); }
+    .done { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .dn { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 158px; padding: 12px; border-radius: 6px; overflow: hidden; isolation: isolate; background: #10131c; border: 1px solid rgba(184, 196, 206, 0.32); }
+    .dn.completed { border-color: rgba(229, 177, 67, 0.85); box-shadow: 0 0 18px rgba(229, 177, 67, 0.16); }
+    .dn img.art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+    .dn.pix img.art { image-rendering: pixelated; }
+    .dn::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(9, 11, 18, 0) 0%, rgba(9, 11, 18, 0.08) 34%, rgba(9, 11, 18, 0.84) 62%, rgba(9, 11, 18, 0.97) 100%); }
+    .dn .tag { position: absolute; top: 8px; left: 8px; }
+    .dn h3 { margin: 0; font: 700 15px/1.15 var(--display); text-shadow: 0 1px 10px rgba(0, 0, 0, 0.9); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+    .dn p { margin: 4px 0 0; font-size: 11.5px; color: var(--dim); display: flex; gap: 6px; align-items: center; white-space: nowrap; overflow: hidden; }
+    .dn p img { width: 11px; height: 11px; flex: none; }
+    .reveal .rv { opacity: 0; transform: translateY(18px); transition: opacity 520ms ease-out, transform 520ms cubic-bezier(.2, .7, .2, 1); }
+    .reveal .rv.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .reveal .rv { opacity: 1; transform: none; } }
+    @media (min-width: 720px) {
+        section { padding-top: 64px; } .sh h2 { font-size: 34px; }
+        .done { grid-template-columns: repeat(4, 1fr); } .dn { min-height: 180px; }
+    }
+
+    /* ── NEW: Seen through as a timeline ─────────────────────────────────────────────────────────────────
+       One rail down the left in the year's colour. A month is a glowing block on it (the page's "memory block"),
+       a finished game is a save row hanging off it: the day of the month as a small pixel block ON the rail,
+       gold for completed and silver for beaten, then the card: art in its own box, every word on solid ground. */
+    .tl { position: relative; --rail: 15px; --gut: 38px; }
+    .tm { position: relative; padding-top: 18px; }
+    .tm:first-child { padding-top: 0; }
+    /* the rail: one piece per month, so it can break where months were skipped */
+    .tm::before { content: ''; position: absolute; left: calc(var(--rail) - 1px); top: 0; bottom: 0; width: 2px; background: rgba(var(--a), 0.38); }
+    .tm:first-child::before { top: 12px; }
+    .tm:last-child::before { bottom: 50px; background: linear-gradient(180deg, rgba(var(--a), 0.38) 0, rgba(var(--a), 0.38) calc(100% - 26px), rgba(var(--a), 0)); }
+    /* months with nothing finished in between: the rail turns to dots for that stretch, and the stretch is longer */
+    .tm.gap { padding-top: 34px; }
+    .tm.gap > .skip { position: absolute; left: calc(var(--rail) - 2px); top: 3px; width: 4px; height: 28px; background: var(--bg);
+        background-image: radial-gradient(circle, rgba(var(--a), 0.55) 1.2px, transparent 1.6px); background-size: 4px 7px; background-position: center 1px; }
+    .tmh { position: relative; display: flex; align-items: center; gap: 8px; height: 24px; padding-left: var(--gut); margin-bottom: 10px; }
+    .tmh i { position: absolute; left: calc(var(--rail) - 5px); top: 7px; width: 10px; height: 10px; background: rgb(var(--a)); box-shadow: 0 0 0 4px var(--bg), 0 0 12px 3px rgba(var(--a), 0.55); }
+    .tmh b { font: 800 16px/1 var(--display); letter-spacing: 0.05em; text-transform: uppercase; }
+    .tmh .px { color: rgb(var(--a)); }
+    .tes { display: grid; gap: 10px; }
+    .te { position: relative; display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 8px; align-items: center; min-width: 0; }
+    /* the day, as a block on the rail */
+    .td { height: 22px; display: grid; place-items: center; background: var(--bg); border: 1px solid rgba(184, 196, 206, 0.55); color: var(--silver); font: 400 10px/1 var(--pixel); border-radius: 3px; padding-left: 1px; }
+    .completed > .td { border-color: var(--gold); color: #171204; background: var(--gold); box-shadow: 0 0 10px rgba(229, 177, 67, 0.35); }
+    .tc { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 12px; align-items: center; min-height: 74px; padding: 8px 12px 8px 8px; border-radius: 6px; background: #0d1018; border: 1px solid rgba(184, 196, 206, 0.26); transition: border-color 150ms, background-color 150ms; }
+    .completed > .tc { border-color: rgba(229, 177, 67, 0.6); background: linear-gradient(90deg, rgba(229, 177, 67, 0.07), rgba(229, 177, 67, 0) 60%), #0d1018; }
+    a.te:hover > .tc { border-color: rgba(var(--a), 0.6); }
+    /* art: always its own box, never under text. Wide art fills it; a game with only a square icon gets the icon crisp on its blurred screenshot */
+    .th { display: block; position: relative; width: 124px; aspect-ratio: 460 / 215; border-radius: 4px; overflow: hidden; background: #151925; isolation: isolate; align-self: center; }
+    .th img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .th img.bl { inset: -12px; width: calc(100% + 24px); height: calc(100% + 24px); filter: blur(9px) saturate(1.2) brightness(0.75); }
+    .th img.ic { inset: 0; margin: auto; width: 48px; height: 48px; border-radius: 3px; image-rendering: pixelated; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6); }
+    .tx { display: block; min-width: 0; }
+    .tx h3 { margin: 0; font: 700 15px/1.18 var(--display); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; text-wrap: balance; }
+    .tx .sub { margin: 2px 0 0; font: 600 12px/1.25 var(--display); color: var(--gold); display: flex; gap: 6px; align-items: center; min-width: 0; }
+    .tx .sub span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .mini-tag { flex: none; height: 15px; padding: 0 5px; display: inline-flex; align-items: center; border-radius: 3px; font: 700 9px/1 var(--body); letter-spacing: 0.07em; text-transform: uppercase; border: 1px solid currentColor; }
+    .mini-tag.sub-t { color: var(--gold); } .mini-tag.hb { color: var(--steam); } .mini-tag.hack { color: #ff6b6b; } .mini-tag.demo { color: #57cbde; } .mini-tag.proto { color: var(--dim); }
+    .tx .meta { margin: 5px 0 0; display: flex; gap: 6px; align-items: center; font-size: 12px; line-height: 1.2; color: var(--dim); white-space: nowrap; overflow: hidden; }
+    .tx .meta img { width: 12px; height: 12px; flex: none; }
+    .tx .meta b { font-weight: 700; font-size: 10.5px; letter-spacing: 0.07em; text-transform: uppercase; }
+    .tx .meta span { overflow: hidden; text-overflow: ellipsis; }
+    .tx h3 .mini-tag { display: inline-flex; vertical-align: 2px; margin-right: 6px; }
+    .completed .meta b { color: var(--gold); } .beaten .meta b { color: var(--silver); }
+    /* the fact: what closed it (★ rarest / last unlock, medal = the ending), with how many players have it */
+    .tx .fact { margin: 5px 0 0; display: flex; gap: 8px; align-items: baseline; font-size: 12.5px; line-height: 1.2; color: var(--dim); min-width: 0; }
+    .tx .fact i { font-style: normal; flex: none; font-size: 11px; }
+    .completed .fact i { color: var(--gold); } .beaten .fact i { color: var(--silver); }
+    .tx .fact span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; margin-left: -3px; }
+    .tx .fact em { margin-left: auto; flex: none; font: 700 12.5px/1 var(--display); font-style: normal; font-variant-numeric: tabular-nums; color: var(--mute); }
+    .tx .fact em.rare { color: var(--gold); }
+
+    /* the medal: beaten's mark, drawn (no font here has one), silver, as tall as the text beside it */
+    .medal { width: 1.15em; height: 1.15em; flex: none; color: var(--silver); vertical-align: -0.2em; }
+    .tx .fact i { display: inline-flex; align-self: center; }
+    .sh .px { display: flex; gap: 10px; align-items: center; } .sh .px span { display: inline-flex; align-items: center; gap: 4px; }
+    .sh .px .gold { color: var(--gold); } .sh .px .silver { color: var(--silver); } .sh .px .medal { width: 13px; height: 13px; }
+
+    /* Variant B: a completed game is a banner card (art on top, words under it); beaten games stay rows */
+    .vb .completed > .tc { display: block; padding: 0; overflow: hidden; background: #0d1018; box-shadow: 0 0 18px rgba(229, 177, 67, 0.12); }
+    .vb .completed .th { width: 100%; aspect-ratio: 3.1 / 1; border-radius: 5px 5px 0 0; }
+    .vb .completed .th img.ic { width: 96px; height: 96px; }
+    .vb .completed .th img.bl { inset: -24px; width: calc(100% + 48px); height: calc(100% + 48px); filter: blur(16px) saturate(1.2) brightness(0.7); }
+    .vb .completed .tx { padding: 11px 13px 12px; border-top: 1px solid rgba(229, 177, 67, 0.35); background: linear-gradient(180deg, rgba(229, 177, 67, 0.08), rgba(229, 177, 67, 0) 70%); }
+    .vb .completed .tx h3 { font-size: 18px; }
+
+    @media (min-width: 720px) {
+        /* desktop: the rail and its months stay; a month's games sit side by side, each with its day block as a tab */
+        .tl { --rail: 17px; --gut: 44px; }
+        .tm { padding-top: 26px; } .tm.gap { padding-top: 44px; } .tm.gap > .skip { height: 38px; }
+        .tmh { margin-bottom: 12px; } .tmh b { font-size: 19px; }
+        .tes { padding-left: var(--gut); grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; align-items: start; }
+        .te { grid-template-columns: 30px minmax(0, 1fr); gap: 0; align-items: stretch; }
+        .td { height: auto; border-radius: 6px 0 0 6px; border-right: 0; padding-left: 0; }
+        .tc { border-radius: 0 6px 6px 0; min-height: 80px; }
+        .tm:last-child::before { bottom: 0; }
+    }
+    @media (min-width: 1100px) { .tes { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    /* mockup chrome only */
+    .mock { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; padding: 12px 0 0; font: 400 10px/1.5 var(--pixel); text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute); }
+    .mock b { font-weight: 400; color: rgb(var(--a)); }
+    .mock a { padding: 3px 7px; border: 1px solid var(--line); border-radius: 4px; }
+    .mock a.on { color: var(--text); border-color: rgba(var(--a), 0.6); }
+    .mock .sp { flex: 1; }
+    body.still .mock a { display: none; }
+    .after { padding: 44px 0 40px; opacity: 0.35; }
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+(async () => {
+    const Q = new URLSearchParams(location.search);
+    const Y = Q.get('y') || '2017', V = ['a', 'b', 'tiles'].includes(Q.get('v')) ? Q.get('v') : 'a', DESC = Q.get('order') === 'desc', STILL = Q.has('still');
+    const ROOT = '../../';
+    const page = await fetch(`${ROOT}memory-card/${Y}/index.html`, { cache: 'reload' }).then(r => r.text());
+    const D = JSON.parse(page.match(/<script type="application\/json" id="recap">([\s\S]*?)<\/script>/)[1]);
+    const R = D.recap, YEARS = D.years, T = R.totals, BASE = ROOT;
+    document.documentElement.style.setProperty('--a', YEARS.find(x => x.year === R.year)?.colour ?? '63, 224, 197');
+    if (STILL) document.body.classList.add('still');
+
+    // ── Helpers copied from page.html ──
+    const ICON = { ra: BASE + 'assets/icon-ra.png', steam: BASE + 'assets/icon-steam.png', xbox: BASE + 'assets/icon-xbox.png' };
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const MONTHS_LONG = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    const day = d => `${+d.slice(8)} ${MONTHS[+d.slice(5, 7) - 1]}`;
+    const EDS = [64, 128, 150, 200, 208, 300, 424];
+    const xboxImg = (url, w) => !url ? url : url.includes('store-images.s-microsoft.com') ? `${url}${url.includes('?') ? '&' : '?'}w=${w}`
+        : url.includes('images-eds') ? `${url}&w=${EDS.find(x => x >= w) ?? 424}` : url;
+    const sized = (g, url, w) => g.platform === 'xbox' ? xboxImg(url, w) : url;
+    const img = (srcs, cls = '', alt = '') => {
+        const list = srcs.filter(Boolean);
+        return list.length ? `<img class="${cls}" src="${esc(list[0])}" data-next="${esc(list.slice(1).join('|'))}" alt="${esc(alt)}" loading="eager" decoding="async">` : '';
+    };
+    document.addEventListener('error', e => {
+        const el = e.target;
+        if (el.tagName !== 'IMG' || el.dataset.next == null) return;
+        const rest = el.dataset.next.split('|').filter(Boolean);
+        if (rest.length) { el.dataset.next = rest.slice(1).join('|'); el.src = rest[0]; } else { delete el.dataset.next; el.style.visibility = 'hidden'; }
+    }, true);
+    const midArt = g => [g.heroThumb, g.platform === 'steam' ? g.cover : null, g.shot, sized(g, g.hero, 640), sized(g, g.cover, 424), sized(g, g.icon, 300)];
+    const pix = g => g.platform === 'ra' && !g.hero;
+    const tierTag = (t, label) => t ? `<span class="tag ${t}">${t === 'completed' ? '★' : MEDAL} ${esc(label ?? (t === 'completed' ? 'Completed' : 'Beaten'))}</span>` : '';
+    const tileHtml = (g, tag = 'div', cls = '', attrs = '') => `
+        <${tag} class="dn ${cls} ${g.tier}${pix(g) ? ' pix' : ''}" ${attrs}>
+            ${img(midArt(g), 'art')}${tierTag(g.tier, g.label)}
+            <h3>${esc(g.name)}</h3><p><img src="${ICON[g.platform]}" alt=""><span>${g.console ? `${esc(g.console)} · ` : ''}${day(g.day)}${!g.console && g.fact?.pct != null ? ` · ${g.fact.pct}% rarity` : ''}</span></p>
+        </${tag}>`;
+
+    // ── Mockup only: the recap drops RA's ~Tag~ (parseTitle's `tags`); read it from the games index to show where it goes.
+    //    The real page needs `tags` on gameCard() in build-recap.js (see README). ──
+    const list = R.completions.map(g => ({ ...g }));
+    try {
+        const idx = await fetch(`${ROOT}data/ra/games/index.json`).then(r => r.json());
+        const games = Array.isArray(idx.games ?? idx) ? (idx.games ?? idx) : Object.values(idx.games ?? idx);
+        const byId = Object.fromEntries(games.map(g => [String(g.id ?? g.gameId), g.title ?? g.name ?? '']));
+        for (const g of list) if (g.platform === 'ra') { const t = [...(byId[g.key.split(':')[1]] ?? '').matchAll(/~([^~]+)~/g)].map(m => m[1]); if (t.length) g.tags = t; }
+    } catch { /* no data pulled: no tags */ }
+    // ?edge=1: one made-up entry, an RA subset with a long name (no real finished subset in the data yet)
+    if (Q.has('edge')) list.push({ key: 'ra:16084', platform: 'ra', name: 'Pokémon Red Version', subset: 'Professor Oak Challenge', console: 'Game Boy', tags: ['Hack'],
+        icon: 'https://media.retroachievements.org/Images/148038.png', url: 'https://retroachievements.org/game/16084', tier: 'completed', label: 'Mastered',
+        day: `${R.year}-${list[0]?.day.slice(5, 7) ?? '06'}-28`, fact: { name: 'Gotta Catch Every Single One Of Them Before Brock', pct: 0.4 } });
+
+    // ── NEW: the timeline ──
+    // Beaten is a medal, never a flag. The fonts have no medal glyph: Lucide 0.263.1 `Medal` (the Completions page's icon), silver, sized by the text (1em)
+    const MEDAL = '<svg class="medal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-label="Beaten"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"/><path d="M11 12 5.12 2.2"/><path d="m13 12 5.88-9.8"/><path d="M8 7h8"/><circle cx="12" cy="17" r="5"/><path d="M12 18v-2h-.5"/></svg>';
+    const TAGC = { Homebrew: 'hb', Hack: 'hack', Demo: 'demo', Prototype: 'proto' };
+    // Art in its own box. Wide art when the game has it; RA games with only an icon: the icon crisp on its blurred screenshot
+    const thumb = (g, big) => {
+        const steam = g.platform === 'steam';
+        const wide = (big ? [steam ? g.hero : g.heroThumb, steam ? g.cover : sized(g, g.hero, 640), steam ? null : sized(g, g.cover, 424)]
+            : [steam ? g.cover : g.heroThumb, steam ? g.hero : sized(g, g.hero, 640), steam ? null : sized(g, g.cover, 424)]).filter(Boolean);
+        if (wide.length) return `<span class="th">${img([...wide, g.shot, sized(g, g.icon, 300)])}</span>`;
+        return `<span class="th">${img([g.shot, g.icon], 'bl')}${img([sized(g, g.icon, 300)], 'ic')}</span>`;
+    };
+    const entry = (g, i) => {
+        const big = V === 'b' && g.tier === 'completed';
+        const tags = (g.tags ?? []).map(t => `<span class="mini-tag ${TAGC[t] ?? 'proto'}">${esc(t)}</span>`).join('');
+        const where = g.console ?? '';
+        return `<a class="te ${g.tier} rv" href="${esc(g.url ?? '#')}" target="_blank" rel="noopener" style="transition-delay:${Math.min(i, 4) * 50}ms" title="${esc(g.name)} · ${day(g.day)}">
+            <span class="td">${g.day.slice(8)}</span>
+            <span class="tc">${thumb(g, big)}
+                <span class="tx"><h3>${tags}${esc(g.name)}</h3>
+                    ${g.subset ? `<p class="sub"><span class="mini-tag sub-t">Subset</span><span>${esc(g.subset)}</span></p>` : ''}
+                    <p class="meta"><img src="${ICON[g.platform]}" alt=""><b>${esc(g.label)}</b>${where ? `<span>${esc(where)}</span>` : ''}</p>
+                    ${g.fact ? `<p class="fact"><i>${g.tier === 'completed' ? '★' : MEDAL}</i><span>${esc(g.fact.name)}</span>${g.fact.pct != null ? `<em class="${g.fact.pct < 10 ? 'rare' : ''}">${g.fact.pct}%</em>` : ''}</p>` : ''}
+                </span></span></a>`;
+    };
+    const timeline = () => {
+        const sorted = [...list].sort((a, b) => a.day < b.day ? -1 : a.day > b.day ? 1 : 0);
+        if (DESC) sorted.reverse();
+        const months = [];
+        for (const g of sorted) { const m = +g.day.slice(5, 7) - 1; (months.at(-1)?.m === m ? months.at(-1) : months[months.push({ m, list: [] }) - 1]).list.push(g); }
+        return `<div class="tl${V === 'b' ? ' vb' : ''}">${months.map((mo, k) => {
+            const gap = k > 0 && Math.abs(mo.m - months[k - 1].m) > 1;
+            return `<div class="tm${gap ? ' gap' : ''}">${gap ? '<span class="skip"></span>' : ''}
+                <div class="tmh rv"><i></i><b>${MONTHS_LONG[mo.m]}</b>${mo.list.length > 1 ? `<span class="px">${mo.list.length}</span>` : ''}</div>
+                <div class="tes">${mo.list.map(entry).join('')}</div></div>`; }).join('')}</div>`;
+    };
+
+    const link = (k, v, label) => { const q = new URLSearchParams(Q); q.set(k, v); return `<a class="${(Q.get(k) ?? (k === 'v' ? 'a' : k === 'order' ? 'asc' : '')) === v ? 'on' : ''}" href="?${q}">${label}</a>`; };
+    const head = `<div class="sh rv"><h2>Seen through</h2><span class="px">${T.completed ? `<span class="gold">★ ${T.completed}</span>` : ''}${T.beaten ? `<span class="silver">${MEDAL} ${T.beaten}</span>` : ''}</span></div>`;
+    document.getElementById('app').innerHTML = `
+        <div class="mock"><span>Mockup · <b>${R.year}</b> · ${V === 'tiles' ? 'today: tiles' : V === 'b' ? 'B: banner cards' : 'A: save log'}${DESC ? ' · newest first' : ''}</span><span class="sp"></span>
+            ${link('v', 'a', 'A')}${link('v', 'b', 'B')}${link('v', 'tiles', 'Tiles')}${link('order', 'asc', 'Jan→Dec')}${link('order', 'desc', 'Dec→Jan')}
+            ${YEARS.map(y => link('y', String(y.year), String(y.year).slice(2))).join('')}</div>
+        ${!list.length ? `<section><p style="color:var(--mute)">Nothing finished in ${R.year}: the section is left out, as today.</p></section>` : `<section>${head}
+            ${V === 'tiles' ? `<div class="done">${list.map((g, i) => tileHtml(g, 'a', 'rv', `href="${esc(g.url ?? '#')}" target="_blank" rel="noopener" style="transition-delay:${Math.min(i, 7) * 40}ms"`)).join('')}</div>` : timeline()}</section>`}
+        <div class="after sh"><h2>Rarest finds</h2><span class="px">One per game</span></div>`;
+
+    // Reveal on scroll, as on the page
+    if (!STILL && !matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+        document.documentElement.classList.add('reveal');
+        const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+        document.querySelectorAll('.rv').forEach(el => io.observe(el));
+    }
+    // For the screenshot script: fonts in, every image loaded or given up, then the page height
+    const settled = () => [...document.images].every(i => i.complete && (i.naturalWidth || i.dataset.next == null || i.style.visibility === 'hidden'));
+    const wait = () => document.fonts.ready.then(() => settled() ? (document.documentElement.dataset.h = document.documentElement.scrollHeight, document.body.dataset.ready = '1') : setTimeout(wait, 80));
+    wait();
+})();
+</script>
+</body>
+</html>
