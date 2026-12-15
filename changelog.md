@@ -1,8 +1,8 @@
 # Changelog
 
-## v26.12.15
+## v26.12.16
 
-Sheets shoot up and land, numbers roll to their new values, and lists arrive one piece after another
+Numbers roll to their new values, lists arrive one piece after another, and everything presses in under your finger
 
 ### RetroAchievements
 
@@ -24,8 +24,6 @@ Sheets shoot up and land, numbers roll to their new values, and lists arrive one
 
 ### Hub
 
-- improved: **Game rows and tiles** answer the tap at once
-  They press in slightly, and the sheet's code starts loading the moment your finger lands.
 - improved: **Totals** roll up from where they were on your last visit
   Hours, unlocks and completed count up to today's numbers when they grew since you last opened the app.
 - improved: **Playing and Series** cards rise in one after another
@@ -38,7 +36,6 @@ Sheets shoot up and land, numbers roll to their new values, and lists arrive one
 
 ### Activity
 
-- improved: **View switch** slides its lit segment to the view you pick
 - improved: **Summary numbers** roll and the 14-day bars move when you change platform
   Before, the whole card flashed and redrew. The heatmap's squares now fade to their new colours too.
 - improved: **Playing tiles** rise in one after another when the view first opens
@@ -52,6 +49,27 @@ Sheets shoot up and land, numbers roll to their new values, and lists arrive one
 
 ### Structure
 
+- improved: **Cards, rows and filter chips** press in slightly under your finger
+  Hover lifts are kept for a mouse only; on the phone they used to stick after a tap.
+- improved: **Bottom bar** icons press in when tapped
+- improved: **Less motion** setting keeps short fades instead of none
+  With the phone's reduce-motion setting things no longer pop in: they fade briefly, and nothing slides, scales or rolls.
+
+## v26.12.15
+
+Sheets shoot up and land, and swipes finish at the speed of your finger
+
+### Hub
+
+- improved: **Game rows and tiles** answer the tap at once
+  They press in slightly, and the sheet's code starts loading the moment your finger lands.
+
+### Activity
+
+- improved: **View switch** slides its lit segment to the view you pick
+
+### Structure
+
 - improved: **Sheets** shoot up from the bottom and land with a slight settle
   Game, series and share sheets leave the bottom fast, as if flicked, then ease into place.
 - improved: **Swipes and drags** finish at the speed you let go
@@ -60,11 +78,6 @@ Sheets shoot up and land, numbers roll to their new values, and lists arrive one
 - improved: **Profile menu** grows out of the Profile tab
 - fix: **Loading placeholders** stay still when the phone asks for less motion
 - fix: **Profile menu** shows placeholder rows instead of "Loading…"
-- improved: **Cards, rows and filter chips** press in slightly under your finger
-  Hover lifts are kept for a mouse only; on the phone they used to stick after a tap.
-- improved: **Bottom bar** icons press in when tapped
-- improved: **Less motion** setting keeps short fades instead of none
-  With the phone's reduce-motion setting things no longer pop in: they fade briefly, and nothing slides, scales or rolls.
 
 ## v26.12.14
 
