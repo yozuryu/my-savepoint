@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T04:16:00.538Z"
+        "extractionTimestamp": "2026-12-19T05:44:42.857Z"
     },
     "games": {
         "449": {
@@ -3436,8 +3436,8 @@
             "consoleId": 102,
             "consoleName": "Standalone",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 3564,
-            "numDistinctPlayersHardcore": 3564,
+            "numDistinctPlayersCasual": 3565,
+            "numDistinctPlayersHardcore": 3565,
             "numAchievements": 156,
             "numAwardedToUser": 61,
             "numAwardedToUserHardcore": 61,

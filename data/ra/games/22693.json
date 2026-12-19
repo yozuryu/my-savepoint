@@ -2565,11 +2565,11 @@
             "title": "Johto Champion",
             "description": "Defeat the Champion of Johto while having all 197 available Pokemon",
             "points": 10,
-            "trueRatio": 49,
+            "trueRatio": 48,
             "type": null,
             "badgeName": "331627",
-            "numAwarded": 58,
-            "numAwardedHardcore": 56,
+            "numAwarded": 59,
+            "numAwardedHardcore": 57,
             "displayOrder": 0
         },
         "298970": {
