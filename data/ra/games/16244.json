@@ -222,7 +222,7 @@
             "trueRatio": 34,
             "type": "progression",
             "badgeName": "614943",
-            "numAwarded": 33,
+            "numAwarded": 34,
             "numAwardedHardcore": 27,
             "displayOrder": 16
         },
@@ -418,7 +418,7 @@
             "trueRatio": 36,
             "type": "missable",
             "badgeName": "614959",
-            "numAwarded": 32,
+            "numAwarded": 33,
             "numAwardedHardcore": 25,
             "displayOrder": 68
         },
@@ -499,10 +499,10 @@
             "title": "Go Fish",
             "description": "Pick up the last key in Rela Cyel past without lowering the water level and open the door to the boss room",
             "points": 10,
-            "trueRatio": 104,
+            "trueRatio": 105,
             "type": "missable",
             "badgeName": "614967",
-            "numAwarded": 19,
+            "numAwarded": 20,
             "numAwardedHardcore": 17,
             "displayOrder": 73
         },
