@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T09:46:14.967Z"
+        "extractionTimestamp": "2026-12-19T10:16:04.395Z"
     },
     "games": {
         "449": {
@@ -2965,8 +2965,8 @@
             "consoleId": 18,
             "consoleName": "Nintendo DS",
             "parentGameId": 39076,
-            "numDistinctPlayersCasual": 425,
-            "numDistinctPlayersHardcore": 425,
+            "numDistinctPlayersCasual": 424,
+            "numDistinctPlayersHardcore": 424,
             "numAchievements": 389,
             "numAwardedToUser": 35,
             "numAwardedToUserHardcore": 35,
@@ -3436,8 +3436,8 @@
             "consoleId": 102,
             "consoleName": "Standalone",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 3565,
-            "numDistinctPlayersHardcore": 3565,
+            "numDistinctPlayersCasual": 3566,
+            "numDistinctPlayersHardcore": 3566,
             "numAchievements": 156,
             "numAwardedToUser": 61,
             "numAwardedToUserHardcore": 61,
