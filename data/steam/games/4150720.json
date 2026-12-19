@@ -2,7 +2,7 @@
     "appId": 4150720,
     "hasAchievements": true,
     "total": 35,
-    "unlocked": 13,
+    "unlocked": 14,
     "gameName": "Drunken Goddess Reflux",
     "achievements": [
         {
@@ -14,7 +14,7 @@
             "iconUrl": "29de09d6e677ee6bea9629688549e37fac774c73.jpg",
             "iconGrayUrl": "b4cc8a015a753b2af6368532b91974f8053923d2.jpg",
             "hidden": false,
-            "globalPct": 97.3
+            "globalPct": 97.5
         },
         {
             "apiName": "TROPHY_02",
@@ -25,7 +25,7 @@
             "iconUrl": "ce7bf23e0b11f7dbf5aaab25c8c91f73c9ee2275.jpg",
             "iconGrayUrl": "271934ad8e32b1a84877ebc886b5408bf3b5fe24.jpg",
             "hidden": false,
-            "globalPct": 97.8
+            "globalPct": 97.9
         },
         {
             "apiName": "TROPHY_03",
@@ -36,7 +36,7 @@
             "iconUrl": "8ff89469008456e2e264af16515cf47dca4afe4c.jpg",
             "iconGrayUrl": "cbe875100a89b7c14f73b809c951632528c05fa2.jpg",
             "hidden": false,
-            "globalPct": 97.3
+            "globalPct": 97.4
         },
         {
             "apiName": "TROPHY_04",
@@ -58,7 +58,7 @@
             "iconUrl": "fa7caae7c9f4611b9186f45caf8bcdcf2ea9b17c.jpg",
             "iconGrayUrl": "152082c369eb61d6d418902f21d6b91f2e41b423.jpg",
             "hidden": true,
-            "globalPct": 80
+            "globalPct": 80.1
         },
         {
             "apiName": "TROPHY_06",
@@ -69,7 +69,7 @@
             "iconUrl": "28841b92c9d77f679c10e6e132eea72848c7e7fe.jpg",
             "iconGrayUrl": "0d054089aebc338bd58f258f4dbc623185f913e9.jpg",
             "hidden": true,
-            "globalPct": 21.6
+            "globalPct": 21.7
         },
         {
             "apiName": "TROPHY_07",
@@ -168,7 +168,7 @@
             "iconUrl": "0adb8bbd6c033cef96326da2733d7b37e9e8edc2.jpg",
             "iconGrayUrl": "945d52ab946ea694eff837fb35b1930e2a682270.jpg",
             "hidden": false,
-            "globalPct": 81.8
+            "globalPct": 81.9
         },
         {
             "apiName": "TROPHY_16",
@@ -179,7 +179,7 @@
             "iconUrl": "6fc252d8447051861b880938e0b385d44a54b274.jpg",
             "iconGrayUrl": "8c0af8adf336eaa09aeb2bb74dfa2e8c3f850c57.jpg",
             "hidden": false,
-            "globalPct": 80
+            "globalPct": 80.1
         },
         {
             "apiName": "TROPHY_17",
@@ -190,7 +190,7 @@
             "iconUrl": "2824bf155e899f7f26235b728850b84bf5261481.jpg",
             "iconGrayUrl": "6ef885d3a66592ee59e043c1133c60d292ecc913.jpg",
             "hidden": false,
-            "globalPct": 29.8
+            "globalPct": 29.9
         },
         {
             "apiName": "TROPHY_18",
@@ -201,7 +201,7 @@
             "iconUrl": "8507c7183afd340db73725fcb4e4704cf8c0fd77.jpg",
             "iconGrayUrl": "d2f8c636a1f32ae9840065792c73516f4c5d6106.jpg",
             "hidden": false,
-            "globalPct": 46.8
+            "globalPct": 46.9
         },
         {
             "apiName": "TROPHY_19",
@@ -212,7 +212,7 @@
             "iconUrl": "672a2d6087d1964ef6795ec4d0c01f240bd4550c.jpg",
             "iconGrayUrl": "54585942a2d670cd54778a5b555b508af377e40b.jpg",
             "hidden": false,
-            "globalPct": 75.6
+            "globalPct": 75.7
         },
         {
             "apiName": "TROPHY_20",
@@ -234,7 +234,7 @@
             "iconUrl": "e398ad2229890d5e45f5424451ab56ff55114081.jpg",
             "iconGrayUrl": "fe96ca094bb37c7ecf9bed27be9d5a6f00f1ec35.jpg",
             "hidden": false,
-            "globalPct": 78.1
+            "globalPct": 78.2
         },
         {
             "apiName": "TROPHY_22",
@@ -300,7 +300,7 @@
             "iconUrl": "8e645c7a78b278b6812b0c242d0a1d0ab0738b50.jpg",
             "iconGrayUrl": "ab42db28a210319fd0c0c6badae5770af7f0f38b.jpg",
             "hidden": false,
-            "globalPct": 37.8
+            "globalPct": 37.9
         },
         {
             "apiName": "TROPHY_28",
@@ -322,12 +322,12 @@
             "iconUrl": "8ed6c2108c44cd8e572219b28921da167c6c4324.jpg",
             "iconGrayUrl": "b50db440f92cc4cce1c24685d365ca00407c9693.jpg",
             "hidden": true,
-            "globalPct": 87.7
+            "globalPct": 87.8
         },
         {
             "apiName": "TROPHY_30",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-19T13:12:26.000Z",
             "displayName": "Golden Key",
             "description": "",
             "iconUrl": "36c7b2dfbd848dcf977f87be5c4ae8ff751cdafa.jpg",
@@ -366,7 +366,7 @@
             "iconUrl": "97e7b7b448597fbe288419cefeb42a5f24b914b3.jpg",
             "iconGrayUrl": "0939739f84e03ecfe502c305f6682c3256d403ab.jpg",
             "hidden": false,
-            "globalPct": 72.2
+            "globalPct": 72.3
         },
         {
             "apiName": "TROPHY_34",
@@ -377,7 +377,7 @@
             "iconUrl": "a3be109d591ed360d762c386572fe755e69cd02d.jpg",
             "iconGrayUrl": "2345d7ef082a5c786b4884383fc0b8e564f95df6.jpg",
             "hidden": false,
-            "globalPct": 24.7
+            "globalPct": 24.8
         },
         {
             "apiName": "TROPHY_35",
@@ -394,11 +394,20 @@
     "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg",
     "coverUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/2115f81764d926edd8bf36ad837495c2adce1f10/library_capsule_2x.jpg",
     "playtimeForever": 81,
-    "lastPlayedTs": "2026-12-18T15:08:31.000Z",
+    "lastPlayedTs": "2026-12-19T13:04:07.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
-    "lastUnlockedAt": "2026-12-18T14:50:44.000Z",
-    "lastUnlockName": "Mammotreau",
+    "lastUnlockedAt": "2026-12-19T13:12:26.000Z",
+    "lastUnlockName": "Golden Key",
     "preview": [
+        {
+            "apiName": "TROPHY_30",
+            "displayName": "Golden Key",
+            "unlocked": true,
+            "unlockedAt": "2026-12-19T13:12:26.000Z",
+            "iconUrl": "36c7b2dfbd848dcf977f87be5c4ae8ff751cdafa.jpg",
+            "iconGrayUrl": "a8345742e5ac95c8000055d7fc7e4b7d92ff2681.jpg",
+            "globalPct": 66.4
+        },
         {
             "apiName": "TROPHY_16",
             "displayName": "Mammotreau",
@@ -406,7 +415,7 @@
             "unlockedAt": "2026-12-18T14:50:44.000Z",
             "iconUrl": "6fc252d8447051861b880938e0b385d44a54b274.jpg",
             "iconGrayUrl": "8c0af8adf336eaa09aeb2bb74dfa2e8c3f850c57.jpg",
-            "globalPct": 80
+            "globalPct": 80.1
         },
         {
             "apiName": "TROPHY_22",
@@ -424,7 +433,7 @@
             "unlockedAt": "2026-12-18T07:54:08.000Z",
             "iconUrl": "e398ad2229890d5e45f5424451ab56ff55114081.jpg",
             "iconGrayUrl": "fe96ca094bb37c7ecf9bed27be9d5a6f00f1ec35.jpg",
-            "globalPct": 78.1
+            "globalPct": 78.2
         },
         {
             "apiName": "TROPHY_05",
@@ -433,7 +442,7 @@
             "unlockedAt": "2026-12-13T06:06:38.000Z",
             "iconUrl": "fa7caae7c9f4611b9186f45caf8bcdcf2ea9b17c.jpg",
             "iconGrayUrl": "152082c369eb61d6d418902f21d6b91f2e41b423.jpg",
-            "globalPct": 80
+            "globalPct": 80.1
         },
         {
             "apiName": "TROPHY_20",
@@ -443,15 +452,6 @@
             "iconUrl": "9d8cdda04d6ca26fd9159a2e15fcc36ee4ae9f94.jpg",
             "iconGrayUrl": "f07442cec3edf398812c1f6283d0c68a3d4b731c.jpg",
             "globalPct": 82.1
-        },
-        {
-            "apiName": "TROPHY_19",
-            "displayName": "Beelzebourbon",
-            "unlocked": true,
-            "unlockedAt": "2026-12-13T05:57:33.000Z",
-            "iconUrl": "672a2d6087d1964ef6795ec4d0c01f240bd4550c.jpg",
-            "iconGrayUrl": "54585942a2d670cd54778a5b555b508af377e40b.jpg",
-            "globalPct": 75.6
         }
     ]
 }
