@@ -4,8 +4,8 @@
     "consoleId": 12,
     "consoleName": "PlayStation",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 1416,
-    "numDistinctPlayersHardcore": 1416,
+    "numDistinctPlayersCasual": 1417,
+    "numDistinctPlayersHardcore": 1417,
     "numAchievements": 179,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -86,8 +86,8 @@
             "trueRatio": 2,
             "type": "missable",
             "badgeName": "464781",
-            "numAwarded": 1350,
-            "numAwardedHardcore": 698,
+            "numAwarded": 1351,
+            "numAwardedHardcore": 699,
             "displayOrder": 100
         },
         "410244": {
@@ -98,8 +98,8 @@
             "trueRatio": 3,
             "type": "missable",
             "badgeName": "464782",
-            "numAwarded": 549,
-            "numAwardedHardcore": 369,
+            "numAwarded": 550,
+            "numAwardedHardcore": 370,
             "displayOrder": 101
         },
         "410245": {
@@ -242,8 +242,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "464794",
-            "numAwarded": 1299,
-            "numAwardedHardcore": 677,
+            "numAwarded": 1300,
+            "numAwardedHardcore": 678,
             "displayOrder": 1
         },
         "410257": {
@@ -254,8 +254,8 @@
             "trueRatio": 6,
             "type": "progression",
             "badgeName": "464795",
-            "numAwarded": 1071,
-            "numAwardedHardcore": 585,
+            "numAwarded": 1072,
+            "numAwardedHardcore": 586,
             "displayOrder": 2
         },
         "410258": {
@@ -698,8 +698,8 @@
             "trueRatio": 15,
             "type": "progression",
             "badgeName": "464832",
-            "numAwarded": 249,
-            "numAwardedHardcore": 140,
+            "numAwarded": 250,
+            "numAwardedHardcore": 141,
             "displayOrder": 26
         },
         "410295": {
@@ -854,8 +854,8 @@
             "trueRatio": 13,
             "type": "missable",
             "badgeName": "464845",
-            "numAwarded": 794,
-            "numAwardedHardcore": 457,
+            "numAwarded": 795,
+            "numAwardedHardcore": 458,
             "displayOrder": 200
         },
         "410308": {
@@ -1787,7 +1787,7 @@
             "title": "Wings Of Doom~",
             "description": "Defeat all enemies in Basement Bio Lab without using consumables, basic attacks or KOs. (Counter attacks allowed)",
             "points": 10,
-            "trueRatio": 42,
+            "trueRatio": 43,
             "type": "missable",
             "badgeName": "464923",
             "numAwarded": 115,
@@ -1835,11 +1835,11 @@
             "title": "Footprints In The Snow",
             "description": "Defeat all enemies in Guardian Peak without using consumables, critical conditions or KOs.",
             "points": 10,
-            "trueRatio": 42,
+            "trueRatio": 41,
             "type": "missable",
             "badgeName": "464927",
-            "numAwarded": 140,
-            "numAwardedHardcore": 99,
+            "numAwarded": 141,
+            "numAwardedHardcore": 100,
             "displayOrder": 225
         },
         "410390": {
@@ -2063,7 +2063,7 @@
             "title": "I Saw You Hiding One Under Your Tunic, Chongara!",
             "description": "Open all rare treasure chests in Forbidden Ruins Basement Floors 1 through 49.",
             "points": 50,
-            "trueRatio": 220,
+            "trueRatio": 221,
             "type": null,
             "badgeName": "464946",
             "numAwarded": 136,
@@ -2087,7 +2087,7 @@
             "title": "Ready For A New Adventure",
             "description": "Have at least 1 of each accessory in your inventory.",
             "points": 50,
-            "trueRatio": 297,
+            "trueRatio": 298,
             "type": "missable",
             "badgeName": "464948",
             "numAwarded": 109,
@@ -2099,7 +2099,7 @@
             "title": "Nail In The Coffin",
             "description": "Defeat at least 1 of each Forbidden Ruins enemy in the same session. (Choko doesn't count)",
             "points": 50,
-            "trueRatio": 248,
+            "trueRatio": 249,
             "type": null,
             "badgeName": "464949",
             "numAwarded": 102,
@@ -2123,7 +2123,7 @@
             "title": "Thousand-Yard Stare",
             "description": "Defeat at least 1 of every enemy in the game.",
             "points": 50,
-            "trueRatio": 222,
+            "trueRatio": 223,
             "type": "missable",
             "badgeName": "464951",
             "numAwarded": 118,
@@ -2150,8 +2150,8 @@
             "trueRatio": 12,
             "type": "missable",
             "badgeName": "469454",
-            "numAwarded": 224,
-            "numAwardedHardcore": 191,
+            "numAwarded": 225,
+            "numAwardedHardcore": 192,
             "displayOrder": 101
         },
         "415484": {

@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T01:45:56.012Z"
+        "extractionTimestamp": "2026-12-19T02:16:14.897Z"
     },
     "games": {
         "449": {
@@ -2295,8 +2295,8 @@
             "consoleId": 12,
             "consoleName": "PlayStation",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 1416,
-            "numDistinctPlayersHardcore": 1416,
+            "numDistinctPlayersCasual": 1417,
+            "numDistinctPlayersHardcore": 1417,
             "numAchievements": 179,
             "numAwardedToUser": 0,
             "numAwardedToUserHardcore": 0,
