@@ -1,13 +1,13 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T00:05:39.665Z"
+        "extractionTimestamp": "2026-12-19T04:47:12.801Z"
     },
     "profile": {
         "steamId": "76561198188939413",
         "displayName": "Yozuryu",
-        "avatar": "https://avatars.steamstatic.com/3f5e9daea59216d7fe13df4e031d3537580e5e21_full.jpg",
+        "avatar": "https://avatars.steamstatic.com/78bcd2ccd0e225fdbed486cab1eaf14bb85f386f_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/yozuryu/",
-        "status": 0,
+        "status": 1,
         "lastOnline": "2026-12-18T16:48:38.000Z",
         "countryCode": "ID"
     },
@@ -124,13 +124,13 @@
     },
     "mostRecentUnlock": {
         "appId": 4150720,
-        "gameName": "PUKEY GODDESS SHOT TRICK",
+        "gameName": "Drunken Goddess Reflux",
         "apiName": "TROPHY_16",
         "displayName": "Mammotreau",
         "description": "You're starting to want something more thrilling, aren't you?",
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/6fc252d8447051861b880938e0b385d44a54b274.jpg",
         "unlockedAt": "2026-12-18T14:50:44.000Z",
-        "globalPct": 80.4
+        "globalPct": 80.1
     },
     "perfectGames": [
         {
