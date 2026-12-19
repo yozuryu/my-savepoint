@@ -1,0 +1,191 @@
+{
+    "appId": 2838930,
+    "hasAchievements": true,
+    "total": 11,
+    "unlocked": 2,
+    "gameName": "PuzzMiX",
+    "achievements": [
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_0",
+            "unlocked": true,
+            "unlockedAt": "2026-12-18T14:28:15.000Z",
+            "displayName": "Lola MiX!",
+            "description": "Helped Lola evolve.",
+            "iconUrl": "631f0efe0286ebc83720f171ac24b472ae6aaa0e.jpg",
+            "iconGrayUrl": "67c5605a0d1f933dcbc9715b43a26276639e6d77.jpg",
+            "hidden": false,
+            "globalPct": 98.5
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_1",
+            "unlocked": true,
+            "unlockedAt": "2026-12-18T14:35:02.000Z",
+            "displayName": "Game Over",
+            "description": "Got a game over.",
+            "iconUrl": "7f64d3ed8a5d629f8b864e287a1cea50c5cfd6e4.jpg",
+            "iconGrayUrl": "d02a47d3da268cf8a942fb42e8c5adda03670af5.jpg",
+            "hidden": false,
+            "globalPct": 95.4
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_2",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "On Loop",
+            "description": "Played from start to finish without changing songs.",
+            "iconUrl": "47e6e7a3a1ad44f816444d0851e2a63ab66e44f0.jpg",
+            "iconGrayUrl": "e9312b48b0a1cb5b24a0fecf132d01bbf3d6f87d.jpg",
+            "hidden": false,
+            "globalPct": 63.2
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_3",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "New Song Obtained!",
+            "description": "Viewed the song list after unlocking three or more songs.",
+            "iconUrl": "f4c9d6aca8d514d3eaf24e0b06ecee674269e652.jpg",
+            "iconGrayUrl": "5032ae8d216141ebf66db0e947392d1bc060189e.jpg",
+            "hidden": false,
+            "globalPct": 81.9
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_4",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Song Collector",
+            "description": "Viewed the song list after unlocking five or more songs.",
+            "iconUrl": "52df82bc5dcfd77df6aff69295d48db9be402813.jpg",
+            "iconGrayUrl": "33959c857f9484c7e9f7590d9d84065c51962a88.jpg",
+            "hidden": false,
+            "globalPct": 64.6
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_5",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The Muse",
+            "description": "Viewed the song list after unlocking ten or more songs.",
+            "iconUrl": "9dc61556daf8e1eaff34a47b10f49c2030428849.jpg",
+            "iconGrayUrl": "b84d60eb8fe4aedd573af7f8665f2cc7ea61dedd.jpg",
+            "hidden": false,
+            "globalPct": 47.3
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_6",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The Muse of Hope",
+            "description": "Viewed the song list after unlocking every song.",
+            "iconUrl": "50bad37453f8b3308c0be50cebe64051ffafce21.jpg",
+            "iconGrayUrl": "10df359faf26ce0dda61319f0201fb8bd8177b1f.jpg",
+            "hidden": false,
+            "globalPct": 32.8
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_7",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "And You Are...?",
+            "description": "",
+            "iconUrl": "d4466dc6485212c112a3c83eec23f324fc12c12f.jpg",
+            "iconGrayUrl": "2e0070b9b1bbfd80819bbc1aaf4f52245804d832.jpg",
+            "hidden": true,
+            "globalPct": 73.7
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_8",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Mode Change!",
+            "description": "",
+            "iconUrl": "d52cab55b302a26b487ccebbb9e4836e02460331.jpg",
+            "iconGrayUrl": "ae3e71ed8fd02923d9e71e18455f6be7d44aaa06.jpg",
+            "hidden": true,
+            "globalPct": 4.6
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_9",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Heavy Listener",
+            "description": "Obtained a score over 3,000.",
+            "iconUrl": "85639f71498ba77bc8fd7539a6e8d8a1a9ebd6f3.jpg",
+            "iconGrayUrl": "63d3e23306113b462858cbc65639d32cdbb07114.jpg",
+            "hidden": false,
+            "globalPct": 58.2
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_10",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Lola Master",
+            "description": "Obtained a score over 3,600.",
+            "iconUrl": "c0b91d3562050ec28c1ddbb19b4e2ac3aebf192e.jpg",
+            "iconGrayUrl": "44436f96478584d00f1685c5911827dae93c30b5.jpg",
+            "hidden": false,
+            "globalPct": 12.2
+        }
+    ],
+    "playtimeForever": 7,
+    "lastPlayedTs": "2026-12-18T14:35:10.000Z",
+    "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2838930/0d077876239dff9b088ce770122d9adcfbaaf899.jpg",
+    "lastUnlockedAt": "2026-12-18T14:35:02.000Z",
+    "lastUnlockName": "Game Over",
+    "preview": [
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_1",
+            "displayName": "Game Over",
+            "unlocked": true,
+            "unlockedAt": "2026-12-18T14:35:02.000Z",
+            "iconUrl": "7f64d3ed8a5d629f8b864e287a1cea50c5cfd6e4.jpg",
+            "iconGrayUrl": "d02a47d3da268cf8a942fb42e8c5adda03670af5.jpg",
+            "globalPct": 95.4
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_0",
+            "displayName": "Lola MiX!",
+            "unlocked": true,
+            "unlockedAt": "2026-12-18T14:28:15.000Z",
+            "iconUrl": "631f0efe0286ebc83720f171ac24b472ae6aaa0e.jpg",
+            "iconGrayUrl": "67c5605a0d1f933dcbc9715b43a26276639e6d77.jpg",
+            "globalPct": 98.5
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_2",
+            "displayName": "On Loop",
+            "unlocked": false,
+            "unlockedAt": null,
+            "iconUrl": "47e6e7a3a1ad44f816444d0851e2a63ab66e44f0.jpg",
+            "iconGrayUrl": "e9312b48b0a1cb5b24a0fecf132d01bbf3d6f87d.jpg",
+            "globalPct": 63.2
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_3",
+            "displayName": "New Song Obtained!",
+            "unlocked": false,
+            "unlockedAt": null,
+            "iconUrl": "f4c9d6aca8d514d3eaf24e0b06ecee674269e652.jpg",
+            "iconGrayUrl": "5032ae8d216141ebf66db0e947392d1bc060189e.jpg",
+            "globalPct": 81.9
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_4",
+            "displayName": "Song Collector",
+            "unlocked": false,
+            "unlockedAt": null,
+            "iconUrl": "52df82bc5dcfd77df6aff69295d48db9be402813.jpg",
+            "iconGrayUrl": "33959c857f9484c7e9f7590d9d84065c51962a88.jpg",
+            "globalPct": 64.6
+        },
+        {
+            "apiName": "NEW_ACHIEVEMENT_1_5",
+            "displayName": "The Muse",
+            "unlocked": false,
+            "unlockedAt": null,
+            "iconUrl": "9dc61556daf8e1eaff34a47b10f49c2030428849.jpg",
+            "iconGrayUrl": "b84d60eb8fe4aedd573af7f8665f2cc7ea61dedd.jpg",
+            "globalPct": 47.3
+        }
+    ]
+}
