@@ -22,11 +22,13 @@ Built from `profile/steam/` and kept structurally parallel to it. When changing 
 - 100% label is **Completed** (not Perfect); Beaten is silver like everywhere else
 - Each achievement shows its gamerscore (`10G`) in the modal and Activity timeline
 - **Xbox 360 titles** (`partial: true`): the data only has unlocked achievements, so `withPlaceholders()` adds one "Locked achievement" row per missing achievement (lock icon, no gamerscore/rarity) in the modal and fills the card's 6-icon preview strip. Placeholders are created in the page, not stored in the data files
+- **Sheet extras** (`assets/sheet-extras.js`, root CLAUDE.md "Game sheet"): `SeriesRow` under the header and the list through `SheetList` (How it went with "Completed", unlocks instead of hours; Rarity; left easiest first, placeholders last with no %; unlocked newest first). No Sessions and no header more row: Xbox has no playtime. `rarityLabel` / `rarityBorderColor` in `utils/helpers.js` use the five tiers
 - Progress sorts (`utils/constants.js`): Completion, Gamerscore, Last Played
 
 ## Colors
 - Same section scheme as RA and Steam: **blue `#66c0f4`** for general sections (Most Recently Played, User Stats, Activity), links and filter chips; the tab bar's active icon and underline are Xbox green; **gold `#e5b143`** for achievement sections (Recent unlocks, Completions)
-- Overview on ≥1024px: User Stats and Completions in the right rail; Recent unlocks adds the `ovUnlocks` rows (gamerscore, icons through `xboxImg`) from chunk 1, as on RA
+- Overview: Year vs year (`YearVsYear p="xbox"`, no Hours row; root CLAUDE.md "Profile tabs") between User Stats and Completions, hidden while neither this year nor last has an unlock or a finish (the case since 2025: history ends in 2024)
+- Overview on ≥1024px: User Stats, Year vs year and Completions in the right rail; Recent unlocks adds the `ovUnlocks` rows (gamerscore, icons through `xboxImg`) from chunk 1, as on RA
 - Heatmap: same blue ramp as Steam, gold peak
 - Xbox green `#52b043` (`XBOX_GREEN`) only marks Xbox: avatar border here; elsewhere the hub card, activity feed border, Activity-page Xbox filter, changelog section
 - Status colors: completed gold, beaten silver `#b8c4ce`, in progress blue

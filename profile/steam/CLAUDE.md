@@ -14,7 +14,7 @@
 Five tabs: **Overview** (User, the default) · **Recent** (Clock) · **Progress** (BarChart2) · **Series** (Layers, only with a series of 3+ owned games) · **Activity** (Activity), in the shared `TabBar` (`assets/tabs.js`)
 
 - Tab state persists in URL: `?tab=progress`
-- Overview holds what used to sit above the tabs: Last Played (`GameListRow` with the game's latest unlock as its `extra` line), Recent unlocks (plus the `ovUnlocks` rows with rarity % on wide screens), User Stats as `StatTiles` (header numbers left out), Completions; on ≥1024px stats and Completions sit in the right rail. `games/index.json` loads on every tab, Overview included; sticky bar and swipe as on RA
+- Overview holds what used to sit above the tabs: Last Played (`GameListRow` with the game's latest unlock as its `extra` line), Recent unlocks (plus the `ovUnlocks` rows with rarity % on wide screens), User Stats as `StatTiles` (header numbers left out), Year vs year (`YearVsYear p="steam"`, Finished from `completionItems`, waits for `beatenLoaded`; root CLAUDE.md "Profile tabs"), Completions; on ≥1024px stats, Year vs year and Completions sit in the right rail. `games/index.json` loads on every tab, Overview included; sticky bar and swipe as on RA
 - Recent: a search over every game in `games/index.json`, newest played first (up to 50); empty = Steam's recently played list. Searches ignore accents and case (`fold()`)
 
 ## Completion Progress Filters
@@ -38,6 +38,7 @@ Recent Games and Completion Progress render `GameListRow` (full store banner, ti
 - Fallback: opens modal with index data (no achievements) if fetch fails
 - Do not change the modal game banner (`w-32 h-16` image) — previous attempts to resize it were rejected
 - The modal shell is the shared sheet (`assets/sheet.js` `useSheet`, `.sheet-*` in `assets/ui.css`): bottom sheet below `md` (drag the header down to close), centred dialog from `md`. Header art: `library_hero.jpg`, falling back to `header.jpg` (`useArtSrc`)
+- **Sheet extras** (`assets/sheet-extras.js`, root CLAUDE.md "Game sheet"): `SheetHead` gets `moreStats()` (sessions, avg, per unlock; no idle: the header shows Last played), `SeriesRow` sits under it, and the list is `SheetList` (How it went with "Perfect" and lifetime `playtimeForever`, Rarity, Sessions, left easiest first, unlocked newest first). Unlocked rows have a tier-coloured border (silver on the win condition) and `tier · pct%` label; left rows get `TierPct`; locked rows are no longer dimmed. `rarityLabel` / `rarityBorderColor` in `utils/helpers.js` use the five tiers (Common `#546270`)
 - Profile header: the most recently played game's hero art blurred behind it (`HeaderArt`)
 
 ## Series
