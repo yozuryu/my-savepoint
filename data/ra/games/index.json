@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T14:45:59.826Z"
+        "extractionTimestamp": "2026-12-19T15:15:59.492Z"
     },
     "games": {
         "449": {
@@ -3373,8 +3373,8 @@
             "consoleId": 6,
             "consoleName": "Game Boy Color",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 1230,
-            "numDistinctPlayersHardcore": 1230,
+            "numDistinctPlayersCasual": 1231,
+            "numDistinctPlayersHardcore": 1231,
             "numAchievements": 31,
             "numAwardedToUser": 2,
             "numAwardedToUserHardcore": 2,
