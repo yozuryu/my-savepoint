@@ -80,7 +80,7 @@
             "iconUrl": "8289deab066f28263e8f73ba929fd68958b040a2.jpg",
             "iconGrayUrl": "ddd944bafb49b5f7f13dd8333a4e5add32828825.jpg",
             "hidden": true,
-            "globalPct": 49.3
+            "globalPct": 49.2
         },
         {
             "apiName": "1007",
@@ -91,7 +91,7 @@
             "iconUrl": "8289deab066f28263e8f73ba929fd68958b040a2.jpg",
             "iconGrayUrl": "ddd944bafb49b5f7f13dd8333a4e5add32828825.jpg",
             "hidden": true,
-            "globalPct": 45.8
+            "globalPct": 45.7
         },
         {
             "apiName": "1008",
@@ -245,7 +245,7 @@
             "iconUrl": "88de4b4b7ca527e78adb007284ccfaeb3a2636e6.jpg",
             "iconGrayUrl": "d6be0dba1be29adbee96e23e5fe56bbb7c463e74.jpg",
             "hidden": false,
-            "globalPct": 50.7
+            "globalPct": 50.6
         },
         {
             "apiName": "1024",
@@ -267,7 +267,7 @@
             "iconUrl": "14812e539d7e53e2a79ec2130a42d49170cae062.jpg",
             "iconGrayUrl": "5c7b250cfbb2f2649c15ab2c476330d58b8770d3.jpg",
             "hidden": false,
-            "globalPct": 30.7
+            "globalPct": 30.6
         },
         {
             "apiName": "1026",
@@ -553,7 +553,7 @@
             "iconUrl": "866367e495efc7f68df178655c13c4e046c538d6.jpg",
             "iconGrayUrl": "3b52dad42b633b3249e5218354debb8f6d63a667.jpg",
             "hidden": true,
-            "globalPct": 3
+            "globalPct": 2.9
         },
         {
             "apiName": "2002",
@@ -575,7 +575,7 @@
             "iconUrl": "eaf8375bf78017a1034bbc2fadf23cc750d238ba.jpg",
             "iconGrayUrl": "6a47671dc125252f283a666ceadec41aa6060aec.jpg",
             "hidden": true,
-            "globalPct": 19.7
+            "globalPct": 19.6
         },
         {
             "apiName": "2001",

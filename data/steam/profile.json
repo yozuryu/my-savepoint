@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T13:16:56.943Z"
+        "extractionTimestamp": "2026-12-19T13:46:55.425Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,11 +13,11 @@
     },
     "stats": {
         "totalGames": 1303,
-        "totalPlaytimeMin": 354807,
-        "totalPlaytimeHrs": 5913,
+        "totalPlaytimeMin": 354837,
+        "totalPlaytimeHrs": 5914,
         "gamesWithPlaytime": 828,
         "totalAchievements": 10497,
-        "unlockedAchievements": 2948,
+        "unlockedAchievements": 2949,
         "gamesWithAchievements": 178,
         "perfectCount": 18,
         "completionPct": 28,
@@ -27,12 +27,12 @@
         {
             "appId": 4150720,
             "name": "Drunken Goddess Reflux",
-            "playtime2Weeks": 81,
-            "playtimeForever": 81,
+            "playtime2Weeks": 111,
+            "playtimeForever": 111,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
             "storeUrl": "https://store.steampowered.com/app/4150720",
-            "lastPlayedTs": "2026-12-19T13:04:07.000Z",
-            "achUnlocked": 14,
+            "lastPlayedTs": "2026-12-19T13:34:07.000Z",
+            "achUnlocked": 15,
             "achTotal": 35
         },
         {
@@ -127,21 +127,21 @@
     "mostRecentGame": {
         "appId": 4150720,
         "name": "Drunken Goddess Reflux",
-        "playtime2Weeks": 81,
-        "playtimeForever": 81,
+        "playtime2Weeks": 111,
+        "playtimeForever": 111,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
         "storeUrl": "https://store.steampowered.com/app/4150720",
-        "lastPlayedTs": "2026-12-19T13:04:07.000Z"
+        "lastPlayedTs": "2026-12-19T13:34:07.000Z"
     },
     "mostRecentUnlock": {
         "appId": 4150720,
         "gameName": "Drunken Goddess Reflux",
-        "apiName": "TROPHY_30",
-        "displayName": "Golden Key",
-        "description": "",
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/36c7b2dfbd848dcf977f87be5c4ae8ff751cdafa.jpg",
-        "unlockedAt": "2026-12-19T13:12:26.000Z",
-        "globalPct": 66.4
+        "apiName": "TROPHY_33",
+        "displayName": "COCYTUS",
+        "description": "Puke it all out.",
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/97e7b7b448597fbe288419cefeb42a5f24b914b3.jpg",
+        "unlockedAt": "2026-12-19T13:20:11.000Z",
+        "globalPct": 72.1
     },
     "perfectGames": [
         {
