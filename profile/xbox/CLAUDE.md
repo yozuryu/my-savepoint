@@ -24,6 +24,7 @@ Built from `profile/steam/` and kept structurally parallel to it. When changing 
 - **Xbox 360 titles** (`partial: true`): the data only has unlocked achievements, so `withPlaceholders()` adds one "Locked achievement" row per missing achievement (lock icon, no gamerscore/rarity) in the modal and fills the card's 6-icon preview strip. Placeholders are created in the page, not stored in the data files
 - **Sheet extras** (`assets/sheet-extras.js`, root CLAUDE.md "Game sheet"): `SeriesRow` under the header and the list through `SheetList` (How it went with "Completed", unlocks instead of hours; Rarity; left easiest first, placeholders last with no %; unlocked newest first). No Sessions and no header more row: Xbox has no playtime. `rarityLabel` / `rarityBorderColor` in `utils/helpers.js` use the five tiers
 - Progress sorts (`utils/constants.js`): Completion, Gamerscore, Last Played
+- Progress comes in batches of 40 like Steam's (`assets/batch.js`); with fewer games than that there's no meter
 
 ## Colors
 - Same section scheme as RA and Steam: **blue `#66c0f4`** for general sections (Most Recently Played, User Stats, Activity), links and filter chips; the tab bar's active icon and underline are Xbox green; **gold `#e5b143`** for achievement sections (Recent unlocks, Completions)

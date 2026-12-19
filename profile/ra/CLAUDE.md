@@ -26,6 +26,7 @@ Six tabs: **Overview** (User, the default) · **Recent** (Clock) · **Progress**
 - Sort buttons only appear in the All view; the other views have a fixed order and show a one-line rule instead
 - Mobile: views are a full-width 4-column segmented control; sort is a native `<select>` (chips on desktop)
 - All-view sorts: Overall % or Progression % (progression + win-condition achievements)
+- **Batches:** 40 games (`PROG_BATCH`), then more as you scroll with the meter (`assets/batch.js`); back to the first batch when the sort, view, Mastered toggle, search or list / tiles change. `GameListRow` / `GameTile` take `cls` for the fade of later batches. Recent isn't batched (15, or 50 on a search)
 - `raDateMs()` parses RA's `YYYY-MM-DD HH:MM:SS` (UTC) dates — Safari/iOS can't parse that format with `new Date()` directly
 
 ## Game list: list / tiles
@@ -51,6 +52,7 @@ Recent Games and Completion Progress render `GameListRow` (icon, title, console,
 - A list in the profile game-row style (`.wlist` / `.wrow` in `assets/ui.css`), two columns on desktop: icon, title + subset / tilde tags, console · points, and the status once on the right (in progress: count + bar; Mastered tag; not started: trophy + achievement count; no achievements: dimmed). Status colour on the left edge
 - **Subsets stack under their base game** (`stackSubsets()`): same title and console; a combined base "A | B" counts as each of its names. A stacked game is one card (`.wstack`): the name · console on one line (`.whead`), then one row per set (`SetRow`): "Base set" first, then each subset (gold name, wraps to two lines), each with its own icon, points, status and edge colour. A subset whose base isn't listed stays a normal row
 - Grouping (Group dropdown): none · console (rows drop the repeated console) · status · series · subsets (With subsets open / Without subsets closed; counts are games, not sets)
+- **Batches** (no grouping only): 40 cards (`WATCH_BATCH`) then more as you scroll (`useBatch` / `BatchMeter`, `assets/batch.js`, root CLAUDE.md Data flow), the stacked entries sliced, the meter counting games (each set of a stack); back to the first batch on a search, status or grouping change. The page was 61,234px at 450px (977 games), 3,467px now
 - The row builders (`gameRow`, `setRow`, `stackCard`, `rows`) are **render functions, not components**: they're defined inside App's render, and as components React would remount all rows on every re-render (e.g. on scroll), replaying their fade. Don't turn them back into `<Components />` without moving them to module level
 
 ## User Stats (mobile)

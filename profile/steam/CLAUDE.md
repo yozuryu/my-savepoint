@@ -23,6 +23,7 @@ Five tabs: **Overview** (User, the default) · **Recent** (Clock) · **Progress*
 - Sort buttons only appear in the All view; the other views have a fixed order and show a one-line rule instead
 - Mobile: views are a full-width 4-column segmented control; sort is a native `<select>` (chips on desktop)
 - All-view sorts: `PROGRESS_SORTS` in `utils/constants.js` (Completion, Hours, Last Played)
+- **Batches:** 40 games, then more as you scroll with the meter (`assets/batch.js`, same as RA and Xbox); back to the first batch on any filter, sort, search or view change. All was 159 games, 11,556px at 450px; 3,283px now
 
 - All tabs use `#66c0f4` (blue) — no gold accent tabs on Steam
 
