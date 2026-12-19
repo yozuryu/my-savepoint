@@ -4,8 +4,8 @@
     "consoleId": 12,
     "consoleName": "PlayStation",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 1417,
-    "numDistinctPlayersHardcore": 1417,
+    "numDistinctPlayersCasual": 1418,
+    "numDistinctPlayersHardcore": 1418,
     "numAchievements": 179,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -290,7 +290,7 @@
             "trueRatio": 8,
             "type": "progression",
             "badgeName": "464798",
-            "numAwarded": 599,
+            "numAwarded": 600,
             "numAwardedHardcore": 342,
             "displayOrder": 5
         },
@@ -302,7 +302,7 @@
             "trueRatio": 8,
             "type": "progression",
             "badgeName": "464799",
-            "numAwarded": 580,
+            "numAwarded": 581,
             "numAwardedHardcore": 330,
             "displayOrder": 6
         },
@@ -818,7 +818,7 @@
             "trueRatio": 9,
             "type": null,
             "badgeName": "464842",
-            "numAwarded": 509,
+            "numAwarded": 510,
             "numAwardedHardcore": 294,
             "displayOrder": 907
         },

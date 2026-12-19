@@ -146,7 +146,7 @@
             "iconUrl": "c4a8836d775ff9e075559f3f98ccb10f18b619f4.jpg",
             "iconGrayUrl": "f2ad3448156be0842b46a38b1ebb8f63d98e77f2.jpg",
             "hidden": false,
-            "globalPct": 25.5
+            "globalPct": 25.4
         },
         {
             "apiName": "COMPLETE_STORYEVENT14",
@@ -399,7 +399,7 @@
             "iconUrl": "890be2b2aa3afe8cb17833694aaac8fb7df9816d.jpg",
             "iconGrayUrl": "0cc35301f508550de48ee9f5217ac2c20d4a013e.jpg",
             "hidden": false,
-            "globalPct": 43.7
+            "globalPct": 43.6
         },
         {
             "apiName": "ALL_LEGO_STORE_BUILDS",
@@ -574,7 +574,7 @@
             "unlockedAt": "2026-10-10T09:26:29.000Z",
             "iconUrl": "c4a8836d775ff9e075559f3f98ccb10f18b619f4.jpg",
             "iconGrayUrl": "f2ad3448156be0842b46a38b1ebb8f63d98e77f2.jpg",
-            "globalPct": 25.5
+            "globalPct": 25.4
         },
         {
             "apiName": "COMPLETE_STORYEVENT12",
