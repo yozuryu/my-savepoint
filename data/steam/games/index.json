@@ -14846,8 +14846,8 @@
             "total": 56,
             "unlocked": 7,
             "gameName": "Tales of Zestiria",
-            "playtimeForever": 1736,
-            "lastPlayedTs": "2026-12-19T04:33:20.000Z",
+            "playtimeForever": 1758,
+            "lastPlayedTs": "2026-12-19T04:55:11.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/351970/898f35ca5e8c803df592779a723cc741d32814c9.jpg",
             "lastUnlockedAt": "2015-11-08T05:46:57.000Z",
             "lastUnlockName": "Checking Inn",
@@ -14886,7 +14886,7 @@
                     "unlockedAt": "2015-10-25T04:41:50.000Z",
                     "iconUrl": "dc83a0d11a50e25bd1772b7bff9e6e7ded7bc007.jpg",
                     "iconGrayUrl": "2f783c7e4310fbf1bb920c43678c6d0c3273438d.jpg",
-                    "globalPct": 49.5
+                    "globalPct": 49.6
                 },
                 {
                     "apiName": "TROPHY_ID_001",
@@ -39914,7 +39914,7 @@
                     "unlockedAt": "2026-12-12T02:03:11.000Z",
                     "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 39.5
+                    "globalPct": 39.6
                 },
                 {
                     "apiName": "ACH_TERRA_059",
@@ -39923,7 +39923,7 @@
                     "unlockedAt": "2026-04-26T13:03:01.000Z",
                     "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 56
+                    "globalPct": 56.1
                 },
                 {
                     "apiName": "ACH_TERRA_012",
@@ -39932,7 +39932,7 @@
                     "unlockedAt": "2026-03-10T13:57:16.000Z",
                     "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 49.8
+                    "globalPct": 49.9
                 },
                 {
                     "apiName": "ACH_TERRA_013",
@@ -39941,7 +39941,7 @@
                     "unlockedAt": "2026-03-08T06:09:45.000Z",
                     "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 47.4
+                    "globalPct": 47.5
                 },
                 {
                     "apiName": "ACH_TERRA_058",
@@ -39950,7 +39950,7 @@
                     "unlockedAt": "2026-02-27T12:21:06.000Z",
                     "iconUrl": "83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 85.8
+                    "globalPct": 85.9
                 },
                 {
                     "apiName": "ACH_TERRA_041",
@@ -39959,7 +39959,7 @@
                     "unlockedAt": "2026-02-27T12:21:04.000Z",
                     "iconUrl": "3d152ea3cdf431cc0783f02cab3b88ce333e988a.jpg",
                     "iconGrayUrl": "2cde4d41f0138dd6ffc10818911e81e9b40131ab.jpg",
-                    "globalPct": 61.7
+                    "globalPct": 61.9
                 }
             ]
         },
@@ -40340,7 +40340,7 @@
                     "unlockedAt": null,
                     "iconUrl": "47e6e7a3a1ad44f816444d0851e2a63ab66e44f0.jpg",
                     "iconGrayUrl": "e9312b48b0a1cb5b24a0fecf132d01bbf3d6f87d.jpg",
-                    "globalPct": 63.3
+                    "globalPct": 63.2
                 },
                 {
                     "apiName": "NEW_ACHIEVEMENT_1_3",
@@ -40392,7 +40392,7 @@
                     "unlockedAt": "2026-12-18T10:17:28.000Z",
                     "iconUrl": "02285b1970ee67fc8e26dc0b5f048f1ce4578e7d.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 84.3
+                    "globalPct": 84.4
                 },
                 {
                     "apiName": "A09_BurntCreature",
@@ -40401,7 +40401,7 @@
                     "unlockedAt": "2026-12-18T09:53:24.000Z",
                     "iconUrl": "5ad1884e2ecbeaf019e4eade2cf34ef62106a922.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 48.2
+                    "globalPct": 48.3
                 },
                 {
                     "apiName": "A06_FlyingBoat",
@@ -40419,7 +40419,7 @@
                     "unlockedAt": "2026-12-18T09:36:12.000Z",
                     "iconUrl": "dac3b88201a5d24704692af43b62f29a4a639843.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 81
+                    "globalPct": 81.1
                 },
                 {
                     "apiName": "A01_FirstCreature",
@@ -40437,7 +40437,7 @@
                     "unlockedAt": "2026-12-18T09:19:38.000Z",
                     "iconUrl": "b6595a889f04c3b8c639cf9ebe54d2841ecc822e.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 83
+                    "globalPct": 83.1
                 }
             ]
         },
@@ -40462,7 +40462,7 @@
                     "unlockedAt": "2026-12-18T14:50:44.000Z",
                     "iconUrl": "6fc252d8447051861b880938e0b385d44a54b274.jpg",
                     "iconGrayUrl": "8c0af8adf336eaa09aeb2bb74dfa2e8c3f850c57.jpg",
-                    "globalPct": 80.1
+                    "globalPct": 80
                 },
                 {
                     "apiName": "TROPHY_22",
@@ -40480,7 +40480,7 @@
                     "unlockedAt": "2026-12-18T07:54:08.000Z",
                     "iconUrl": "e398ad2229890d5e45f5424451ab56ff55114081.jpg",
                     "iconGrayUrl": "fe96ca094bb37c7ecf9bed27be9d5a6f00f1ec35.jpg",
-                    "globalPct": 78.2
+                    "globalPct": 78.1
                 },
                 {
                     "apiName": "TROPHY_05",
@@ -40489,7 +40489,7 @@
                     "unlockedAt": "2026-12-13T06:06:38.000Z",
                     "iconUrl": "fa7caae7c9f4611b9186f45caf8bcdcf2ea9b17c.jpg",
                     "iconGrayUrl": "152082c369eb61d6d418902f21d6b91f2e41b423.jpg",
-                    "globalPct": 80.1
+                    "globalPct": 80
                 },
                 {
                     "apiName": "TROPHY_20",
@@ -40507,7 +40507,7 @@
                     "unlockedAt": "2026-12-13T05:57:33.000Z",
                     "iconUrl": "672a2d6087d1964ef6795ec4d0c01f240bd4550c.jpg",
                     "iconGrayUrl": "54585942a2d670cd54778a5b555b508af377e40b.jpg",
-                    "globalPct": 75.7
+                    "globalPct": 75.6
                 }
             ]
         }

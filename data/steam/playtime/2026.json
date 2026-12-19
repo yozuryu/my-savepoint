@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "generatedAt": "2026-12-18T15:17:22Z",
+        "generatedAt": "2026-12-19T05:17:18Z",
         "year": 2026
     },
     "games": {
@@ -15,6 +15,10 @@
         "282900": {
             "name": "Hyperdimension Neptunia Re;Birth1",
             "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/282900/0cd228210df4f44ef8e77f62b18d1a9af81a72d4.jpg"
+        },
+        "351970": {
+            "name": "Tales of Zestiria",
+            "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/351970/898f35ca5e8c803df592779a723cc741d32814c9.jpg"
         },
         "539330": {
             "name": "Light Fairytale Episode 1",
@@ -989,6 +993,12 @@
             "end": "2026-12-18T15:08:31Z",
             "gameId": 4150720,
             "minutes": 30
+        },
+        {
+            "start": "2026-12-19T04:33:11Z",
+            "end": "2026-12-19T04:55:11Z",
+            "gameId": 351970,
+            "minutes": 22
         }
     ]
 }

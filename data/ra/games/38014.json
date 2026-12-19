@@ -126,8 +126,8 @@
             "trueRatio": 6,
             "type": "progression",
             "badgeName": "662990",
-            "numAwarded": 475,
-            "numAwardedHardcore": 397,
+            "numAwarded": 476,
+            "numAwardedHardcore": 398,
             "displayOrder": 0
         },
         "584521": {
@@ -210,8 +210,8 @@
             "trueRatio": 10,
             "type": "progression",
             "badgeName": "662997",
-            "numAwarded": 347,
-            "numAwardedHardcore": 296,
+            "numAwarded": 348,
+            "numAwardedHardcore": 297,
             "displayOrder": 0
         },
         "584528": {
@@ -270,8 +270,8 @@
             "trueRatio": 11,
             "type": "progression",
             "badgeName": "663002",
-            "numAwarded": 318,
-            "numAwardedHardcore": 271,
+            "numAwarded": 319,
+            "numAwardedHardcore": 272,
             "displayOrder": 0
         },
         "584533": {
@@ -378,8 +378,8 @@
             "trueRatio": 11,
             "type": "progression",
             "badgeName": "663011",
-            "numAwarded": 305,
-            "numAwardedHardcore": 265,
+            "numAwarded": 306,
+            "numAwardedHardcore": 266,
             "displayOrder": 0
         },
         "584542": {
@@ -390,8 +390,8 @@
             "trueRatio": 23,
             "type": "win_condition",
             "badgeName": "663012",
-            "numAwarded": 292,
-            "numAwardedHardcore": 254,
+            "numAwarded": 293,
+            "numAwardedHardcore": 255,
             "displayOrder": 0
         }
     }

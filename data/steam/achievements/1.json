@@ -8,7 +8,7 @@
             "description": "You're starting to want something more thrilling, aren't you?",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/6fc252d8447051861b880938e0b385d44a54b274.jpg",
             "unlockedAt": "2026-12-18T14:50:44.000Z",
-            "globalPct": 80.1
+            "globalPct": 80
         },
         {
             "appId": 2838930,
@@ -38,7 +38,7 @@
             "description": "Get a kill with no kill score multiplier",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/02285b1970ee67fc8e26dc0b5f048f1ce4578e7d.jpg",
             "unlockedAt": "2026-12-18T10:17:28.000Z",
-            "globalPct": 84.3
+            "globalPct": 84.4
         },
         {
             "appId": 4001890,
@@ -48,7 +48,7 @@
             "description": "Eat a burnt creature",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/5ad1884e2ecbeaf019e4eade2cf34ef62106a922.jpg",
             "unlockedAt": "2026-12-18T09:53:24.000Z",
-            "globalPct": 48.2
+            "globalPct": 48.3
         },
         {
             "appId": 4001890,
@@ -68,7 +68,7 @@
             "description": "Catch dinner for the lady in the forest",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/dac3b88201a5d24704692af43b62f29a4a639843.jpg",
             "unlockedAt": "2026-12-18T09:36:12.000Z",
-            "globalPct": 81
+            "globalPct": 81.1
         },
         {
             "appId": 4001890,
@@ -88,7 +88,7 @@
             "description": "Get picked up by a seagull",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/b6595a889f04c3b8c639cf9ebe54d2841ecc822e.jpg",
             "unlockedAt": "2026-12-18T09:19:38.000Z",
-            "globalPct": 83
+            "globalPct": 83.1
         },
         {
             "appId": 4001890,
@@ -98,7 +98,7 @@
             "description": "Upgrade the engine on the boat",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/f4237c00b430233fd4cdbca4350dc37a07fc82ba.jpg",
             "unlockedAt": "2026-12-18T09:14:08.000Z",
-            "globalPct": 85.2
+            "globalPct": 85.3
         },
         {
             "appId": 4001890,
@@ -108,7 +108,7 @@
             "description": "Start the grill",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/1522c6c670294903e081b891472540313e050587.jpg",
             "unlockedAt": "2026-12-18T09:14:08.000Z",
-            "globalPct": 79.2
+            "globalPct": 79.4
         },
         {
             "appId": 4001890,
@@ -118,7 +118,7 @@
             "description": "Buy the best engine for the boat",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4001890/669f3fd0b5a8952445dc00cfe0d423ab8cd9ab60.jpg",
             "unlockedAt": "2026-12-18T09:14:08.000Z",
-            "globalPct": 64.4
+            "globalPct": 64.6
         },
         {
             "appId": 4150720,
@@ -138,7 +138,7 @@
             "description": "You can leave aaall of it to me, okay?",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/e398ad2229890d5e45f5424451ab56ff55114081.jpg",
             "unlockedAt": "2026-12-18T07:54:08.000Z",
-            "globalPct": 78.2
+            "globalPct": 78.1
         },
         {
             "appId": 1658290,
@@ -358,7 +358,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/fa7caae7c9f4611b9186f45caf8bcdcf2ea9b17c.jpg",
             "unlockedAt": "2026-12-13T06:06:38.000Z",
-            "globalPct": 80.1
+            "globalPct": 80
         },
         {
             "appId": 4150720,
@@ -378,7 +378,7 @@
             "description": "Now your body just can't settle for normal anymore, huh?",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/672a2d6087d1964ef6795ec4d0c01f240bd4550c.jpg",
             "unlockedAt": "2026-12-13T05:57:33.000Z",
-            "globalPct": 75.7
+            "globalPct": 75.6
         },
         {
             "appId": 2515020,
@@ -398,7 +398,7 @@
             "description": "Obtain all rewards granted by race count",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2486820/83dc4d3559c34a919e1ca834f626f6d1ff6507eb.jpg",
             "unlockedAt": "2026-12-12T02:03:11.000Z",
-            "globalPct": 39.5
+            "globalPct": 39.6
         },
         {
             "appId": 4150720,
@@ -408,7 +408,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/8ed6c2108c44cd8e572219b28921da167c6c4324.jpg",
             "unlockedAt": "2026-12-11T16:21:48.000Z",
-            "globalPct": 87.8
+            "globalPct": 87.7
         },
         {
             "appId": 4150720,
@@ -428,7 +428,7 @@
             "description": "Heaven or Hell, it's all up to you, Darling.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/0adb8bbd6c033cef96326da2733d7b37e9e8edc2.jpg",
             "unlockedAt": "2026-12-11T16:08:42.000Z",
-            "globalPct": 81.9
+            "globalPct": 81.8
         },
         {
             "appId": 4150720,
@@ -448,7 +448,7 @@
             "description": "Bleeeurgh...",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/ce7bf23e0b11f7dbf5aaab25c8c91f73c9ee2275.jpg",
             "unlockedAt": "2026-12-11T16:04:41.000Z",
-            "globalPct": 97.9
+            "globalPct": 97.8
         },
         {
             "appId": 4150720,
@@ -458,7 +458,7 @@
             "description": "I'll allow any kind of play.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/8ff89469008456e2e264af16515cf47dca4afe4c.jpg",
             "unlockedAt": "2026-12-11T16:04:22.000Z",
-            "globalPct": 97.4
+            "globalPct": 97.3
         },
         {
             "appId": 4150720,
@@ -468,7 +468,7 @@
             "description": "I took your first time, Darling.",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/29de09d6e677ee6bea9629688549e37fac774c73.jpg",
             "unlockedAt": "2026-12-11T16:01:41.000Z",
-            "globalPct": 97.5
+            "globalPct": 97.3
         },
         {
             "appId": 1658290,
@@ -488,7 +488,7 @@
             "description": "",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/1658290/82aceddc115f0d7e46fb83235e4552a333cb7cba.jpg",
             "unlockedAt": "2026-12-06T12:29:38.000Z",
-            "globalPct": 32.4
+            "globalPct": 32.5
         },
         {
             "appId": 1658290,
