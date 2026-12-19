@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T00:01:38.792Z"
+        "extractionTimestamp": "2026-12-19T00:21:18.112Z"
     },
     "games": {
         "449": {
@@ -1242,8 +1242,8 @@
             "consoleId": 5,
             "consoleName": "Game Boy Advance",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 2179,
-            "numDistinctPlayersHardcore": 2179,
+            "numDistinctPlayersCasual": 2178,
+            "numDistinctPlayersHardcore": 2178,
             "numAchievements": 63,
             "numAwardedToUser": 4,
             "numAwardedToUserHardcore": 4,
@@ -2936,8 +2936,8 @@
             "consoleId": 11,
             "consoleName": "Master System",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 422,
-            "numDistinctPlayersHardcore": 422,
+            "numDistinctPlayersCasual": 421,
+            "numDistinctPlayersHardcore": 421,
             "numAchievements": 11,
             "numAwardedToUser": 0,
             "numAwardedToUserHardcore": 0,
@@ -3373,8 +3373,8 @@
             "consoleId": 6,
             "consoleName": "Game Boy Color",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 1221,
-            "numDistinctPlayersHardcore": 1221,
+            "numDistinctPlayersCasual": 1222,
+            "numDistinctPlayersHardcore": 1222,
             "numAchievements": 31,
             "numAwardedToUser": 2,
             "numAwardedToUserHardcore": 2,

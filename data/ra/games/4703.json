@@ -4,8 +4,8 @@
     "consoleId": 5,
     "consoleName": "Game Boy Advance",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 2179,
-    "numDistinctPlayersHardcore": 2179,
+    "numDistinctPlayersCasual": 2178,
+    "numDistinctPlayersHardcore": 2178,
     "numAchievements": 63,
     "numAwardedToUser": 4,
     "numAwardedToUserHardcore": 4,
@@ -54,8 +54,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "392817",
-            "numAwarded": 477,
-            "numAwardedHardcore": 405,
+            "numAwarded": 476,
+            "numAwardedHardcore": 404,
             "displayOrder": 3,
             "dateEarned": "2025-06-02 16:00:16",
             "dateEarnedHardcore": "2025-06-02 16:00:16"
@@ -82,8 +82,8 @@
             "trueRatio": 10,
             "type": "progression",
             "badgeName": "392819",
-            "numAwarded": 1710,
-            "numAwardedHardcore": 979,
+            "numAwarded": 1709,
+            "numAwardedHardcore": 978,
             "displayOrder": 5
         },
         "69129": {
@@ -94,8 +94,8 @@
             "trueRatio": 13,
             "type": null,
             "badgeName": "392820",
-            "numAwarded": 1118,
-            "numAwardedHardcore": 661,
+            "numAwarded": 1117,
+            "numAwardedHardcore": 660,
             "displayOrder": 9
         },
         "69130": {
@@ -106,8 +106,8 @@
             "trueRatio": 16,
             "type": "progression",
             "badgeName": "392821",
-            "numAwarded": 746,
-            "numAwardedHardcore": 469,
+            "numAwarded": 745,
+            "numAwardedHardcore": 468,
             "displayOrder": 13
         },
         "69131": {
@@ -118,8 +118,8 @@
             "trueRatio": 21,
             "type": "progression",
             "badgeName": "392822",
-            "numAwarded": 504,
-            "numAwardedHardcore": 322,
+            "numAwarded": 503,
+            "numAwardedHardcore": 321,
             "displayOrder": 17
         },
         "69132": {
@@ -130,8 +130,8 @@
             "trueRatio": 22,
             "type": "progression",
             "badgeName": "392823",
-            "numAwarded": 431,
-            "numAwardedHardcore": 287,
+            "numAwarded": 430,
+            "numAwardedHardcore": 286,
             "displayOrder": 21
         },
         "69133": {
@@ -142,8 +142,8 @@
             "trueRatio": 24,
             "type": "progression",
             "badgeName": "392824",
-            "numAwarded": 380,
-            "numAwardedHardcore": 257,
+            "numAwarded": 379,
+            "numAwardedHardcore": 256,
             "displayOrder": 25
         },
         "69134": {
@@ -154,8 +154,8 @@
             "trueRatio": 27,
             "type": "progression",
             "badgeName": "392825",
-            "numAwarded": 332,
-            "numAwardedHardcore": 230,
+            "numAwarded": 331,
+            "numAwardedHardcore": 229,
             "displayOrder": 29
         },
         "69135": {
@@ -166,8 +166,8 @@
             "trueRatio": 14,
             "type": "win_condition",
             "badgeName": "392826",
-            "numAwarded": 312,
-            "numAwardedHardcore": 218,
+            "numAwarded": 311,
+            "numAwardedHardcore": 217,
             "displayOrder": 33
         },
         "69136": {
@@ -178,8 +178,8 @@
             "trueRatio": 85,
             "type": null,
             "badgeName": "392827",
-            "numAwarded": 211,
-            "numAwardedHardcore": 172,
+            "numAwarded": 210,
+            "numAwardedHardcore": 171,
             "displayOrder": 50
         },
         "69137": {
@@ -286,8 +286,8 @@
             "trueRatio": 22,
             "type": null,
             "badgeName": "368954",
-            "numAwarded": 465,
-            "numAwardedHardcore": 292,
+            "numAwarded": 464,
+            "numAwardedHardcore": 291,
             "displayOrder": 5
         },
         "329222": {
@@ -298,8 +298,8 @@
             "trueRatio": 7,
             "type": null,
             "badgeName": "368955",
-            "numAwarded": 924,
-            "numAwardedHardcore": 553,
+            "numAwarded": 923,
+            "numAwardedHardcore": 552,
             "displayOrder": 6
         },
         "330930": {
@@ -310,8 +310,8 @@
             "trueRatio": 7,
             "type": null,
             "badgeName": "373519",
-            "numAwarded": 885,
-            "numAwardedHardcore": 517,
+            "numAwarded": 884,
+            "numAwardedHardcore": 516,
             "displayOrder": 7
         },
         "330942": {
@@ -322,8 +322,8 @@
             "trueRatio": 18,
             "type": null,
             "badgeName": "373572",
-            "numAwarded": 621,
-            "numAwardedHardcore": 388,
+            "numAwarded": 620,
+            "numAwardedHardcore": 387,
             "displayOrder": 10
         },
         "330943": {
@@ -430,8 +430,8 @@
             "trueRatio": 38,
             "type": null,
             "badgeName": "388908",
-            "numAwarded": 247,
-            "numAwardedHardcore": 150,
+            "numAwarded": 246,
+            "numAwardedHardcore": 149,
             "displayOrder": 100
         },
         "344637": {
@@ -454,8 +454,8 @@
             "trueRatio": 37,
             "type": null,
             "badgeName": "389472",
-            "numAwarded": 234,
-            "numAwardedHardcore": 155,
+            "numAwarded": 233,
+            "numAwardedHardcore": 154,
             "displayOrder": 22
         },
         "344639": {
@@ -487,11 +487,11 @@
             "title": "A Force to be Reckoned With",
             "description": "Defeat Zeon without taking any damage as any class.  Level <=24",
             "points": 10,
-            "trueRatio": 93,
+            "trueRatio": 95,
             "type": null,
             "badgeName": "390151",
-            "numAwarded": 71,
-            "numAwardedHardcore": 55,
+            "numAwarded": 70,
+            "numAwardedHardcore": 54,
             "displayOrder": 25
         },
         "345036": {
@@ -526,8 +526,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "390900",
-            "numAwarded": 1271,
-            "numAwardedHardcore": 645,
+            "numAwarded": 1270,
+            "numAwardedHardcore": 644,
             "displayOrder": 102
         },
         "345784": {
@@ -538,8 +538,8 @@
             "trueRatio": 35,
             "type": null,
             "badgeName": "391059",
-            "numAwarded": 248,
-            "numAwardedHardcore": 163,
+            "numAwarded": 247,
+            "numAwardedHardcore": 162,
             "displayOrder": 103
         },
         "345785": {
@@ -559,11 +559,11 @@
             "title": "Warping Up and Down the Tower",
             "description": "In one session, complete the Dark Tower with all possible treasure chests opened.  Returning to town is okay but count resets if moving to another dungeon.",
             "points": 10,
-            "trueRatio": 50,
+            "trueRatio": 51,
             "type": null,
             "badgeName": "391061",
-            "numAwarded": 157,
-            "numAwardedHardcore": 108,
+            "numAwarded": 156,
+            "numAwardedHardcore": 107,
             "displayOrder": 30
         },
         "345787": {
@@ -631,11 +631,11 @@
             "title": "Bulls Eye!",
             "description": "Seal away the Dark Dragon as the Archer.",
             "points": 25,
-            "trueRatio": 178,
+            "trueRatio": 180,
             "type": null,
             "badgeName": "391752",
-            "numAwarded": 102,
-            "numAwardedHardcore": 74,
+            "numAwarded": 101,
+            "numAwardedHardcore": 73,
             "displayOrder": 36
         },
         "346410": {
@@ -655,11 +655,11 @@
             "title": "Grabbing the Dragon's Hoard",
             "description": "In one session, complete the Dark Castle with all possible treasure chests opened.  Returning to town is okay but count resets if moving to another dungeon.",
             "points": 25,
-            "trueRatio": 125,
+            "trueRatio": 126,
             "type": null,
             "badgeName": "391754",
-            "numAwarded": 156,
-            "numAwardedHardcore": 109,
+            "numAwarded": 155,
+            "numAwardedHardcore": 108,
             "displayOrder": 32
         },
         "346412": {
@@ -682,8 +682,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "391966",
-            "numAwarded": 818,
-            "numAwardedHardcore": 457,
+            "numAwarded": 817,
+            "numAwardedHardcore": 456,
             "displayOrder": 200
         },
         "346542": {
@@ -694,8 +694,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "392000",
-            "numAwarded": 553,
-            "numAwardedHardcore": 311,
+            "numAwarded": 552,
+            "numAwardedHardcore": 310,
             "displayOrder": 201
         },
         "346649": {
@@ -706,8 +706,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "392051",
-            "numAwarded": 488,
-            "numAwardedHardcore": 302,
+            "numAwarded": 487,
+            "numAwardedHardcore": 301,
             "displayOrder": 202
         },
         "346650": {
@@ -730,8 +730,8 @@
             "trueRatio": 18,
             "type": null,
             "badgeName": "392201",
-            "numAwarded": 240,
-            "numAwardedHardcore": 155,
+            "numAwarded": 239,
+            "numAwardedHardcore": 154,
             "displayOrder": 204
         },
         "346838": {
