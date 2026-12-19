@@ -106,8 +106,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "331427",
-            "numAwarded": 159,
-            "numAwardedHardcore": 149,
+            "numAwarded": 160,
+            "numAwardedHardcore": 150,
             "displayOrder": 0
         },
         "298770": {
@@ -1728,8 +1728,8 @@
             "trueRatio": 9,
             "type": null,
             "badgeName": "331557",
-            "numAwarded": 64,
-            "numAwardedHardcore": 61,
+            "numAwarded": 65,
+            "numAwardedHardcore": 62,
             "displayOrder": 0
         },
         "298900": {
@@ -1737,11 +1737,11 @@
             "title": "Jolteon",
             "description": "Obtain Jolteon",
             "points": 2,
-            "trueRatio": 9,
+            "trueRatio": 8,
             "type": null,
             "badgeName": "331558",
-            "numAwarded": 65,
-            "numAwardedHardcore": 62,
+            "numAwarded": 66,
+            "numAwardedHardcore": 63,
             "displayOrder": 0
         },
         "298901": {
@@ -1752,8 +1752,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331559",
-            "numAwarded": 67,
-            "numAwardedHardcore": 63,
+            "numAwarded": 68,
+            "numAwardedHardcore": 64,
             "displayOrder": 0
         },
         "298902": {
@@ -1776,8 +1776,8 @@
             "trueRatio": 8,
             "type": null,
             "badgeName": "331561",
-            "numAwarded": 68,
-            "numAwardedHardcore": 64,
+            "numAwarded": 69,
+            "numAwardedHardcore": 65,
             "displayOrder": 0
         },
         "298904": {

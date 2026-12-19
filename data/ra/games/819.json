@@ -4,8 +4,8 @@
     "consoleId": 3,
     "consoleName": "SNES/Super Famicom",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 2006,
-    "numDistinctPlayersHardcore": 2006,
+    "numDistinctPlayersCasual": 2007,
+    "numDistinctPlayersHardcore": 2007,
     "numAchievements": 65,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -26,8 +26,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635182",
-            "numAwarded": 1877,
-            "numAwardedHardcore": 1338,
+            "numAwarded": 1878,
+            "numAwardedHardcore": 1339,
             "displayOrder": 1
         },
         "17850": {

@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T14:15:59.397Z"
+        "extractionTimestamp": "2026-12-19T14:45:59.826Z"
     },
     "games": {
         "449": {
@@ -538,8 +538,8 @@
             "consoleId": 3,
             "consoleName": "SNES/Super Famicom",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 2006,
-            "numDistinctPlayersHardcore": 2006,
+            "numDistinctPlayersCasual": 2007,
+            "numDistinctPlayersHardcore": 2007,
             "numAchievements": 65,
             "numAwardedToUser": 0,
             "numAwardedToUserHardcore": 0,
@@ -3373,8 +3373,8 @@
             "consoleId": 6,
             "consoleName": "Game Boy Color",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 1229,
-            "numDistinctPlayersHardcore": 1229,
+            "numDistinctPlayersCasual": 1230,
+            "numDistinctPlayersHardcore": 1230,
             "numAchievements": 31,
             "numAwardedToUser": 2,
             "numAwardedToUserHardcore": 2,
