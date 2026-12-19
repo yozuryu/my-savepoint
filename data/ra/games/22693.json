@@ -984,8 +984,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "331495",
-            "numAwarded": 102,
-            "numAwardedHardcore": 96,
+            "numAwarded": 103,
+            "numAwardedHardcore": 97,
             "displayOrder": 0
         },
         "298838": {
@@ -1020,8 +1020,8 @@
             "trueRatio": 10,
             "type": null,
             "badgeName": "331498",
-            "numAwarded": 84,
-            "numAwardedHardcore": 80,
+            "numAwarded": 85,
+            "numAwardedHardcore": 81,
             "displayOrder": 0
         },
         "298841": {
@@ -1332,8 +1332,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "331524",
-            "numAwarded": 101,
-            "numAwardedHardcore": 95,
+            "numAwarded": 102,
+            "numAwardedHardcore": 96,
             "displayOrder": 0
         },
         "298867": {
@@ -3873,11 +3873,11 @@
             "title": "Latios",
             "description": "Obtain Latios",
             "points": 5,
-            "trueRatio": 28,
+            "trueRatio": 27,
             "type": null,
             "badgeName": "331735",
-            "numAwarded": 50,
-            "numAwardedHardcore": 48,
+            "numAwarded": 51,
+            "numAwardedHardcore": 49,
             "displayOrder": 110
         },
         "299079": {
