@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-19T01:16:13.943Z"
+        "extractionTimestamp": "2026-12-19T01:45:56.012Z"
     },
     "games": {
         "449": {
@@ -2965,8 +2965,8 @@
             "consoleId": 18,
             "consoleName": "Nintendo DS",
             "parentGameId": 39076,
-            "numDistinctPlayersCasual": 424,
-            "numDistinctPlayersHardcore": 424,
+            "numDistinctPlayersCasual": 425,
+            "numDistinctPlayersHardcore": 425,
             "numAchievements": 389,
             "numAwardedToUser": 35,
             "numAwardedToUserHardcore": 35,
@@ -3373,8 +3373,8 @@
             "consoleId": 6,
             "consoleName": "Game Boy Color",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 1223,
-            "numDistinctPlayersHardcore": 1223,
+            "numDistinctPlayersCasual": 1224,
+            "numDistinctPlayersHardcore": 1224,
             "numAchievements": 31,
             "numAwardedToUser": 2,
             "numAwardedToUserHardcore": 2,

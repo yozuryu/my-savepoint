@@ -1223,11 +1223,11 @@
             "title": "Experience Is A Comb Nature Gives To Men When They Are Bald",
             "description": "Win the ninth battle of the Amaidar Proving Grounds Trial in the Amaidar Temple by defeating all enemies with Odon without KOs.",
             "points": 10,
-            "trueRatio": 52,
+            "trueRatio": 51,
             "type": "missable",
             "badgeName": "464876",
-            "numAwarded": 89,
-            "numAwardedHardcore": 78,
+            "numAwarded": 90,
+            "numAwardedHardcore": 79,
             "displayOrder": 453
         },
         "410339": {
@@ -1235,11 +1235,11 @@
             "title": "He Who Does Not Ask A Question Remains A Fool Forever",
             "description": "Win the tenth battle of the Amaidar Proving Grounds Trial in the Amaidar Temple by defeating all enemies with Gogen without KOs.",
             "points": 10,
-            "trueRatio": 50,
+            "trueRatio": 49,
             "type": "missable",
             "badgeName": "464877",
-            "numAwarded": 92,
-            "numAwardedHardcore": 81,
+            "numAwarded": 93,
+            "numAwardedHardcore": 82,
             "displayOrder": 454
         },
         "410340": {
@@ -1247,11 +1247,11 @@
             "title": "Wherever You Go, There You Are. BANZAIII!",
             "description": "Win the eleventh battle of the Amaidar Proving Grounds Trial in the Amaidar Temple by defeating all enemies with Iga without KOs.",
             "points": 10,
-            "trueRatio": 49,
+            "trueRatio": 48,
             "type": "missable",
             "badgeName": "464878",
-            "numAwarded": 94,
-            "numAwardedHardcore": 83,
+            "numAwarded": 95,
+            "numAwardedHardcore": 84,
             "displayOrder": 455
         },
         "410341": {
@@ -1907,11 +1907,11 @@
             "title": "The Bite Of The Werewolf",
             "description": "Win all battles in Amaidar Proving Grounds and receive your reward.",
             "points": 25,
-            "trueRatio": 93,
+            "trueRatio": 92,
             "type": null,
             "badgeName": "464933",
-            "numAwarded": 174,
-            "numAwardedHardcore": 115,
+            "numAwarded": 175,
+            "numAwardedHardcore": 116,
             "displayOrder": 456
         },
         "410396": {
