@@ -97,10 +97,12 @@
   },
   {
     "id": "staadb2ad2",
-    "name": "FromSoftware",
+    "name": "Soulsborne",
     "gameIds": [
       335300,
       374320,
+      814380,
+      1245620,
       2622380
     ],
     "showProgress": true,
