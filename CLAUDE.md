@@ -110,6 +110,7 @@ gaming-hub/
 │   ├── build-beaten.js             # Win conditions → data/{steam,xbox}/beaten.json at deploy; see Beaten games
 │   ├── build-next-up.js            # Sets 60%+ done + this year's finished count → data/hub/next-up.json at deploy; see Hub: Next up and On this day
 │   ├── build-on-this-day.js        # Earlier years' unlocks on the coming days → data/hub/on-this-day.json at deploy; see Hub: Next up and On this day
+│   ├── build-jsx.js                # Compiles the pages' JSX at deploy (the pinned Babel, same options as in the browser); see Tech Stack
 │   └── lib/
 │       ├── playtime.js             # Playtime diff + file writer shared by RA, Steam and the backfill
 │       ├── history.js              # Unlock history writer shared by all three pipelines
@@ -373,12 +374,14 @@ Pages source is **GitHub Actions** (`deploy.yml`), not a branch build: the site 
 | UI framework | React 18.2 | Via CDN (`esm.sh`), no build step |
 | Styling | Tailwind CSS | Via CDN, arbitrary values used heavily |
 | Icons | Lucide React 0.263.1 | Via CDN |
-| JS transform | Babel standalone | Transpiles JSX in-browser |
+| JS transform | Babel standalone 8.1.9 | Transpiles JSX in the browser locally; compiled at deploy (`scripts/build-jsx.js`), so the live site loads no Babel |
 | Node scripts | Node.js 20 | Pipelines only, not frontend |
 | CI/CD | GitHub Actions | Data fetch every 30 min + commit to the `data` branch on activity, triggered by cron-job.org; `deploy.yml` deploys main + data |
 | Hosting | GitHub Pages | Static files served as-is, deployed by Actions (no Jekyll) |
 
-There is **no bundler, no npm for the frontend, no TypeScript**. All frontend files are plain `.js` (JSX transpiled in-browser by Babel).
+There is **no bundler, no npm for the frontend, no TypeScript**. All frontend files are plain `.js`; a page's JSX entry is `<script type="text/babel" data-type="module" src="./app.js">`, translated in the browser by Babel when served locally.
+- **JSX is compiled at deploy:** `deploy.yml` installs the Babel version the pages pin (outside the repo, so its own dependencies aren't installed) and `scripts/build-jsx.js _site` compiles each such `app.js` with the options Babel uses for those script tags (react classic + env, ES module targets), turns the tag into `<script type="module">` and drops the Babel `<script>`. Phones no longer download Babel (~550 KB compressed) or translate on every load: at 4× CPU slowdown, warm cache, the RA profile showed content in 536 ms instead of 1,110, Steam 538 instead of 875 (2026-12-20). A page with an inline `text/babel` script, or pages pinning different Babel versions, fail the deploy. Only the entry file is JSX: modules it imports (`assets/*.js`) must be plain JS, as before. The admin isn't deployed and keeps Babel
+- **Every CDN address is pinned to an exact version** (Babel `@8.1.9`, Tailwind `cdn.tailwindcss.com/3.4.17`, React, Lucide, html-to-image): an unpinned one changes under every page at once. Until 2026-12-20 Babel and Tailwind were unpinned (Babel resolved to 8.1.9 by then). Upgrading Babel means changing it on every page (build-jsx checks they match)
 
 ---
 
