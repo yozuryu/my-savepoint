@@ -1,0 +1,58 @@
+{
+  "games": [
+    {
+      "appId": 587260,
+      "name": "Tokyo Xanadu eX+",
+      "note": "School by day, dungeons by night",
+      "hours": 58
+    },
+    {
+      "appId": 2356560,
+      "name": "Monster Hunter Stories",
+      "note": "Raise and ride monsters, turn-based",
+      "hours": 49
+    },
+    {
+      "appId": 429660,
+      "name": "Tales of Berseria",
+      "note": "Velvet's revenge, the darkest Tales story",
+      "hours": 68
+    },
+    {
+      "appId": 525480,
+      "name": ".hack//G.U. Last Recode",
+      "note": "Four volumes in one: the long haul",
+      "hours": 89
+    },
+    {
+      "appId": 292120,
+      "name": "FINAL FANTASY XIII",
+      "note": "A long corridor until Gran Pulse opens up",
+      "hours": 61
+    },
+    {
+      "appId": 2530980,
+      "name": "Tales of Graces f Remastered",
+      "note": "Some of the best combat in Tales",
+      "hours": 54
+    },
+    {
+      "appId": 527270,
+      "name": "Atelier Sophie: The Alchemist of the Mysterious Book",
+      "note": "Cozy alchemy with no time limit",
+      "hours": 47
+    },
+    {
+      "appId": 427680,
+      "name": "Zwei: The Arges Adventure",
+      "note": "A breezy two-sibling dungeon crawl",
+      "hours": 24
+    },
+    {
+      "appId": 322290,
+      "name": "Gurumin: A Monstrous Adventure",
+      "note": "Short and cheerful: drill your way through",
+      "hours": 13
+    }
+  ]
+}
