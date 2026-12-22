@@ -4,6 +4,7 @@
 - `../../data/steam/profile.json` — fetched on mount
 - `../../data/steam/games/index.json` — fetched when any game tab opens (~200KB, no `achievements[]`)
 - `../../data/steam/games/{appId}.json` — lazy-fetched per game when user opens achievement modal (`handleViewDetails`)
+- `../../data/steam/backlog.json` and `unplayed.json` — fetched when the Backlog tab first opens
 - `../../data/steam/achievements/1–4.json` — all four fetched when Activity tab opens (the heatmap is built in the browser from these chunks, in the viewer's timezone); the timeline reveals them one at a time (`shownChunks`) via IntersectionObserver
 
 ## Completions
@@ -11,11 +12,14 @@
 - `completionItems`: Perfect games (`profileData.perfectGames`, fact = the last achievement and its rarity) then beaten-only games (win conditions, fact = the win-condition achievement). Beaten games come from `../../data/steam/beaten.json` (built at deploy, see Beaten games in the root CLAUDE.md). Skeleton until it's in (`beatenLoaded`). Tapping a game opens it through `openGameById` (the games index, like `?game=`)
 
 ## Tabs
-Five tabs: **Overview** (User, the default) · **Recent** (Clock) · **Progress** (BarChart2) · **Series** (Layers, only with a series of 3+ owned games) · **Activity** (Activity), in the shared `TabBar` (`assets/tabs.js`)
+Six tabs: **Overview** (User, the default) · **Recent** (Clock) · **Progress** (BarChart2) · **Backlog** (ListOrdered) · **Series** (Layers, only with a series of 3+ owned games) · **Activity** (Activity), in the shared `TabBar` (`assets/tabs.js`)
 
 - Tab state persists in URL: `?tab=progress`
 - Overview holds what used to sit above the tabs: Last Played (`GameListRow` with the game's latest unlock as its `extra` line), Recent unlocks (plus the `ovUnlocks` rows with rarity % on wide screens), User Stats as `StatTiles` (header numbers left out), Year vs year (`YearVsYear p="steam"`, Finished from `completionItems`, waits for `beatenLoaded`; root CLAUDE.md "Profile tabs"), Completions; on ≥1024px stats, Year vs year and Completions sit in the right rail. `games/index.json` loads on every tab, Overview included; sticky bar and swipe as on RA
 - Recent: a search over every game in `games/index.json`, newest played first (up to 50); empty = Steam's recently played list. Searches ignore accents and case (`fold()`)
+
+## Backlog tab
+`BacklogTab` (root CLAUDE.md "Backlog"): the queue from `backlog.json` joined with the games index (time played, unlocks) and `seriesData` (the series name on the first game's card); finished games (all achievements, or in `beatenMap`) left out. The first is `.bl-hero` (`library_hero.jpg`, then the banner), the rest `.bl-row` (rank, banner, name, time played or note or Not started, hours on the right, a progress line along the bottom once something is unlocked). **Never played**: `unplayed.json` as `.bl-tile`s (banner + name), 3 per row on phones, 4 on tablets, 6 on desktop, batches of 30 (`BL_POOL`, `assets/batch.js`), search (`fold()`) and the Achievements toggle (`stats`); a queued game gets a `#N` badge. Every game opens through `openGameById`: a played game its sheet here, a never-played one the shared sheet ("Never played", store link). Skeleton until the index, both files and `beaten.json` are in. Styles: the Backlog block at the end of `assets/ui.css`. Empty queue: a short empty state, the pool still shows
 
 ## Completion Progress Filters
 - Shared `ProgressFilterBar` + `applyProgressView()` (duplicated in RA and Steam `app.js` — keep them in sync)
