@@ -1,16 +1,22 @@
 {
   "games": [
     {
+      "appId": 1608230,
+      "name": "Planet of Lana",
+      "note": "A girl, a cat and a hand-painted world",
+      "hours": 5
+    },
+    {
       "appId": 587260,
       "name": "Tokyo Xanadu eX+",
       "note": "School by day, dungeons by night",
       "hours": 58
     },
     {
-      "appId": 1608230,
-      "name": "Planet of Lana",
-      "note": "A girl, a cat and a hand-painted world",
-      "hours": 5
+      "appId": 1201270,
+      "name": "A Space for the Unbound",
+      "note": "90s rural Indonesia, end of the world",
+      "hours": 11
     },
     {
       "appId": 1462040,
@@ -19,10 +25,10 @@
       "hours": 41
     },
     {
-      "appId": 1201270,
-      "name": "A Space for the Unbound",
-      "note": "90s rural Indonesia, end of the world",
-      "hours": 11
+      "appId": 322290,
+      "name": "Gurumin: A Monstrous Adventure",
+      "note": "Short and cheerful: drill your way through",
+      "hours": 13
     },
     {
       "appId": 429660,
@@ -55,10 +61,10 @@
       "hours": 47
     },
     {
-      "appId": 322290,
-      "name": "Gurumin: A Monstrous Adventure",
-      "note": "Short and cheerful: drill your way through",
-      "hours": 13
+      "appId": 1977170,
+      "name": "Jusant",
+      "note": "A quiet climb up a drowned tower",
+      "hours": 6
     },
     {
       "appId": 359870,
@@ -67,10 +73,10 @@
       "hours": 79
     },
     {
-      "appId": 1977170,
-      "name": "Jusant",
-      "note": "A quiet climb up a drowned tower",
-      "hours": 6
+      "appId": 683320,
+      "name": "GRIS",
+      "note": "Grief in watercolour, one evening long",
+      "hours": 4
     },
     {
       "appId": 2530980,
@@ -89,12 +95,6 @@
       "name": "FINAL FANTASY XIII",
       "note": "A long corridor until Gran Pulse opens up",
       "hours": 61
-    },
-    {
-      "appId": 683320,
-      "name": "GRIS",
-      "note": "Grief in watercolour, one evening long",
-      "hours": 4
     },
     {
       "appId": 525480,
