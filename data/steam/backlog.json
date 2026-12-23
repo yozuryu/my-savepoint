@@ -31,15 +31,39 @@
       "hours": 13
     },
     {
+      "appId": 678960,
+      "name": "CODE VEIN",
+      "note": "Anime Souls: 18 of 43, left in 2022",
+      "hours": 36
+    },
+    {
+      "appId": 1272840,
+      "name": "Dordogne",
+      "note": "A watercolour summer at grandma's",
+      "hours": 4
+    },
+    {
+      "appId": 2909400,
+      "name": "FINAL FANTASY VII REBIRTH",
+      "note": "Out of Midgar, into the open world",
+      "hours": 91
+    },
+    {
+      "appId": 337340,
+      "name": "Finding Paradise",
+      "note": "One last wish, picked up where you left",
+      "hours": 6
+    },
+    {
       "appId": 429660,
       "name": "Tales of Berseria",
       "note": "Velvet's revenge, the darkest Tales story",
       "hours": 68
     },
     {
-      "appId": 1272840,
-      "name": "Dordogne",
-      "note": "A watercolour summer at grandma's",
+      "appId": 1182620,
+      "name": "Impostor Factory",
+      "note": "The To the Moon story goes on",
       "hours": 4
     },
     {
@@ -49,10 +73,10 @@
       "hours": 49
     },
     {
-      "appId": 1358700,
-      "name": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
-      "note": "Nioh-style combat, and Chaos must die",
-      "hours": 29
+      "appId": 1977170,
+      "name": "Jusant",
+      "note": "A quiet climb up a drowned tower",
+      "hours": 6
     },
     {
       "appId": 527270,
@@ -61,10 +85,10 @@
       "hours": 47
     },
     {
-      "appId": 1977170,
-      "name": "Jusant",
-      "note": "A quiet climb up a drowned tower",
-      "hours": 6
+      "appId": 1358700,
+      "name": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
+      "note": "Nioh-style combat, and Chaos must die",
+      "hours": 29
     },
     {
       "appId": 359870,
