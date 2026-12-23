@@ -7,10 +7,22 @@
       "hours": 58
     },
     {
-      "appId": 2356560,
-      "name": "Monster Hunter Stories",
-      "note": "Raise and ride monsters, turn-based",
-      "hours": 49
+      "appId": 1608230,
+      "name": "Planet of Lana",
+      "note": "A girl, a cat and a hand-painted world",
+      "hours": 5
+    },
+    {
+      "appId": 1462040,
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "note": "Midgar, rebuilt as a whole game",
+      "hours": 41
+    },
+    {
+      "appId": 1201270,
+      "name": "A Space for the Unbound",
+      "note": "90s rural Indonesia, end of the world",
+      "hours": 11
     },
     {
       "appId": 429660,
@@ -19,22 +31,22 @@
       "hours": 68
     },
     {
-      "appId": 525480,
-      "name": ".hack//G.U. Last Recode",
-      "note": "Four volumes in one: the long haul",
-      "hours": 89
+      "appId": 1272840,
+      "name": "Dordogne",
+      "note": "A watercolour summer at grandma's",
+      "hours": 4
     },
     {
-      "appId": 292120,
-      "name": "FINAL FANTASY XIII",
-      "note": "A long corridor until Gran Pulse opens up",
-      "hours": 61
+      "appId": 2356560,
+      "name": "Monster Hunter Stories",
+      "note": "Raise and ride monsters, turn-based",
+      "hours": 49
     },
     {
-      "appId": 2530980,
-      "name": "Tales of Graces f Remastered",
-      "note": "Some of the best combat in Tales",
-      "hours": 54
+      "appId": 1358700,
+      "name": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
+      "note": "Nioh-style combat, and Chaos must die",
+      "hours": 29
     },
     {
       "appId": 527270,
@@ -43,16 +55,52 @@
       "hours": 47
     },
     {
+      "appId": 322290,
+      "name": "Gurumin: A Monstrous Adventure",
+      "note": "Short and cheerful: drill your way through",
+      "hours": 13
+    },
+    {
+      "appId": 359870,
+      "name": "FINAL FANTASY X/X-2 HD Remaster",
+      "note": "Two games in one: Yuna's whole story",
+      "hours": 79
+    },
+    {
+      "appId": 1977170,
+      "name": "Jusant",
+      "note": "A quiet climb up a drowned tower",
+      "hours": 6
+    },
+    {
+      "appId": 2530980,
+      "name": "Tales of Graces f Remastered",
+      "note": "Some of the best combat in Tales",
+      "hours": 54
+    },
+    {
       "appId": 427680,
       "name": "Zwei: The Arges Adventure",
       "note": "A breezy two-sibling dungeon crawl",
       "hours": 24
     },
     {
-      "appId": 322290,
-      "name": "Gurumin: A Monstrous Adventure",
-      "note": "Short and cheerful: drill your way through",
-      "hours": 13
+      "appId": 292120,
+      "name": "FINAL FANTASY XIII",
+      "note": "A long corridor until Gran Pulse opens up",
+      "hours": 61
+    },
+    {
+      "appId": 683320,
+      "name": "GRIS",
+      "note": "Grief in watercolour, one evening long",
+      "hours": 4
+    },
+    {
+      "appId": 525480,
+      "name": ".hack//G.U. Last Recode",
+      "note": "Four volumes in one: the long haul",
+      "hours": 89
     }
   ]
 }
