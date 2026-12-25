@@ -45,7 +45,7 @@ gaming-hub/
 │   ├── activity-ui.js              # Activity timeline pieces for the profile Activity tabs (computeStreak, useSummaryOpen, ActivitySummary, DayHead, RunCard, UnlockRow, and the loading skeletons SummarySkeleton / TimelineSkeleton / ActivitySkeleton, also used by the Activity page; no JSX). Styles: the "Activity timelines" block in ui.css, shared with the Activity page
 │   ├── batch.js                    # Long lists in batches: useBatch, batchCls, BatchMeter (the meter is the scroll sentinel; .bmeter in ui.css). RA Watchlist, the profile Progress tabs, the Series page
 │   ├── game-view.js                # Remembered list / tiles choice of the profile game lists (`gh:gameView`) + shortAgo (ES module)
-│   ├── ui.css                      # Shared component styles: sheet, blurred art backgrounds, game list rows and tiles (profile pages), the art page header `.ahead` (Activity, Completions' preview build)
+│   ├── ui.css                      # Shared component styles: sheet, blurred art backgrounds, game list rows and tiles (profile pages), the art page header `.ahead` (Activity, the preview builds of Completions and Analytics), the Preview pill `.share-btn.bld`
 │   ├── avatar.png                  # User avatar
 │   ├── appicon.svg / appicon.png   # App icon ("Save Crystal": three platform shards, one save crystal). SVG is the source; PNG 1024×1024, full-bleed, art at 90% for the maskable safe zone
 │   ├── icon-192.png / icon-512.png # PWA icons (rendered from appicon.svg)
@@ -93,7 +93,7 @@ gaming-hub/
 │   └── xbox/                       # CLAUDE.md in this directory
 │
 ├── activity/                       # CLAUDE.md in this directory
-├── analytics/                      # CLAUDE.md in this directory
+├── analytics/                      # CLAUDE.md in this directory; two builds on one page (app.js, preview.js), swapped by its Preview switch
 ├── completions/                    # CLAUDE.md in this directory; two builds on one page (app.js, preview.js), swapped by its Preview build switch
 ├── series/                         # Shared series page (CLAUDE.md in this directory)
 ├── changelog/                      # CLAUDE.md in this directory
