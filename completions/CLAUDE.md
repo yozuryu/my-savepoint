@@ -1,9 +1,9 @@
 # Completions — Page Context
 
 ## Two builds: stable and Preview build
-Since 2026-12-25 the page holds two designs at the same address: `app.js` (**stable**, the default) and `preview.js` (the next one). The **Preview build** switch (`.share-btn.bld`, a round flask icon left of the header's share button, drawn by each build once its data is in; blue while the preview is on) swaps them in place and remembers the choice on the device (`gh:cmpPreview`).
+Since 2026-12-25 the page holds two designs at the same address: `app.js` (**stable**, the default) and `preview.js` (the next one). The **Preview build** switch (`.share-btn.bld`, a pill with a flask and the word Preview, styled in `assets/ui.css`, left of the header's share button, drawn by each build once its data is in; blue while the preview is on) swaps them in place and remembers the choice on the device (`gh:cmpPreview`).
 - Both entry files load; each hands its mount function to `window.cmpBuild(name, mount)` (inline script in `index.html`), which mounts the chosen one into `#root`. `cmpSwitch()` unmounts it and mounts the other
-- The preview's styles are the `<style id="preview-css">` block, switched off through its `media`; the shared styles are in the block above it. Nothing in it may be needed by the stable build
+- The preview's styles are the `<style id="preview-css">` block, switched off through its `media`; the shared styles are in the block above it. Nothing in it may be needed by the stable build. They cover the whole document, and the game and share sheets hang off `<body>` with short class names of their own: a rule whose class a sheet uses too (`.ln`, `.beat`, `.tx`, `.end`, `.px`) starts with `:where(#root)`, which keeps it off the sheet without adding specificity (2026-12-25: `.end` made the circle in the sheet's How it went oval and low)
 - The two files repeat the normalizers, dedupe, hours and share model on purpose: a change to data or rules goes into **both** until one is dropped
 - **To ship the preview:** move `preview.js` over `app.js` (mount it plainly), merge its styles into the main block, remove both switches, the inline script and `gh:cmpPreview`, and drop "Display: stable" below. **To drop it:** delete `preview.js`, `#preview-css`, the switch and script
 
