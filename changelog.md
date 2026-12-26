@@ -15,6 +15,11 @@ Share cards show more of the game, with seven new designs, one of them painted w
 - new: **Trails** series: Trails in the Sky 1st Chapter, Trails into Reverie and Trails through Daybreak
   They're family library games, so each one appears after it's first played. Daybreak starts a new Calvard group.
 
+### Xbox
+
+- new: **Sub-series** in the Series tab
+  A bar under a series opens its parts, each with its own games and progress. Final Fantasy has Mainline and Spinoff, Souls has Soulsborne and Souls-like.
+
 ### Analytics
 
 - improved: **New** shows when you started and how far you got, in the preview

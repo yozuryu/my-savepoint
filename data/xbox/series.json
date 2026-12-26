@@ -32,7 +32,26 @@
       2050520287
     ],
     "showProgress": true,
-    "coverGameId": 2109344129
+    "coverGameId": 2109344129,
+    "groups": [
+      {
+        "id": "mainline",
+        "name": "Mainline",
+        "gameIds": [
+          1397819364,
+          1855426799,
+          2109344129
+        ]
+      },
+      {
+        "id": "spinoff",
+        "name": "Spinoff",
+        "gameIds": [
+          1079518187,
+          2050520287
+        ]
+      }
+    ]
   },
   {
     "id": "xbaadef746",
@@ -54,6 +73,24 @@
       1679589975,
       1682965706
     ],
-    "showProgress": true
+    "showProgress": true,
+    "groups": [
+      {
+        "id": "soulsborne",
+        "name": "Soulsborne",
+        "gameIds": [
+          790047319,
+          1892245301
+        ]
+      },
+      {
+        "id": "souls-like",
+        "name": "Souls-like",
+        "gameIds": [
+          1679589975,
+          1682965706
+        ]
+      }
+    ]
   }
 ]

@@ -37,7 +37,8 @@ Built from `profile/steam/` and kept structurally parallel to it. When changing 
 ## Series
 - `data/xbox/series.json` (hand-made in the admin, Xbox → Series; same shape as RA's: `{ id, name, gameIds, showProgress, coverGameId }`, ids are titleIds). The tab only appears when a series has `SERIES_MIN` (3) of its games in `games/index.json`
 - `buildSeries()` → cards (`.scard`, the square title icon, hero art behind, `.smooth` = no pixelated scaling) and `SeriesSheet` (the shared `SheetHead` with status tags and the Games meter; gamerscore · achievements · %, latest unlock from the index's `lastUnlockName`, groups In progress · Completed · Beaten · Not started · No achievements). Beaten = the win-condition games (`beatenGames`). Completed games use `CompletedRow` (`.smast` band: `perfectGames[].completedAt` and the last achievement unlocked, which is not the rarest). Opening a game sets `seriesBack`; `AchievementModal` then shows `.sheet-back`
-- **Share** (in the series sheet header once something is started): `ShareButton spec={seriesShare(…)}` (`assets/sheet.js`), the series share cards (root CLAUDE.md "Share cards")
+- **Share** (in the series sheet header once something is started): `ShareButton spec={seriesShare(…)}` (`assets/sheet.js`), the series share cards for the series or the picked sub-series (root CLAUDE.md "Share cards")
+- **Sub-series** (`groups` on a series, see Shared Series in the root CLAUDE.md; Final Fantasy and Souls have them): same as the Steam page: `buildSeries()` builds each with `buildSeriesCard()` on its games (no 3-game minimum), plus Other; `SubFold` in the list, `SubChips` / `SubStrip` in the sheet, the picked one kept as `__sub` on the card, so `seriesBack` returns to it
 - Same code as the Steam page (keep them in step), RA's version in `profile/ra/app.js`
 
 ## Activity tab
