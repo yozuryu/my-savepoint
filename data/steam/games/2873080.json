@@ -1,0 +1,411 @@
+{
+    "appId": 2873080,
+    "hasAchievements": true,
+    "total": 31,
+    "unlocked": 8,
+    "gameName": "The NOexistenceN of you AND me",
+    "achievements": [
+        {
+            "apiName": "ACHIEVEMENT_1",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Visual Novel Sweetie！",
+            "description": "Really? Needing Cheats for Lilith's Route?",
+            "iconUrl": "245c7d37f696cfcd409d5e43c9dfb77b304fb96a.jpg",
+            "iconGrayUrl": "2ac1f43463c911798b17a95349f968ceaf561eb5.jpg",
+            "hidden": false,
+            "globalPct": 14.3
+        },
+        {
+            "apiName": "ACHIEVEMENT_2",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Go on",
+            "description": "Of course, let's pick the negative choice",
+            "iconUrl": "e20cf918fa19bb5147843fbcb74c993aa84d86ce.jpg",
+            "iconGrayUrl": "a2f2e336770179d618417ba1ada47e364d40ff9e.jpg",
+            "hidden": false,
+            "globalPct": 38.7
+        },
+        {
+            "apiName": "ACHIEVEMENT_3",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T15:49:10.000Z",
+            "displayName": "Lost Memories",
+            "description": "Definitions from Past and Future",
+            "iconUrl": "56f0db4e202dd4f9237bda076bcc06435fee99a3.jpg",
+            "iconGrayUrl": "cfe8a24b4b65516716682249a124dd4f34ac2ae6.jpg",
+            "hidden": false,
+            "globalPct": 83.1
+        },
+        {
+            "apiName": "ACHIEVEMENT_4",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Opening the Gates to a New World",
+            "description": "Indeed, everything is 'FONTAINEBLEAU;OVEN's' choice!",
+            "iconUrl": "6f07221979871f44b8a1554087ba8f97583fd73f.jpg",
+            "iconGrayUrl": "4cb6a2cd216c23713a2a07577c42211fb98f01af.jpg",
+            "hidden": false,
+            "globalPct": 41.1
+        },
+        {
+            "apiName": "ACHIEVEMENT_5",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:04:26.000Z",
+            "displayName": "Future Goddess Initiative",
+            "description": "Stop FONTAINEBLEAU's Schemes!",
+            "iconUrl": "8e426bb6c7639e39185e3279e262a7feb656759f.jpg",
+            "iconGrayUrl": "a62ad8722a33672e3eb5d439ef4014a3a324fa80.jpg",
+            "hidden": false,
+            "globalPct": 70.8
+        },
+        {
+            "apiName": "ACHIEVEMENT_6",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:08:18.000Z",
+            "displayName": "Visualization",
+            "description": "The Boundaries of Perception",
+            "iconUrl": "15a019f086dad7b6c57c92484036101fbd18c4b8.jpg",
+            "iconGrayUrl": "7f819cb08fce70eb99de363fafb3af5bea5cd271.jpg",
+            "hidden": false,
+            "globalPct": 66.9
+        },
+        {
+            "apiName": "ACHIEVEMENT_7",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Your Creation, Her Eternity",
+            "description": "The second \"player\"",
+            "iconUrl": "811d214d34654d32ecdf279103365c1a298b1468.jpg",
+            "iconGrayUrl": "0fa430e489d1ba53cc453142f6c6625687d51e26.jpg",
+            "hidden": false,
+            "globalPct": 37.4
+        },
+        {
+            "apiName": "ACHIEVEMENT_8",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Delicious Moments! ",
+            "description": "Customize your perfect dining experience with: • Artfully crafted plates • Stunning presentations • Personalized service",
+            "iconUrl": "b27c092b2db218ae4e41f3b52be83bfe0048503d.jpg",
+            "iconGrayUrl": "8ece7f7b4411db3b93e7401f820457590275b990.jpg",
+            "hidden": false,
+            "globalPct": 15.4
+        },
+        {
+            "apiName": "ACHIEVEMENT_9",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:08:47.000Z",
+            "displayName": "Sweet Cake Time! ",
+            "description": "Who Ate the Cake? ",
+            "iconUrl": "78e20e736fd46007cb3d04bdee808ee351615d3d.jpg",
+            "iconGrayUrl": "c7e47e6a1caceb9f0e69f4e23d263db0df373c54.jpg",
+            "hidden": false,
+            "globalPct": 68.4
+        },
+        {
+            "apiName": "ACHIEVEMENT_10",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Nonexistence",
+            "description": "███",
+            "iconUrl": "862ce98ff2eb6befc3086915ec2da78d58bd4429.jpg",
+            "iconGrayUrl": "ede0d6e60d1de6af709a3795831c7bc48ee3b34e.jpg",
+            "hidden": false,
+            "globalPct": 14.1
+        },
+        {
+            "apiName": "ACHIEVEMENT_11",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:17:33.000Z",
+            "displayName": "Self-Awareness",
+            "description": "We Are Kindred Existences",
+            "iconUrl": "33af28e73c761867f31dbdb585e953b95b2137e8.jpg",
+            "iconGrayUrl": "bbf362db485e5c558ab4744bf3bf066f821e1b13.jpg",
+            "hidden": false,
+            "globalPct": 56.1
+        },
+        {
+            "apiName": "ACHIEVEMENT_12",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:21:31.000Z",
+            "displayName": "Gentle Bite Marks ",
+            "description": "New Romance Route Unlocked: The Codex of Morphean",
+            "iconUrl": "a8c90929dafc4d3de3f28d1ed6ec1b9d29ab82ff.jpg",
+            "iconGrayUrl": "22d185500b31186ad6a77775d9c480369982d364.jpg",
+            "hidden": false,
+            "globalPct": 55.5
+        },
+        {
+            "apiName": "ACHIEVEMENT_13",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:23:22.000Z",
+            "displayName": "The Silvery Forest Chapter ",
+            "description": "To the Fearless Morphean Paradox, in Honor of the Silvery Forest!",
+            "iconUrl": "433ce9e08dcf553fd1fea2afa1dad2246cdc67b3.jpg",
+            "iconGrayUrl": "0d9af2743eea74cde70d21357bab1ae954addf54.jpg",
+            "hidden": false,
+            "globalPct": 55.5
+        },
+        {
+            "apiName": "ACHIEVEMENT_14",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:25:43.000Z",
+            "displayName": "Heart-Pounding Adventure",
+            "description": "Time to bid farewell to the Silvery Forest",
+            "iconUrl": "3b707e872a6df5372342908427e945dc4db0af4e.jpg",
+            "iconGrayUrl": "b7c4801810f5a77510f1cfc3a2b157d6faf95fdf.jpg",
+            "hidden": false,
+            "globalPct": 55.3
+        },
+        {
+            "apiName": "ACHIEVEMENT_15",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The Morphean Paradox",
+            "description": "Each bearer of the Morphean path finds their own meaning in the journey",
+            "iconUrl": "b6ad5d5c712a30d384ad15cddd31dd5f4f401f99.jpg",
+            "iconGrayUrl": "bf9bccc28fba93c99b28feb231c44e69c3ebac5e.jpg",
+            "hidden": false,
+            "globalPct": 15.5
+        },
+        {
+            "apiName": "ACHIEVEMENT_16",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The Edge of the World",
+            "description": "First step, then the second...",
+            "iconUrl": "bf33c6817c88935df569d11c747b31eaea28eef1.jpg",
+            "iconGrayUrl": "92823a099a3273450b50ce5ae0bc9c93515ba82d.jpg",
+            "hidden": false,
+            "globalPct": 49
+        },
+        {
+            "apiName": "ACHIEVEMENT_17",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Your Majesty, Oh Your Majesty",
+            "description": "A Sweet Trap, So Subtle Yet Divine!",
+            "iconUrl": "2be86177a421deb6dece7eda9a3b30cadaa01515.jpg",
+            "iconGrayUrl": "abb5216cb1955778f4059fb231891e42068c358c.jpg",
+            "hidden": false,
+            "globalPct": 48.9
+        },
+        {
+            "apiName": "ACHIEVEMENT_18",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The Master Negotiator",
+            "description": "A delightful conversation beneath a honeyed trap!",
+            "iconUrl": "e7f6cb545218950775f5c81a86b20b5f3938e5bd.jpg",
+            "iconGrayUrl": "20aaaafac0017f2f8afd69bcffe5e836acfc1547.jpg",
+            "hidden": false,
+            "globalPct": 34.3
+        },
+        {
+            "apiName": "ACHIEVEMENT_19",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Look Over Here!!!",
+            "description": "Ta-da! You've just witnessed a marvelous trick from the world's greatest magician! By reading these very words, you've become part of the magic itself~",
+            "iconUrl": "b055c55e7b69cdfb033cb4ea7a67b1cee8972c1a.jpg",
+            "iconGrayUrl": "1409a449b24383012c8d43896f215ea9ecff8c52.jpg",
+            "hidden": false,
+            "globalPct": 48.7
+        },
+        {
+            "apiName": "ACHIEVEMENT_20",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "First Sweet Date",
+            "description": "• Twinkling stars above • Musical notes dancing in the air • Colorful lights of the carnival • Laughter echoing through the night",
+            "iconUrl": "fcd5d6aa014a4e4dba1fcc7fe3b5760bd6b3d564.jpg",
+            "iconGrayUrl": "4cea4b7fe06addaeff310c3210d8f8b818049937.jpg",
+            "hidden": false,
+            "globalPct": 48.1
+        },
+        {
+            "apiName": "ACHIEVEMENT_21",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Sweet Nurse's Treatment!",
+            "description": "Drifting through a thousand thoughts...",
+            "iconUrl": "1edd423685d15c97ad1fca28cde0798db7145dde.jpg",
+            "iconGrayUrl": "d7838454409b98f71b59b37682f4351b9a18adbf.jpg",
+            "hidden": false,
+            "globalPct": 44.8
+        },
+        {
+            "apiName": "ACHIEVEMENT_22",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The existence of you and me",
+            "description": "",
+            "iconUrl": "e6dd840ae49cdd77614369ac39188dd914883b2f.jpg",
+            "iconGrayUrl": "46d004f1ac97a90c3f5282f4bf8949798f02380c.jpg",
+            "hidden": true,
+            "globalPct": 29.5
+        },
+        {
+            "apiName": "ACHIEVEMENT_23",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The nonexistence of you AND me",
+            "description": "",
+            "iconUrl": "5110fecd4a0994ede89e663ce8bb0c2b20a1e3fc.jpg",
+            "iconGrayUrl": "46d004f1ac97a90c3f5282f4bf8949798f02380c.jpg",
+            "hidden": true,
+            "globalPct": 33.3
+        },
+        {
+            "apiName": "ACHIEVEMENT_24",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The existence of you AND me",
+            "description": "",
+            "iconUrl": "61176aae1ad430c4b83616bed434a061781136b1.jpg",
+            "iconGrayUrl": "46d004f1ac97a90c3f5282f4bf8949798f02380c.jpg",
+            "hidden": true,
+            "globalPct": 10.6
+        },
+        {
+            "apiName": "ACHIEVEMENT_25",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Eternity",
+            "description": "Found you at last... and now...",
+            "iconUrl": "6dc1f64ecb8c926ff4f041b50ef1dd0e2a5a4251.jpg",
+            "iconGrayUrl": "ad041fc8237df9dfcab9827be2778add304fbddd.jpg",
+            "hidden": false,
+            "globalPct": 23.8
+        },
+        {
+            "apiName": "ACHIEVEMENT_26",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The Future Never Reached",
+            "description": "A moment of death",
+            "iconUrl": "d4ab35e2c7e6c0a627307d05d72d0c8e39e431ca.jpg",
+            "iconGrayUrl": "995cbbe54cf1c8c1c8e6b8e073effa88c3fdad50.jpg",
+            "hidden": false,
+            "globalPct": 48.3
+        },
+        {
+            "apiName": "ACHIEVEMENT_27",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Escape Skills",
+            "description": "Your heroic figure shall be eternally remembered.",
+            "iconUrl": "6bd2d577232a852269bb2eb77b5c17f01a11922a.jpg",
+            "iconGrayUrl": "c68aa93569dc9108779249e1e1bc091371373ffb.jpg",
+            "hidden": false,
+            "globalPct": 23
+        },
+        {
+            "apiName": "ACHIEVEMENT_28",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Stage on the Edge",
+            "description": "The Wheels of Destiny Turn At Our Command!",
+            "iconUrl": "fd91f522e35f073855b8a3281695c384f0a1726d.jpg",
+            "iconGrayUrl": "1e514ed47dd1b44e60ec9530c35bc233de8af96e.jpg",
+            "hidden": false,
+            "globalPct": 21.4
+        },
+        {
+            "apiName": "ACHIEVEMENT_29",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "The One and Only World!",
+            "description": "I've Been Here All Along...",
+            "iconUrl": "7b7b58bc5715d3a464f99e1aa1701bb7ec7b909c.jpg",
+            "iconGrayUrl": "3f07eaaf918ee6ab439b86093982714de681a4d0.jpg",
+            "hidden": false,
+            "globalPct": 17.8
+        },
+        {
+            "apiName": "ACHIEVEMENT_30",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Just Lilith",
+            "description": "Exit Game or Start Anew?",
+            "iconUrl": "e72530e1e4dc4bd8085bf4c8de142f6b68f4b54f.jpg",
+            "iconGrayUrl": "e4683f5b8e9b24a03c4adf203c888759327a1c2e.jpg",
+            "hidden": false,
+            "globalPct": 26.6
+        },
+        {
+            "apiName": "ACHIEVEMENT_31",
+            "unlocked": false,
+            "unlockedAt": null,
+            "displayName": "Farewell",
+            "description": "Another Choice Awaits...",
+            "iconUrl": "8f6519b6f0a7486a271b81633e2eb184365cff11.jpg",
+            "iconGrayUrl": "498e65536495cbdb0630456e9ccb43ca14fb0a29.jpg",
+            "hidden": false,
+            "globalPct": 16.7
+        }
+    ],
+    "playtimeForever": 51,
+    "lastPlayedTs": "2026-12-25T16:27:32.000Z",
+    "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2873080/7bd39257891274c4cc309268f665f5bfdb107fe6.jpg",
+    "lastUnlockedAt": "2026-12-25T16:25:43.000Z",
+    "lastUnlockName": "Heart-Pounding Adventure",
+    "preview": [
+        {
+            "apiName": "ACHIEVEMENT_14",
+            "displayName": "Heart-Pounding Adventure",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:25:43.000Z",
+            "iconUrl": "3b707e872a6df5372342908427e945dc4db0af4e.jpg",
+            "iconGrayUrl": "b7c4801810f5a77510f1cfc3a2b157d6faf95fdf.jpg",
+            "globalPct": 55.3
+        },
+        {
+            "apiName": "ACHIEVEMENT_13",
+            "displayName": "The Silvery Forest Chapter ",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:23:22.000Z",
+            "iconUrl": "433ce9e08dcf553fd1fea2afa1dad2246cdc67b3.jpg",
+            "iconGrayUrl": "0d9af2743eea74cde70d21357bab1ae954addf54.jpg",
+            "globalPct": 55.5
+        },
+        {
+            "apiName": "ACHIEVEMENT_12",
+            "displayName": "Gentle Bite Marks ",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:21:31.000Z",
+            "iconUrl": "a8c90929dafc4d3de3f28d1ed6ec1b9d29ab82ff.jpg",
+            "iconGrayUrl": "22d185500b31186ad6a77775d9c480369982d364.jpg",
+            "globalPct": 55.5
+        },
+        {
+            "apiName": "ACHIEVEMENT_11",
+            "displayName": "Self-Awareness",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:17:33.000Z",
+            "iconUrl": "33af28e73c761867f31dbdb585e953b95b2137e8.jpg",
+            "iconGrayUrl": "bbf362db485e5c558ab4744bf3bf066f821e1b13.jpg",
+            "globalPct": 56.1
+        },
+        {
+            "apiName": "ACHIEVEMENT_9",
+            "displayName": "Sweet Cake Time! ",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:08:47.000Z",
+            "iconUrl": "78e20e736fd46007cb3d04bdee808ee351615d3d.jpg",
+            "iconGrayUrl": "c7e47e6a1caceb9f0e69f4e23d263db0df373c54.jpg",
+            "globalPct": 68.4
+        },
+        {
+            "apiName": "ACHIEVEMENT_6",
+            "displayName": "Visualization",
+            "unlocked": true,
+            "unlockedAt": "2026-12-25T16:08:18.000Z",
+            "iconUrl": "15a019f086dad7b6c57c92484036101fbd18c4b8.jpg",
+            "iconGrayUrl": "7f819cb08fce70eb99de363fafb3af5bea5cd271.jpg",
+            "globalPct": 66.9
+        }
+    ]
+}
