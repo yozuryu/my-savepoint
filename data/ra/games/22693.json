@@ -488,8 +488,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331455",
-            "numAwarded": 160,
-            "numAwardedHardcore": 151,
+            "numAwarded": 161,
+            "numAwardedHardcore": 152,
             "displayOrder": 0,
             "dateEarned": "2026-12-08 11:16:36",
             "dateEarnedHardcore": "2026-12-08 11:16:36"
@@ -672,8 +672,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331469",
-            "numAwarded": 122,
-            "numAwardedHardcore": 114,
+            "numAwarded": 123,
+            "numAwardedHardcore": 115,
             "displayOrder": 0
         },
         "298812": {
@@ -933,11 +933,11 @@
             "title": "Badge II",
             "description": "Defeat Bugsy to obtain the Hive Bage while having all 68 available Pokemon",
             "points": 10,
-            "trueRatio": 30,
+            "trueRatio": 29,
             "type": null,
             "badgeName": "331491",
-            "numAwarded": 117,
-            "numAwardedHardcore": 110,
+            "numAwarded": 118,
+            "numAwardedHardcore": 111,
             "displayOrder": 0
         },
         "298834": {
