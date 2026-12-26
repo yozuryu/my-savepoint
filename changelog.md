@@ -20,6 +20,11 @@ Share cards show more of the game, with seven new designs, one of them painted w
 - new: **Sub-series** in the Series tab
   A bar under a series opens its parts, each with its own games and progress. Final Fantasy has Mainline and Spinoff, Souls has Soulsborne and Souls-like.
 
+### Completions
+
+- fix: **Beaten** covers are flat, in the preview
+  They had a fold drawn down the left side to look like a game box, which showed as a ridge on bright covers.
+
 ### Analytics
 
 - improved: **New** shows when you started and how far you got, in the preview
