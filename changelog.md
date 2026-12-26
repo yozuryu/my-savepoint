@@ -12,6 +12,8 @@ Share cards show more of the game, with seven new designs, one of them painted w
   Steam has an empty picture for some games, like Battlefield 6. The real one is used now, on the pages and the share cards.
 - new: **Beaten markers** for fifteen more games
   Recently played games and the ones on the backlog turn silver when you reach their ending.
+- new: **Trails** series: Trails in the Sky 1st Chapter, Trails into Reverie and Trails through Daybreak
+  They're family library games, so each one appears after it's first played. Daybreak starts a new Calvard group.
 
 ### Analytics
 

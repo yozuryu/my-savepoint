@@ -1306,7 +1306,10 @@
       "steam:748490",
       "steam:991270",
       "steam:1198090",
-      "steam:1668520"
+      "steam:1668520",
+      "steam:3375780",
+      "steam:2138610",
+      "steam:1668540"
     ],
     "showProgress": true,
     "groups": [
@@ -1342,7 +1345,8 @@
           "ra:3568",
           "steam:251150",
           "steam:251290",
-          "steam:436670"
+          "steam:436670",
+          "steam:3375780"
         ]
       },
       {
@@ -1362,7 +1366,15 @@
           "steam:538680",
           "steam:748490",
           "steam:991270",
-          "steam:1198090"
+          "steam:1198090",
+          "steam:1668540"
+        ]
+      },
+      {
+        "id": "calvard",
+        "name": "Calvard",
+        "gameIds": [
+          "steam:2138610"
         ]
       }
     ]
