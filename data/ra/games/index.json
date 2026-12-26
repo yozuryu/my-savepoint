@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-26T09:16:04.304Z"
+        "extractionTimestamp": "2026-12-26T10:16:01.303Z"
     },
     "games": {
         "449": {
@@ -213,8 +213,8 @@
             "consoleId": 5,
             "consoleName": "Game Boy Advance",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 4708,
-            "numDistinctPlayersHardcore": 4708,
+            "numDistinctPlayersCasual": 4709,
+            "numDistinctPlayersHardcore": 4709,
             "numAchievements": 49,
             "numAwardedToUser": 0,
             "numAwardedToUserHardcore": 0,
@@ -2358,8 +2358,8 @@
             "consoleId": 18,
             "consoleName": "Nintendo DS",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 398,
-            "numDistinctPlayersHardcore": 398,
+            "numDistinctPlayersCasual": 399,
+            "numDistinctPlayersHardcore": 399,
             "numAchievements": 93,
             "numAwardedToUser": 75,
             "numAwardedToUserHardcore": 75,

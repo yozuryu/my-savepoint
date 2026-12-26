@@ -2,7 +2,7 @@
     "appId": 4150720,
     "hasAchievements": true,
     "total": 35,
-    "unlocked": 16,
+    "unlocked": 17,
     "gameName": "Drunken Goddess Reflux",
     "achievements": [
         {
@@ -14,7 +14,7 @@
             "iconUrl": "29de09d6e677ee6bea9629688549e37fac774c73.jpg",
             "iconGrayUrl": "b4cc8a015a753b2af6368532b91974f8053923d2.jpg",
             "hidden": false,
-            "globalPct": 97.3
+            "globalPct": 97.4
         },
         {
             "apiName": "TROPHY_02",
@@ -25,7 +25,7 @@
             "iconUrl": "ce7bf23e0b11f7dbf5aaab25c8c91f73c9ee2275.jpg",
             "iconGrayUrl": "271934ad8e32b1a84877ebc886b5408bf3b5fe24.jpg",
             "hidden": false,
-            "globalPct": 97.7
+            "globalPct": 97.8
         },
         {
             "apiName": "TROPHY_03",
@@ -47,7 +47,7 @@
             "iconUrl": "86f4be4bf84ff28915756a1eb5c3e8e06d6ad415.jpg",
             "iconGrayUrl": "5e538154eab5a6beb25eceb92406f52dc4afdbad.jpg",
             "hidden": false,
-            "globalPct": 84.7
+            "globalPct": 84.8
         },
         {
             "apiName": "TROPHY_05",
@@ -73,8 +73,8 @@
         },
         {
             "apiName": "TROPHY_07",
-            "unlocked": false,
-            "unlockedAt": null,
+            "unlocked": true,
+            "unlockedAt": "2026-12-26T09:59:02.000Z",
             "displayName": "RIVEDER LE STELLE",
             "description": "",
             "iconUrl": "95e917667c11015ee99f2b2f2db11ba19a3d83ef.jpg",
@@ -124,7 +124,7 @@
             "iconUrl": "acb3ef7ec06c25c9bc4ee0c1245da2851c439a4c.jpg",
             "iconGrayUrl": "f69a6983b53e847a91d04d5b1933e69c1aa8f6f8.jpg",
             "hidden": true,
-            "globalPct": 13.5
+            "globalPct": 13.6
         },
         {
             "apiName": "TROPHY_12",
@@ -135,7 +135,7 @@
             "iconUrl": "1eaf5a07b17c0326e3648e48753163e0f84fb68c.jpg",
             "iconGrayUrl": "fe8157f823f67f93f2ae3fbfd92b37dca6eb9663.jpg",
             "hidden": true,
-            "globalPct": 31.2
+            "globalPct": 31.3
         },
         {
             "apiName": "TROPHY_13",
@@ -168,7 +168,7 @@
             "iconUrl": "0adb8bbd6c033cef96326da2733d7b37e9e8edc2.jpg",
             "iconGrayUrl": "945d52ab946ea694eff837fb35b1930e2a682270.jpg",
             "hidden": false,
-            "globalPct": 81.4
+            "globalPct": 81.5
         },
         {
             "apiName": "TROPHY_16",
@@ -179,7 +179,7 @@
             "iconUrl": "6fc252d8447051861b880938e0b385d44a54b274.jpg",
             "iconGrayUrl": "8c0af8adf336eaa09aeb2bb74dfa2e8c3f850c57.jpg",
             "hidden": false,
-            "globalPct": 79.7
+            "globalPct": 79.8
         },
         {
             "apiName": "TROPHY_17",
@@ -201,7 +201,7 @@
             "iconUrl": "8507c7183afd340db73725fcb4e4704cf8c0fd77.jpg",
             "iconGrayUrl": "d2f8c636a1f32ae9840065792c73516f4c5d6106.jpg",
             "hidden": false,
-            "globalPct": 47.2
+            "globalPct": 47.3
         },
         {
             "apiName": "TROPHY_19",
@@ -212,7 +212,7 @@
             "iconUrl": "672a2d6087d1964ef6795ec4d0c01f240bd4550c.jpg",
             "iconGrayUrl": "54585942a2d670cd54778a5b555b508af377e40b.jpg",
             "hidden": false,
-            "globalPct": 75.4
+            "globalPct": 75.5
         },
         {
             "apiName": "TROPHY_20",
@@ -223,7 +223,7 @@
             "iconUrl": "9d8cdda04d6ca26fd9159a2e15fcc36ee4ae9f94.jpg",
             "iconGrayUrl": "f07442cec3edf398812c1f6283d0c68a3d4b731c.jpg",
             "hidden": false,
-            "globalPct": 81.7
+            "globalPct": 81.8
         },
         {
             "apiName": "TROPHY_21",
@@ -234,7 +234,7 @@
             "iconUrl": "e398ad2229890d5e45f5424451ab56ff55114081.jpg",
             "iconGrayUrl": "fe96ca094bb37c7ecf9bed27be9d5a6f00f1ec35.jpg",
             "hidden": false,
-            "globalPct": 77.8
+            "globalPct": 77.9
         },
         {
             "apiName": "TROPHY_22",
@@ -245,7 +245,7 @@
             "iconUrl": "0b55ebb1e3457ddc81d433293bb2f55469cc625c.jpg",
             "iconGrayUrl": "466f7820de40eaa128c49ba22f4065cb802ac367.jpg",
             "hidden": false,
-            "globalPct": 75.6
+            "globalPct": 75.7
         },
         {
             "apiName": "TROPHY_23",
@@ -267,7 +267,7 @@
             "iconUrl": "b76a42f10e602480cb1c597e68d9463eb2292037.jpg",
             "iconGrayUrl": "a060c2aff396035ea4a6d90e256bcc2977e79637.jpg",
             "hidden": false,
-            "globalPct": 15.4
+            "globalPct": 15.5
         },
         {
             "apiName": "TROPHY_25",
@@ -289,7 +289,7 @@
             "iconUrl": "31d8f6ebbb3de20de8267c10a04f72ceee821216.jpg",
             "iconGrayUrl": "b9503d4e3d470218f4108d4267b87c5980d1b3a5.jpg",
             "hidden": false,
-            "globalPct": 27.5
+            "globalPct": 27.6
         },
         {
             "apiName": "TROPHY_27",
@@ -322,7 +322,7 @@
             "iconUrl": "8ed6c2108c44cd8e572219b28921da167c6c4324.jpg",
             "iconGrayUrl": "b50db440f92cc4cce1c24685d365ca00407c9693.jpg",
             "hidden": true,
-            "globalPct": 87.3
+            "globalPct": 87.4
         },
         {
             "apiName": "TROPHY_30",
@@ -333,7 +333,7 @@
             "iconUrl": "36c7b2dfbd848dcf977f87be5c4ae8ff751cdafa.jpg",
             "iconGrayUrl": "a8345742e5ac95c8000055d7fc7e4b7d92ff2681.jpg",
             "hidden": true,
-            "globalPct": 66.2
+            "globalPct": 66.3
         },
         {
             "apiName": "TROPHY_31",
@@ -355,7 +355,7 @@
             "iconUrl": "2f102de792bfc3edcb37006e7bb926a86b552312.jpg",
             "iconGrayUrl": "a0de19b841bd306d2f130e26a542402f39712045.jpg",
             "hidden": true,
-            "globalPct": 87.2
+            "globalPct": 87.3
         },
         {
             "apiName": "TROPHY_33",
@@ -377,7 +377,7 @@
             "iconUrl": "a3be109d591ed360d762c386572fe755e69cd02d.jpg",
             "iconGrayUrl": "2345d7ef082a5c786b4884383fc0b8e564f95df6.jpg",
             "hidden": false,
-            "globalPct": 25.2
+            "globalPct": 25.3
         },
         {
             "apiName": "TROPHY_35",
@@ -396,12 +396,21 @@
     "heroUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/0b2e119f292fa34eb765f05684715f3a8cb5812e/library_hero.jpg",
     "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353.jpg",
     "logoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/46dde62ef4c7f12193b0fbb56d7a5a553ec68ec2/logo_2x.png",
-    "playtimeForever": 222,
-    "lastPlayedTs": "2026-12-26T09:35:16.000Z",
+    "playtimeForever": 247,
+    "lastPlayedTs": "2026-12-26T09:59:44.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
-    "lastUnlockedAt": "2026-12-25T14:17:42.000Z",
-    "lastUnlockName": "Leviavit",
+    "lastUnlockedAt": "2026-12-26T09:59:02.000Z",
+    "lastUnlockName": "RIVEDER LE STELLE",
     "preview": [
+        {
+            "apiName": "TROPHY_07",
+            "displayName": "RIVEDER LE STELLE",
+            "unlocked": true,
+            "unlockedAt": "2026-12-26T09:59:02.000Z",
+            "iconUrl": "95e917667c11015ee99f2b2f2db11ba19a3d83ef.jpg",
+            "iconGrayUrl": "d40e9ba6733777ca42620bec0cea808f0b7e47d5.jpg",
+            "globalPct": 40.1
+        },
         {
             "apiName": "TROPHY_18",
             "displayName": "Leviavit",
@@ -409,7 +418,7 @@
             "unlockedAt": "2026-12-25T14:17:42.000Z",
             "iconUrl": "8507c7183afd340db73725fcb4e4704cf8c0fd77.jpg",
             "iconGrayUrl": "d2f8c636a1f32ae9840065792c73516f4c5d6106.jpg",
-            "globalPct": 47.2
+            "globalPct": 47.3
         },
         {
             "apiName": "TROPHY_33",
@@ -427,7 +436,7 @@
             "unlockedAt": "2026-12-19T13:12:26.000Z",
             "iconUrl": "36c7b2dfbd848dcf977f87be5c4ae8ff751cdafa.jpg",
             "iconGrayUrl": "a8345742e5ac95c8000055d7fc7e4b7d92ff2681.jpg",
-            "globalPct": 66.2
+            "globalPct": 66.3
         },
         {
             "apiName": "TROPHY_16",
@@ -436,7 +445,7 @@
             "unlockedAt": "2026-12-18T14:50:44.000Z",
             "iconUrl": "6fc252d8447051861b880938e0b385d44a54b274.jpg",
             "iconGrayUrl": "8c0af8adf336eaa09aeb2bb74dfa2e8c3f850c57.jpg",
-            "globalPct": 79.7
+            "globalPct": 79.8
         },
         {
             "apiName": "TROPHY_22",
@@ -445,16 +454,7 @@
             "unlockedAt": "2026-12-18T07:55:49.000Z",
             "iconUrl": "0b55ebb1e3457ddc81d433293bb2f55469cc625c.jpg",
             "iconGrayUrl": "466f7820de40eaa128c49ba22f4065cb802ac367.jpg",
-            "globalPct": 75.6
-        },
-        {
-            "apiName": "TROPHY_21",
-            "displayName": "Belphemead",
-            "unlocked": true,
-            "unlockedAt": "2026-12-18T07:54:08.000Z",
-            "iconUrl": "e398ad2229890d5e45f5424451ab56ff55114081.jpg",
-            "iconGrayUrl": "fe96ca094bb37c7ecf9bed27be9d5a6f00f1ec35.jpg",
-            "globalPct": 77.8
+            "globalPct": 75.7
         }
     ]
 }

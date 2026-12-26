@@ -91,7 +91,7 @@
             "iconUrl": "ebeb44b36cccac79674b0bb07c2383f1940ef2d4.jpg",
             "iconGrayUrl": "1092b2c48ac34be5d6f7b7b91f85fa6d80e0b9b7.jpg",
             "hidden": false,
-            "globalPct": 31.9
+            "globalPct": 31.8
         },
         {
             "apiName": "COMPLETE_STORYEVENT9",
@@ -179,7 +179,7 @@
             "iconUrl": "18fa9ff2ebee11ca70cee77edaecc4dc9d29407b.jpg",
             "iconGrayUrl": "67e864b3ee9579e7221e6698a9d99b2cf32bc5c5.jpg",
             "hidden": false,
-            "globalPct": 6
+            "globalPct": 5.9
         },
         {
             "apiName": "ALL_VEHICLE_RACES",
@@ -190,7 +190,7 @@
             "iconUrl": "39a07e55f71a925b55a92272dfb6309e8a6143ca.jpg",
             "iconGrayUrl": "be4cf0e4883fd0161ff13cdb8e92fb300cb5d323.jpg",
             "hidden": false,
-            "globalPct": 6.3
+            "globalPct": 6.2
         },
         {
             "apiName": "ALL_POLICE_CHALLENGES",
@@ -421,7 +421,7 @@
             "iconUrl": "ad86ca01f55ea1d7a6098ddba7a27620e7c9590e.jpg",
             "iconGrayUrl": "7fe2254700b9f666f53269c7860223ddcd0906b6.jpg",
             "hidden": false,
-            "globalPct": 13
+            "globalPct": 12.9
         },
         {
             "apiName": "10_BOOST_RAMPS_IN_TAXI_WITH_PASSENGER",

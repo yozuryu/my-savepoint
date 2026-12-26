@@ -1,5 +1,5 @@
 {
-"metadata": {"generatedAt":"2026-12-26T07:29:16.085Z","year":2026,"count":223},
+"metadata": {"generatedAt":"2026-12-26T10:17:19.764Z","year":2026,"count":224},
 "unlocks": [
 {"t":"2026-01-16T09:44:02Z","g":2235440,"a":"3","n":"Zipp","r":26.1},
 {"t":"2026-01-16T10:25:15Z","g":2235440,"a":"4","n":"Misty","r":24},
@@ -223,5 +223,6 @@
 {"t":"2026-12-25T16:17:33Z","g":2873080,"a":"ACHIEVEMENT_11","n":"Self-Awareness","r":56.1},
 {"t":"2026-12-25T16:21:31Z","g":2873080,"a":"ACHIEVEMENT_12","n":"Gentle Bite Marks ","r":55.5},
 {"t":"2026-12-25T16:23:22Z","g":2873080,"a":"ACHIEVEMENT_13","n":"The Silvery Forest Chapter ","r":55.5},
-{"t":"2026-12-25T16:25:43Z","g":2873080,"a":"ACHIEVEMENT_14","n":"Heart-Pounding Adventure","r":55.3}
+{"t":"2026-12-25T16:25:43Z","g":2873080,"a":"ACHIEVEMENT_14","n":"Heart-Pounding Adventure","r":55.3},
+{"t":"2026-12-26T09:59:02Z","g":4150720,"a":"TROPHY_07","n":"RIVEDER LE STELLE","r":40.1}
 ]}

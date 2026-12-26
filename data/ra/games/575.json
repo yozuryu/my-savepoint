@@ -4,8 +4,8 @@
     "consoleId": 5,
     "consoleName": "Game Boy Advance",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 4708,
-    "numDistinctPlayersHardcore": 4708,
+    "numDistinctPlayersCasual": 4709,
+    "numDistinctPlayersHardcore": 4709,
     "numAchievements": 49,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -62,7 +62,7 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "144702",
-            "numAwarded": 3133,
+            "numAwarded": 3134,
             "numAwardedHardcore": 1766,
             "displayOrder": 12
         },
@@ -86,7 +86,7 @@
             "trueRatio": 10,
             "type": "progression",
             "badgeName": "144692",
-            "numAwarded": 3652,
+            "numAwarded": 3653,
             "numAwardedHardcore": 2026,
             "displayOrder": 1
         },
