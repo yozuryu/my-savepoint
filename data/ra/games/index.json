@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-26T08:16:01.532Z"
+        "extractionTimestamp": "2026-12-26T09:16:04.304Z"
     },
     "games": {
         "449": {
@@ -2936,8 +2936,8 @@
             "consoleId": 11,
             "consoleName": "Master System",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 424,
-            "numDistinctPlayersHardcore": 424,
+            "numDistinctPlayersCasual": 423,
+            "numDistinctPlayersHardcore": 423,
             "numAchievements": 11,
             "numAwardedToUser": 0,
             "numAwardedToUserHardcore": 0,

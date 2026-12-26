@@ -47,7 +47,7 @@
             "iconUrl": "02285b1970ee67fc8e26dc0b5f048f1ce4578e7d.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 84.1
+            "globalPct": 84.2
         },
         {
             "apiName": "A05_DripCreature",
@@ -69,7 +69,7 @@
             "iconUrl": "bc58e071e58ac9e5ca2797f2969fadcdec9fb038.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 34
+            "globalPct": 33.9
         },
         {
             "apiName": "A07_BoatUpgrade",
@@ -80,7 +80,7 @@
             "iconUrl": "f4237c00b430233fd4cdbca4350dc37a07fc82ba.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 85.1
+            "globalPct": 85.2
         },
         {
             "apiName": "A08_Boss2",
@@ -91,7 +91,7 @@
             "iconUrl": "dac3b88201a5d24704692af43b62f29a4a639843.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 80.8
+            "globalPct": 80.9
         },
         {
             "apiName": "A09_BurntCreature",
@@ -102,7 +102,7 @@
             "iconUrl": "5ad1884e2ecbeaf019e4eade2cf34ef62106a922.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 48.1
+            "globalPct": 48.2
         },
         {
             "apiName": "A10_EatMiniBoss",
@@ -113,7 +113,7 @@
             "iconUrl": "09cd177f7515ba9d693b6c2ebf7ed8bc2794b4d9.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 24.6
+            "globalPct": 24.7
         },
         {
             "apiName": "A11_KillscoreMultiplier",
@@ -135,7 +135,7 @@
             "iconUrl": "a55985a010ece627f4dff09393720b4c4e79d369.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 65.2
+            "globalPct": 65.3
         },
         {
             "apiName": "A13_Boss3",
@@ -157,7 +157,7 @@
             "iconUrl": "1522c6c670294903e081b891472540313e050587.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 79
+            "globalPct": 79.1
         },
         {
             "apiName": "A15_SellWorth",
@@ -168,7 +168,7 @@
             "iconUrl": "82b360170155e88b25173c34c4540215c4d75b94.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 20
+            "globalPct": 20.1
         },
         {
             "apiName": "A16_AllCreatures",
@@ -179,7 +179,7 @@
             "iconUrl": "4031100910abf99aa0482464a06991bc9273e417.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 16.3
+            "globalPct": 16.4
         },
         {
             "apiName": "A17_Roulette",
@@ -201,7 +201,7 @@
             "iconUrl": "fb6197d91ad32488087439f861627f4757b03077.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 67.1
+            "globalPct": 67.2
         },
         {
             "apiName": "A19_AllAttachments",
@@ -212,7 +212,7 @@
             "iconUrl": "588da3b50c3fa6eb15a43e0a74d7531fc88373e0.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 60.9
+            "globalPct": 61
         },
         {
             "apiName": "A20_Boss4",
@@ -289,7 +289,7 @@
             "iconUrl": "fcb224953994284c7f14c237460c8e8b3ff4f3d0.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 36.3
+            "globalPct": 36.4
         },
         {
             "apiName": "A27_Speedrunner",
@@ -322,7 +322,7 @@
             "iconUrl": "ec4cf0382f82ce1b2a603c436c6e388316bd02ce.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 25.1
+            "globalPct": 24.7
         },
         {
             "apiName": "A30_EquipBow",
@@ -333,7 +333,7 @@
             "iconUrl": "57d3cc31607d6c7532174c784e5be3ee7c51687b.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 9.8
+            "globalPct": 9.7
         },
         {
             "apiName": "A31_MoneyInABottle",
@@ -344,7 +344,7 @@
             "iconUrl": "05b417a939ac2c4e6ddcece2a3e694b59b4e7a45.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
             "hidden": false,
-            "globalPct": 20.9
+            "globalPct": 20.6
         }
     ],
     "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg",
@@ -364,7 +364,7 @@
             "unlockedAt": "2026-12-18T10:17:28.000Z",
             "iconUrl": "02285b1970ee67fc8e26dc0b5f048f1ce4578e7d.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-            "globalPct": 84.1
+            "globalPct": 84.2
         },
         {
             "apiName": "A09_BurntCreature",
@@ -373,7 +373,7 @@
             "unlockedAt": "2026-12-18T09:53:24.000Z",
             "iconUrl": "5ad1884e2ecbeaf019e4eade2cf34ef62106a922.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-            "globalPct": 48.1
+            "globalPct": 48.2
         },
         {
             "apiName": "A06_FlyingBoat",
@@ -382,7 +382,7 @@
             "unlockedAt": "2026-12-18T09:38:36.000Z",
             "iconUrl": "bc58e071e58ac9e5ca2797f2969fadcdec9fb038.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-            "globalPct": 34
+            "globalPct": 33.9
         },
         {
             "apiName": "A08_Boss2",
@@ -391,7 +391,7 @@
             "unlockedAt": "2026-12-18T09:36:12.000Z",
             "iconUrl": "dac3b88201a5d24704692af43b62f29a4a639843.jpg",
             "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-            "globalPct": 80.8
+            "globalPct": 80.9
         },
         {
             "apiName": "A01_FirstCreature",
