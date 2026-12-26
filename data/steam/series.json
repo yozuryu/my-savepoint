@@ -67,7 +67,10 @@
       359870,
       595520,
       292120,
-      2515020
+      2515020,
+      1462040,
+      2909400,
+      1358700
     ],
     "showProgress": true,
     "coverGameId": 595520,
@@ -87,10 +90,19 @@
         ]
       },
       {
+        "id": "ff7-universe",
+        "name": "FF7 Universe",
+        "gameIds": [
+          1462040,
+          2909400
+        ]
+      },
+      {
         "id": "spinoff",
         "name": "Spinoff",
         "gameIds": [
-          340170
+          340170,
+          1358700
         ]
       }
     ]
@@ -213,7 +225,31 @@
       999020
     ],
     "showProgress": true,
-    "coverGameId": 363440
+    "coverGameId": 363440,
+    "groups": [
+      {
+        "id": "classic",
+        "name": "Classic",
+        "gameIds": [
+          742300,
+          363440
+        ]
+      },
+      {
+        "id": "mega-man-x",
+        "name": "Mega Man X",
+        "gameIds": [
+          743890
+        ]
+      },
+      {
+        "id": "zero-zx",
+        "name": "Zero / ZX",
+        "gameIds": [
+          999020
+        ]
+      }
+    ]
   },
   {
     "id": "staacf7a74",
@@ -384,6 +420,17 @@
     "coverGameId": 2238900
   },
   {
+    "id": "staaspbob1",
+    "name": "SpongeBob SquarePants",
+    "gameIds": [
+      969990,
+      1282150,
+      2322380,
+      2479650
+    ],
+    "showProgress": true
+  },
+  {
     "id": "staadb2acf",
     "name": "Supergiant Games",
     "gameIds": [
@@ -403,7 +450,8 @@
       429660,
       372360,
       738540,
-      351970
+      351970,
+      2530980
     ],
     "showProgress": true,
     "coverGameId": 738540

@@ -44,5 +44,16 @@
     ],
     "showProgress": true,
     "coverGameId": 1835926818
+  },
+  {
+    "id": "xbaasouls1",
+    "name": "Souls",
+    "gameIds": [
+      790047319,
+      1892245301,
+      1679589975,
+      1682965706
+    ],
+    "showProgress": true
   }
 ]
