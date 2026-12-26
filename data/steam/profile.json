@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2026-12-26T09:17:00.971Z"
+        "extractionTimestamp": "2026-12-26T09:47:01.038Z"
     },
     "profile": {
         "steamId": "76561198188939413",
@@ -13,7 +13,7 @@
     },
     "stats": {
         "totalGames": 1308,
-        "totalPlaytimeMin": 355116,
+        "totalPlaytimeMin": 355146,
         "totalPlaytimeHrs": 5919,
         "gamesWithPlaytime": 829,
         "totalAchievements": 10528,
@@ -27,11 +27,11 @@
         {
             "appId": 4150720,
             "name": "Drunken Goddess Reflux",
-            "playtime2Weeks": 167,
-            "playtimeForever": 192,
+            "playtime2Weeks": 197,
+            "playtimeForever": 222,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
             "storeUrl": "https://store.steampowered.com/app/4150720",
-            "lastPlayedTs": "2026-12-26T09:05:15.000Z",
+            "lastPlayedTs": "2026-12-26T09:35:16.000Z",
             "achUnlocked": 16,
             "achTotal": 35,
             "headerUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg"
@@ -129,11 +129,11 @@
     "mostRecentGame": {
         "appId": 4150720,
         "name": "Drunken Goddess Reflux",
-        "playtime2Weeks": 167,
-        "playtimeForever": 192,
+        "playtime2Weeks": 197,
+        "playtimeForever": 222,
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
         "storeUrl": "https://store.steampowered.com/app/4150720",
-        "lastPlayedTs": "2026-12-26T09:05:15.000Z"
+        "lastPlayedTs": "2026-12-26T09:35:16.000Z"
     },
     "mostRecentUnlock": {
         "appId": 2873080,
@@ -143,7 +143,7 @@
         "description": "Time to bid farewell to the Silvery Forest",
         "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2873080/3b707e872a6df5372342908427e945dc4db0af4e.jpg",
         "unlockedAt": "2026-12-25T16:25:43.000Z",
-        "globalPct": 55.4
+        "globalPct": 55.3
     },
     "perfectGames": [
         {

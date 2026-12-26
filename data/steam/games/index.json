@@ -40337,7 +40337,7 @@
                     "unlockedAt": "2026-12-18T14:35:02.000Z",
                     "iconUrl": "7f64d3ed8a5d629f8b864e287a1cea50c5cfd6e4.jpg",
                     "iconGrayUrl": "d02a47d3da268cf8a942fb42e8c5adda03670af5.jpg",
-                    "globalPct": 95.4
+                    "globalPct": 95.3
                 },
                 {
                     "apiName": "NEW_ACHIEVEMENT_1_0",
@@ -40405,7 +40405,7 @@
                     "unlockedAt": "2026-12-25T16:25:43.000Z",
                     "iconUrl": "3b707e872a6df5372342908427e945dc4db0af4e.jpg",
                     "iconGrayUrl": "b7c4801810f5a77510f1cfc3a2b157d6faf95fdf.jpg",
-                    "globalPct": 55.4
+                    "globalPct": 55.3
                 },
                 {
                     "apiName": "ACHIEVEMENT_13",
@@ -40423,7 +40423,7 @@
                     "unlockedAt": "2026-12-25T16:21:31.000Z",
                     "iconUrl": "a8c90929dafc4d3de3f28d1ed6ec1b9d29ab82ff.jpg",
                     "iconGrayUrl": "22d185500b31186ad6a77775d9c480369982d364.jpg",
-                    "globalPct": 55.6
+                    "globalPct": 55.5
                 },
                 {
                     "apiName": "ACHIEVEMENT_11",
@@ -40432,7 +40432,7 @@
                     "unlockedAt": "2026-12-25T16:17:33.000Z",
                     "iconUrl": "33af28e73c761867f31dbdb585e953b95b2137e8.jpg",
                     "iconGrayUrl": "bbf362db485e5c558ab4744bf3bf066f821e1b13.jpg",
-                    "globalPct": 56.2
+                    "globalPct": 56.1
                 },
                 {
                     "apiName": "ACHIEVEMENT_9",
@@ -40441,7 +40441,7 @@
                     "unlockedAt": "2026-12-25T16:08:47.000Z",
                     "iconUrl": "78e20e736fd46007cb3d04bdee808ee351615d3d.jpg",
                     "iconGrayUrl": "c7e47e6a1caceb9f0e69f4e23d263db0df373c54.jpg",
-                    "globalPct": 68.5
+                    "globalPct": 68.4
                 },
                 {
                     "apiName": "ACHIEVEMENT_6",
@@ -40477,7 +40477,7 @@
                     "unlockedAt": "2026-12-18T10:17:28.000Z",
                     "iconUrl": "02285b1970ee67fc8e26dc0b5f048f1ce4578e7d.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 84.2
+                    "globalPct": 84.1
                 },
                 {
                     "apiName": "A09_BurntCreature",
@@ -40486,7 +40486,7 @@
                     "unlockedAt": "2026-12-18T09:53:24.000Z",
                     "iconUrl": "5ad1884e2ecbeaf019e4eade2cf34ef62106a922.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 48.2
+                    "globalPct": 48.1
                 },
                 {
                     "apiName": "A06_FlyingBoat",
@@ -40495,7 +40495,7 @@
                     "unlockedAt": "2026-12-18T09:38:36.000Z",
                     "iconUrl": "bc58e071e58ac9e5ca2797f2969fadcdec9fb038.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 33.9
+                    "globalPct": 34
                 },
                 {
                     "apiName": "A08_Boss2",
@@ -40504,7 +40504,7 @@
                     "unlockedAt": "2026-12-18T09:36:12.000Z",
                     "iconUrl": "dac3b88201a5d24704692af43b62f29a4a639843.jpg",
                     "iconGrayUrl": "3727baefa751dda2084dae0a78e725c1f18d1b79.jpg",
-                    "globalPct": 80.9
+                    "globalPct": 80.8
                 },
                 {
                     "apiName": "A01_FirstCreature",
@@ -40537,8 +40537,8 @@
             "heroUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/0b2e119f292fa34eb765f05684715f3a8cb5812e/library_hero.jpg",
             "capsuleUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/3ca56a2811ea278b3ffd429d8b45bc8ab3933e53/capsule_616x353.jpg",
             "logoUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/46dde62ef4c7f12193b0fbb56d7a5a553ec68ec2/logo_2x.png",
-            "playtimeForever": 192,
-            "lastPlayedTs": "2026-12-26T09:05:15.000Z",
+            "playtimeForever": 222,
+            "lastPlayedTs": "2026-12-26T09:35:16.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
             "lastUnlockedAt": "2026-12-25T14:17:42.000Z",
             "lastUnlockName": "Leviavit",
@@ -40550,7 +40550,7 @@
                     "unlockedAt": "2026-12-25T14:17:42.000Z",
                     "iconUrl": "8507c7183afd340db73725fcb4e4704cf8c0fd77.jpg",
                     "iconGrayUrl": "d2f8c636a1f32ae9840065792c73516f4c5d6106.jpg",
-                    "globalPct": 47.3
+                    "globalPct": 47.2
                 },
                 {
                     "apiName": "TROPHY_33",
@@ -40559,7 +40559,7 @@
                     "unlockedAt": "2026-12-19T13:20:11.000Z",
                     "iconUrl": "97e7b7b448597fbe288419cefeb42a5f24b914b3.jpg",
                     "iconGrayUrl": "0939739f84e03ecfe502c305f6682c3256d403ab.jpg",
-                    "globalPct": 72.4
+                    "globalPct": 72.3
                 },
                 {
                     "apiName": "TROPHY_30",
@@ -40568,7 +40568,7 @@
                     "unlockedAt": "2026-12-19T13:12:26.000Z",
                     "iconUrl": "36c7b2dfbd848dcf977f87be5c4ae8ff751cdafa.jpg",
                     "iconGrayUrl": "a8345742e5ac95c8000055d7fc7e4b7d92ff2681.jpg",
-                    "globalPct": 66.4
+                    "globalPct": 66.2
                 },
                 {
                     "apiName": "TROPHY_16",
@@ -40577,7 +40577,7 @@
                     "unlockedAt": "2026-12-18T14:50:44.000Z",
                     "iconUrl": "6fc252d8447051861b880938e0b385d44a54b274.jpg",
                     "iconGrayUrl": "8c0af8adf336eaa09aeb2bb74dfa2e8c3f850c57.jpg",
-                    "globalPct": 79.8
+                    "globalPct": 79.7
                 },
                 {
                     "apiName": "TROPHY_22",
@@ -40586,7 +40586,7 @@
                     "unlockedAt": "2026-12-18T07:55:49.000Z",
                     "iconUrl": "0b55ebb1e3457ddc81d433293bb2f55469cc625c.jpg",
                     "iconGrayUrl": "466f7820de40eaa128c49ba22f4065cb802ac367.jpg",
-                    "globalPct": 75.8
+                    "globalPct": 75.6
                 },
                 {
                     "apiName": "TROPHY_21",
@@ -40595,7 +40595,7 @@
                     "unlockedAt": "2026-12-18T07:54:08.000Z",
                     "iconUrl": "e398ad2229890d5e45f5424451ab56ff55114081.jpg",
                     "iconGrayUrl": "fe96ca094bb37c7ecf9bed27be9d5a6f00f1ec35.jpg",
-                    "globalPct": 78
+                    "globalPct": 77.8
                 }
             ]
         }
