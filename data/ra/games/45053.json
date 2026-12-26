@@ -502,8 +502,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734488",
-            "numAwarded": 3217,
-            "numAwardedHardcore": 3217,
+            "numAwarded": 3218,
+            "numAwardedHardcore": 3218,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 06:28:26",
             "dateEarnedHardcore": "2026-10-10 06:28:26"
@@ -544,8 +544,8 @@
             "trueRatio": 11,
             "type": null,
             "badgeName": "734491",
-            "numAwarded": 2519,
-            "numAwardedHardcore": 2519,
+            "numAwarded": 2520,
+            "numAwardedHardcore": 2520,
             "displayOrder": 0,
             "dateEarned": "2026-10-18 03:01:57",
             "dateEarnedHardcore": "2026-10-18 03:01:57"
@@ -934,8 +934,8 @@
             "trueRatio": 13,
             "type": "progression",
             "badgeName": "734522",
-            "numAwarded": 2028,
-            "numAwardedHardcore": 2028,
+            "numAwarded": 2029,
+            "numAwardedHardcore": 2029,
             "displayOrder": 0
         },
         "642641": {
@@ -955,11 +955,11 @@
             "title": "Eternal Cycle",
             "description": "Reach prestige 10",
             "points": 25,
-            "trueRatio": 34,
+            "trueRatio": 33,
             "type": "win_condition",
             "badgeName": "734524",
-            "numAwarded": 1930,
-            "numAwardedHardcore": 1930,
+            "numAwarded": 1932,
+            "numAwardedHardcore": 1932,
             "displayOrder": 0
         },
         "642643": {
@@ -1114,8 +1114,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "734536",
-            "numAwarded": 1977,
-            "numAwardedHardcore": 1977,
+            "numAwarded": 1978,
+            "numAwardedHardcore": 1978,
             "displayOrder": 0
         },
         "642655": {
@@ -1162,8 +1162,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "734540",
-            "numAwarded": 1935,
-            "numAwardedHardcore": 1935,
+            "numAwarded": 1936,
+            "numAwardedHardcore": 1936,
             "displayOrder": 0
         },
         "642659": {
@@ -1212,8 +1212,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "734544",
-            "numAwarded": 2221,
-            "numAwardedHardcore": 2221,
+            "numAwarded": 2222,
+            "numAwardedHardcore": 2222,
             "displayOrder": 0
         },
         "642663": {
@@ -1296,8 +1296,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "734551",
-            "numAwarded": 2010,
-            "numAwardedHardcore": 2010,
+            "numAwarded": 2011,
+            "numAwardedHardcore": 2011,
             "displayOrder": 0
         },
         "642670": {
@@ -1370,8 +1370,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "734557",
-            "numAwarded": 1958,
-            "numAwardedHardcore": 1958,
+            "numAwarded": 1959,
+            "numAwardedHardcore": 1959,
             "displayOrder": 0
         },
         "642676": {
@@ -1382,8 +1382,8 @@
             "trueRatio": 13,
             "type": null,
             "badgeName": "734558",
-            "numAwarded": 1919,
-            "numAwardedHardcore": 1919,
+            "numAwarded": 1920,
+            "numAwardedHardcore": 1920,
             "displayOrder": 0
         },
         "642685": {
@@ -1430,8 +1430,8 @@
             "trueRatio": 13,
             "type": null,
             "badgeName": "734570",
-            "numAwarded": 1879,
-            "numAwardedHardcore": 1879,
+            "numAwarded": 1880,
+            "numAwardedHardcore": 1880,
             "displayOrder": 0
         },
         "642689": {
@@ -1439,11 +1439,11 @@
             "title": "Diamond Champion",
             "description": "Clear Diamond Stage 10",
             "points": 25,
-            "trueRatio": 37,
+            "trueRatio": 36,
             "type": null,
             "badgeName": "734571",
-            "numAwarded": 1666,
-            "numAwardedHardcore": 1666,
+            "numAwarded": 1668,
+            "numAwardedHardcore": 1668,
             "displayOrder": 0
         },
         "642690": {
@@ -1502,8 +1502,8 @@
             "trueRatio": 16,
             "type": null,
             "badgeName": "734576",
-            "numAwarded": 1403,
-            "numAwardedHardcore": 1403,
+            "numAwarded": 1404,
+            "numAwardedHardcore": 1404,
             "displayOrder": 0
         },
         "642695": {
@@ -1538,8 +1538,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "734579",
-            "numAwarded": 1977,
-            "numAwardedHardcore": 1977,
+            "numAwarded": 1978,
+            "numAwardedHardcore": 1978,
             "displayOrder": 0
         },
         "642698": {
@@ -1550,8 +1550,8 @@
             "trueRatio": 13,
             "type": null,
             "badgeName": "734580",
-            "numAwarded": 1871,
-            "numAwardedHardcore": 1871,
+            "numAwarded": 1872,
+            "numAwardedHardcore": 1872,
             "displayOrder": 0
         },
         "642699": {
@@ -1736,8 +1736,8 @@
             "trueRatio": 34,
             "type": null,
             "badgeName": "734594",
-            "numAwarded": 1881,
-            "numAwardedHardcore": 1881,
+            "numAwarded": 1882,
+            "numAwardedHardcore": 1882,
             "displayOrder": 0
         },
         "642713": {
@@ -1996,8 +1996,8 @@
             "trueRatio": 14,
             "type": null,
             "badgeName": "738533",
-            "numAwarded": 1704,
-            "numAwardedHardcore": 1704,
+            "numAwarded": 1705,
+            "numAwardedHardcore": 1705,
             "displayOrder": 0
         },
         "646408": {
