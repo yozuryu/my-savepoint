@@ -2,10 +2,17 @@
 
 ## v26.12.26
 
-Share cards show more of the game, with seven new designs, one of them painted with your own badges
+The next design of the whole site is ready to try with a switch, and share cards show more of the game
+
+### RetroAchievements
+
+- new: **Preview** button: the next design of the profile, starting from your games
+  Every tab opens on the art of one game: last played, closest to done, the latest unlock, the series you played last, or a pick of the day from the watchlist. Home shows your systems, Library replaces Recent and Progress. One switch covers the whole site.
 
 ### Steam
 
+- new: **Preview** button: the next design of the profile, starting from your games
+  The last played game fills the top with its art and logo. Library holds every game with covers, the Backlog opens on the game to play next, and Activity lists each day with its sessions and unlocks.
 - fix: **Banners** always come in English
   A game whose banner Steam had moved could show a translated one, like Bob Esponja for SpongeBob.
 - fix: **Covers and banners** no longer show up as a plain grey picture
@@ -17,13 +24,25 @@ Share cards show more of the game, with seven new designs, one of them painted w
 
 ### Xbox
 
+- new: **Preview** button: the next design of the profile, starting from your games
+  Posters throughout, the rarest unlocks and the gamerscore earned each year on Home, and every unlock since the first one in Activity.
 - new: **Sub-series** in the Series tab
   A bar under a series opens its parts, each with its own games and progress. Final Fantasy has Mainline and Spinoff, Souls has Soulsborne and Souls-like.
+
+### Hub
+
+- new: **Preview** button: the next design of the hub, opening on the game you're playing
+  Its art fills the top of the screen, with every other game you're playing in a row below. Tap one to switch. Next up, Backlog, On this day and Series follow as strips of art. The button turns the next design on for the hub, the profiles, Activity, Series and the Changelog at once, and your device remembers it.
 
 ### Completions
 
 - fix: **Beaten** covers are flat, in the preview
   They had a fold drawn down the left side to look like a game box, which showed as a ridge on bright covers.
+
+### Activity
+
+- new: **Preview** button: play time and unlocks in one style, with each game's art
+  Your last 14 days stand at the top as bars, and a tap on a day shows only that day. A game played in several sessions lists them in place, and one played for days in a row shows its picture once with a line down its days.
 
 ### Analytics
 
@@ -37,6 +56,8 @@ Share cards show more of the game, with seven new designs, one of them painted w
 
 ### Structure
 
+- new: **Series** and **Changelog** pages have the Preview too
+  Series opens on the series you played last with all its games, and the Changelog can show one page's changes only.
 - improved: **Series** match between the shared list and each platform
   New SpongeBob series on RetroAchievements and Steam, Harry Potter on RetroAchievements, Ninja Theory on Steam and Souls on Xbox, sub-series for four more series, and Kaze no Densetsu Xanadu II in Dragon Slayer. Backlog games are in their series too, and appear once played.
 - new: **Monster Hunter** series on Steam: World, Rise, Stories and Stories 2

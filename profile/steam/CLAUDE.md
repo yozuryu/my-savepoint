@@ -1,5 +1,7 @@
 # Steam Profile — Page Context
 
+**Two designs on one page:** everything below is the current one. The Preview button swaps in `assets/console-preview.js`, fed by `con` / `pvGames` in `app.js`; see the root CLAUDE.md, "Preview build". When you change what this page loads, check that the preview still gets it.
+
 ## Data Sources
 - `../../data/steam/profile.json` — fetched on mount
 - `../../data/steam/games/index.json` — fetched when any game tab opens (~200KB, no `achievements[]`)

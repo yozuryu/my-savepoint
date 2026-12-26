@@ -1,5 +1,7 @@
 # Changelog — Page Context
 
+**Two designs on one page:** everything below is the current one; the Preview button swaps in `preview.js` (fed by `c` in `app.js`; its page filter and open releases live there). See the root CLAUDE.md, "Preview build".
+
 ## Data Source
 Fetches `../changelog.md` as raw text and parses it client-side.
 

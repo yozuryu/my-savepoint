@@ -1,5 +1,7 @@
 # Activity — Page Context
 
+**Two designs on one page:** everything below is the current one; the Preview button swaps in `preview.js` (fed by `c` in `app.js`). See the root CLAUDE.md, "Preview build".
+
 ## Three views
 One page, three views switched by the segmented control in the header (**Playtime | Unlocks | Playing**; on mobile it's its own full-width row under the title). Playtime comes first and is the default (2026-12-05, was Unlocks): it's what the owner opens the page for, and it has more to show. The view is kept in the URL (`?view=unlocks` / `?view=playing`, absent = playtime; the old `?view=achievements` and `?view=playtime` still work) with `history.replaceState`. Internally the Unlocks view's id is still `achievements`. Achievements and Playtime share the same layout (filter → summary card → timeline), the platform filter and the selected day; only the metric changes. Switching view clears the selected day, and the Xbox filter falls back to All in Playtime and Playing (both are measured in play time, which Xbox doesn't report; Playtime shows Xbox n/a in the split).
 

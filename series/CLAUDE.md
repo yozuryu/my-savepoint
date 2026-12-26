@@ -1,5 +1,7 @@
 # Series — Page Context
 
+**Two designs on one page:** everything below is the current one; the Preview button swaps in `preview.js` (fed by `c` in `app.js`). See the root CLAUDE.md, "Preview build".
+
 The shared series page: series across RA, Steam and Xbox (root CLAUDE.md "Shared Series").
 
 ## Data

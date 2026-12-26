@@ -19,7 +19,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/aa7bed7356f6705718a75dda26c26614.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/aa7bed7356f6705718a75dda26c26614.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "60%"
       }
     },
     "575": {
@@ -37,7 +38,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/b1fb3726a5a825732f9a25e210426c4a.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b1fb3726a5a825732f9a25e210426c4a.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "49%"
       }
     },
     "676": {
@@ -55,7 +57,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/781875806d0ec961e50faa879b057e97.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/781875806d0ec961e50faa879b057e97.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "67%"
       }
     },
     "767": {
@@ -73,7 +76,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/13f3ecd206c16237a08f8bcb26bce977.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/13f3ecd206c16237a08f8bcb26bce977.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "76%"
       }
     },
     "782": {
@@ -91,7 +95,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/7ed94938c403c962c1798fe420759807.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/7ed94938c403c962c1798fe420759807.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "43%"
       }
     },
     "1275": {
@@ -102,7 +107,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/14db62200d8bf46551aa214accafe1df.jpg",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/14db62200d8bf46551aa214accafe1df.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "83%"
       },
       "grid": {
         "id": 751124,
@@ -127,7 +133,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/cfb931bdc872cb2a5a7090e658f692a3.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/cfb931bdc872cb2a5a7090e658f692a3.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "97%"
       }
     },
     "2588": {
@@ -145,7 +152,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/201d7288b4c18a679e48b31c72c30ded.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/201d7288b4c18a679e48b31c72c30ded.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "49%"
       }
     },
     "2589": {
@@ -163,7 +171,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/73618455b2f727ad8fe055241b6b06bd.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/73618455b2f727ad8fe055241b6b06bd.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "90%"
       }
     },
     "2873": {
@@ -181,7 +190,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/088d6dc6ddb3113e9b902711ccdfafef.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/088d6dc6ddb3113e9b902711ccdfafef.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "50%"
       }
     },
     "2883": {
@@ -199,7 +209,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/bc294f4e5c13bf55b22c1e23bc73b886.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/bc294f4e5c13bf55b22c1e23bc73b886.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "48%"
       }
     },
     "3298": {
@@ -217,7 +228,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/f9b3c89e72f516ad3bc070bf8d8b4568.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f9b3c89e72f516ad3bc070bf8d8b4568.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "97%"
       }
     },
     "3517": {
@@ -235,7 +247,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/89a8ae08de7257e4f03aa0ff0ee3275a.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/89a8ae08de7257e4f03aa0ff0ee3275a.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "49%"
       }
     },
     "3540": {
@@ -275,7 +288,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/d072677d210ac4c03ba046120f0802ec.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d072677d210ac4c03ba046120f0802ec.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "48%"
       }
     },
     "3909": {
@@ -293,7 +307,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/cac029e0ca8add40d4d2aebd45308572.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/cac029e0ca8add40d4d2aebd45308572.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "81%"
       }
     },
     "3952": {
@@ -311,7 +326,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/61c4968a7b66b7eb9a7c572b909717f8.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/61c4968a7b66b7eb9a7c572b909717f8.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "46%"
       }
     },
     "5208": {
@@ -329,7 +345,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/82dfcd1bdca30a1940602881fa042cb6.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/82dfcd1bdca30a1940602881fa042cb6.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "81%"
       }
     },
     "5228": {
@@ -347,7 +364,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/a698d7ec2529e34456b72fe14fbe0c5a.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a698d7ec2529e34456b72fe14fbe0c5a.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "56%"
       }
     },
     "5512": {
@@ -365,7 +383,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/cec6c28df6aa3b387aa02f84699b4c81.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/cec6c28df6aa3b387aa02f84699b4c81.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "95%"
       }
     },
     "5999": {
@@ -398,7 +417,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/ade753fb168477486c23e7f0c2aa8ab8.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ade753fb168477486c23e7f0c2aa8ab8.png",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "86%"
       },
       "grid": {
         "id": 29564,
@@ -423,7 +443,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/fb69e08f8287044d223f84331b53bf1d.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/fb69e08f8287044d223f84331b53bf1d.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "67%"
       }
     },
     "9818": {
@@ -441,7 +462,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/a3acb1a52dcaf379f44c93dc844acd62.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a3acb1a52dcaf379f44c93dc844acd62.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "17%"
       }
     },
     "9880": {
@@ -452,7 +474,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/e8dfff4676a47048d6f0c4ef899593dd.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/e8dfff4676a47048d6f0c4ef899593dd.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "67%"
       },
       "grid": {
         "id": 659552,
@@ -470,7 +493,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/204453609b38abf5762fadf06f424221.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/204453609b38abf5762fadf06f424221.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "100%"
       },
       "grid": {
         "id": 595673,
@@ -488,7 +512,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/106b47f64dc24e620929b450827fc878.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/106b47f64dc24e620929b450827fc878.png",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "100%"
       },
       "grid": {
         "id": 341123,
@@ -513,7 +538,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/6cf1744f31888c6216ce635b0270989a.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6cf1744f31888c6216ce635b0270989a.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "85%"
       }
     },
     "11283": {
@@ -531,7 +557,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/a9cc6694dc40736d7a2ec018ea566113.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a9cc6694dc40736d7a2ec018ea566113.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "47%"
       }
     },
     "11290": {
@@ -549,7 +576,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/5a2555b15a43694fa4f2ec1a34123da4.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/5a2555b15a43694fa4f2ec1a34123da4.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "89%"
       }
     },
     "11292": {
@@ -567,7 +595,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/c088f0fd10f86109b3a764e50af8b9b4.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c088f0fd10f86109b3a764e50af8b9b4.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "45%"
       }
     },
     "11299": {
@@ -585,7 +614,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/b84a25d15d9d44f58640a485c1387df8.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b84a25d15d9d44f58640a485c1387df8.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "37%"
       }
     },
     "11301": {
@@ -603,7 +633,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/306be5c84f4338ff865ca4793fb328f3.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/306be5c84f4338ff865ca4793fb328f3.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "25%"
       }
     },
     "11306": {
@@ -621,7 +652,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/75b0b63015303bd206170908b6f62b30.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/75b0b63015303bd206170908b6f62b30.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "91%"
       }
     },
     "11324": {
@@ -639,7 +671,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/6ef8783d73140a616fc3d27d7330d503.jpg",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6ef8783d73140a616fc3d27d7330d503.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "98%"
       }
     },
     "11328": {
@@ -657,7 +690,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/250872eab74e4ae2d11ff2b5b3fcb1a5.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/250872eab74e4ae2d11ff2b5b3fcb1a5.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "83%"
       }
     },
     "11340": {
@@ -675,7 +709,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/80af02f360a352b23cd28711ee5e2578.jpg",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/80af02f360a352b23cd28711ee5e2578.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "65%"
       }
     },
     "11348": {
@@ -693,7 +728,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/6f4b7fd3eea0af87f9990faa8e3287f1.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6f4b7fd3eea0af87f9990faa8e3287f1.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "74%"
       }
     },
     "11372": {
@@ -711,7 +747,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/c662dcc3767481450092bfb1e6ab9419.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c662dcc3767481450092bfb1e6ab9419.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "98%"
       }
     },
     "11415": {
@@ -729,7 +766,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/3e3681b6f1ca7bcd273b507634d15322.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/3e3681b6f1ca7bcd273b507634d15322.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "81%"
       }
     },
     "12746": {
@@ -747,7 +785,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/b32a29fd7425fb6b46049bf9e240cda1.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b32a29fd7425fb6b46049bf9e240cda1.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "53%"
       }
     },
     "13444": {
@@ -765,7 +804,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/4500e4037738e13c0c18db508e18d483.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4500e4037738e13c0c18db508e18d483.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "87%"
       }
     },
     "14837": {
@@ -783,7 +823,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/1d60e7b563919b58c33441f825b64bd1.jpg",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1d60e7b563919b58c33441f825b64bd1.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "55%"
       }
     },
     "16244": {
@@ -801,7 +842,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/9bac87f5e3a9e83836752ffa516785bf.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9bac87f5e3a9e83836752ffa516785bf.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "75%"
       }
     },
     "16452": {
@@ -819,7 +861,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/65b6cd810f6a2f88340cc771ae1bcb64.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/65b6cd810f6a2f88340cc771ae1bcb64.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "82%"
       }
     },
     "16475": {
@@ -848,7 +891,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/b158d85ad552b05f1410da163aa96d04.jpg",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b158d85ad552b05f1410da163aa96d04.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "72%"
       }
     },
     "18471": {
@@ -877,7 +921,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/4cf298280fa338aa99601829a948bf35.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4cf298280fa338aa99601829a948bf35.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "50%"
       }
     },
     "19038": {
@@ -888,7 +933,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/60e4adeded85100062bb23324c15f8c0.jpg",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/60e4adeded85100062bb23324c15f8c0.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "74%"
       },
       "grid": {
         "id": 669559,
@@ -906,7 +952,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/2a201ed1dc9a6dd774652bd97b95509c.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/2a201ed1dc9a6dd774652bd97b95509c.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "40%"
       },
       "grid": {
         "id": 27158,
@@ -942,7 +989,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/cb605bcf2c880ac784cb1a694e5940e6.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/cb605bcf2c880ac784cb1a694e5940e6.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "82%"
       }
     },
     "19227": {
@@ -960,7 +1008,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/b45569825d3d2952b8016ea039d908d1.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b45569825d3d2952b8016ea039d908d1.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "48%"
       }
     },
     "19368": {
@@ -978,7 +1027,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/22bbd93ccefbab19659fe6a72a7c990c.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/22bbd93ccefbab19659fe6a72a7c990c.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "92%"
       }
     },
     "22343": {
@@ -996,7 +1046,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/6663a64907d1a3758b5adf4c9660ae70.jpg",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6663a64907d1a3758b5adf4c9660ae70.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "85%"
       }
     },
     "24979": {
@@ -1021,7 +1072,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/1f93a5d50953fac07d7e6f54827ce9bc.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1f93a5d50953fac07d7e6f54827ce9bc.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "62%"
       }
     },
     "30725": {
@@ -1039,7 +1091,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/524bee05cb79cef54dfb418997233184.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/524bee05cb79cef54dfb418997233184.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "48%"
       }
     },
     "32817": {
@@ -1057,7 +1110,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/6c41d7ee57f0d9067cc933cc8f6cdae6.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6c41d7ee57f0d9067cc933cc8f6cdae6.jpg",
         "width": 1920,
-        "height": 620
+        "height": 620,
+        "focus": "90%"
       }
     },
     "33764": {
@@ -1086,7 +1140,8 @@
         "url": "https://cdn2.steamgriddb.com/hero/41f64464b3e5b1a717cf9f9092af18cb.png",
         "thumb": "https://cdn2.steamgriddb.com/hero_thumb/41f64464b3e5b1a717cf9f9092af18cb.jpg",
         "width": 3840,
-        "height": 1240
+        "height": 1240,
+        "focus": "40%"
       }
     },
     "40459": {

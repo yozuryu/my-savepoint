@@ -2,6 +2,8 @@
 
 Built from `profile/steam/` and kept structurally parallel to it. When changing shared behavior (Progress views, Completions panel, tabs, Activity tab), check whether the Steam page needs the same change.
 
+**Two designs on one page:** everything below is the current one. The Preview button swaps in `assets/console-preview.js`, fed by `con` / `pvGames` in `app.js`; see the root CLAUDE.md, "Preview build". When you change what this page loads, check that the preview still gets it.
+
 ## Data Sources
 - `../../data/xbox/profile.json` — fetched on mount (profile, stats, recentlyPlayed, perfectGames)
 - `../../data/xbox/games/index.json` — fetched when any game tab opens (no `achievements[]`)

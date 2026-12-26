@@ -1,5 +1,7 @@
 # RA Profile — Page Context
 
+**Two designs on one page:** everything below is the current one. The Preview button swaps in `assets/console-preview.js`, fed by `con` / `pvGames` in `app.js`; see the root CLAUDE.md, "Preview build". When you change what this page loads, check that the preview still gets it.
+
 ## Data Sources
 - `../../data/ra/profile.json` — fetched on mount; passed through `transform.js`
 - `../../data/ra/games/index.json` — every played game without its achievement list (+ `summary`), loaded when Recent, Progress or Series opens (`loadGames`; falls back to the old `games.json`)
