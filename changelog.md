@@ -10,6 +10,8 @@ Share cards show more of the game, with seven new designs, one of them painted w
   A game whose banner Steam had moved could show a translated one, like Bob Esponja for SpongeBob.
 - fix: **Covers and banners** no longer show up as a plain grey picture
   Steam has an empty picture for some games, like Battlefield 6. The real one is used now, on the pages and the share cards.
+- new: **Beaten markers** for fifteen more games
+  Recently played games and the ones on the backlog turn silver when you reach their ending.
 
 ### Analytics
 
