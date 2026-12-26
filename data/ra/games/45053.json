@@ -4,8 +4,8 @@
     "consoleId": 102,
     "consoleName": "Standalone",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 3669,
-    "numDistinctPlayersHardcore": 3669,
+    "numDistinctPlayersCasual": 3670,
+    "numDistinctPlayersHardcore": 3670,
     "numAchievements": 156,
     "numAwardedToUser": 61,
     "numAwardedToUserHardcore": 61,
@@ -26,8 +26,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "734452",
-            "numAwarded": 3637,
-            "numAwardedHardcore": 3637,
+            "numAwarded": 3638,
+            "numAwardedHardcore": 3638,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:42:20",
             "dateEarnedHardcore": "2026-10-10 01:42:20"
@@ -40,8 +40,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "734453",
-            "numAwarded": 3583,
-            "numAwardedHardcore": 3583,
+            "numAwarded": 3584,
+            "numAwardedHardcore": 3584,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:43:18",
             "dateEarnedHardcore": "2026-10-10 01:43:18"
@@ -68,8 +68,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "734455",
-            "numAwarded": 3459,
-            "numAwardedHardcore": 3459,
+            "numAwarded": 3460,
+            "numAwardedHardcore": 3460,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:51:44",
             "dateEarnedHardcore": "2026-10-10 01:51:44"
@@ -158,8 +158,8 @@
             "trueRatio": 10,
             "type": null,
             "badgeName": "734462",
-            "numAwarded": 3137,
-            "numAwardedHardcore": 3137,
+            "numAwarded": 3138,
+            "numAwardedHardcore": 3138,
             "displayOrder": 0,
             "dateEarned": "2026-10-11 03:40:50",
             "dateEarnedHardcore": "2026-10-11 03:40:50"
@@ -186,8 +186,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734464",
-            "numAwarded": 3284,
-            "numAwardedHardcore": 3284,
+            "numAwarded": 3285,
+            "numAwardedHardcore": 3285,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 02:01:32",
             "dateEarnedHardcore": "2026-10-10 02:01:32"
@@ -237,11 +237,11 @@
             "title": "Angel Hunter",
             "description": "Kill 100 Angelings",
             "points": 10,
-            "trueRatio": 12,
+            "trueRatio": 11,
             "type": null,
             "badgeName": "734468",
-            "numAwarded": 2446,
-            "numAwardedHardcore": 2446,
+            "numAwarded": 2447,
+            "numAwardedHardcore": 2447,
             "displayOrder": 0
         },
         "642587": {
@@ -304,8 +304,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734473",
-            "numAwarded": 2562,
-            "numAwardedHardcore": 2562,
+            "numAwarded": 2563,
+            "numAwardedHardcore": 2563,
             "displayOrder": 0
         },
         "642592": {
@@ -352,8 +352,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734477",
-            "numAwarded": 3543,
-            "numAwardedHardcore": 3543,
+            "numAwarded": 3544,
+            "numAwardedHardcore": 3544,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:42:35",
             "dateEarnedHardcore": "2026-10-10 01:42:35"
@@ -408,8 +408,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734481",
-            "numAwarded": 3463,
-            "numAwardedHardcore": 3463,
+            "numAwarded": 3464,
+            "numAwardedHardcore": 3464,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:49:06",
             "dateEarnedHardcore": "2026-10-10 01:49:06"
@@ -488,8 +488,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "734487",
-            "numAwarded": 3543,
-            "numAwardedHardcore": 3543,
+            "numAwarded": 3544,
+            "numAwardedHardcore": 3544,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:42:48",
             "dateEarnedHardcore": "2026-10-10 01:42:48"
@@ -606,8 +606,8 @@
             "trueRatio": 12,
             "type": null,
             "badgeName": "737594",
-            "numAwarded": 2157,
-            "numAwardedHardcore": 2157,
+            "numAwarded": 2158,
+            "numAwardedHardcore": 2158,
             "displayOrder": 0
         },
         "642615": {
@@ -630,8 +630,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734498",
-            "numAwarded": 3357,
-            "numAwardedHardcore": 3357,
+            "numAwarded": 3358,
+            "numAwardedHardcore": 3358,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:59:17",
             "dateEarnedHardcore": "2026-10-10 01:59:17"
@@ -700,8 +700,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734503",
-            "numAwarded": 3384,
-            "numAwardedHardcore": 3384,
+            "numAwarded": 3385,
+            "numAwardedHardcore": 3385,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:55:28",
             "dateEarnedHardcore": "2026-10-10 01:55:28"
@@ -874,8 +874,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "734517",
-            "numAwarded": 2566,
-            "numAwardedHardcore": 2566,
+            "numAwarded": 2567,
+            "numAwardedHardcore": 2567,
             "displayOrder": 0
         },
         "642636": {
@@ -970,8 +970,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "734525",
-            "numAwarded": 3664,
-            "numAwardedHardcore": 3664,
+            "numAwarded": 3665,
+            "numAwardedHardcore": 3665,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:42:20",
             "dateEarnedHardcore": "2026-10-10 01:42:20"
@@ -1188,8 +1188,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734542",
-            "numAwarded": 2580,
-            "numAwardedHardcore": 2580,
+            "numAwarded": 2581,
+            "numAwardedHardcore": 2581,
             "displayOrder": 0
         },
         "642661": {
@@ -1272,8 +1272,8 @@
             "trueRatio": 13,
             "type": null,
             "badgeName": "734549",
-            "numAwarded": 2077,
-            "numAwardedHardcore": 2077,
+            "numAwarded": 2078,
+            "numAwardedHardcore": 2078,
             "displayOrder": 0
         },
         "642668": {
@@ -1308,8 +1308,8 @@
             "trueRatio": 41,
             "type": null,
             "badgeName": "734552",
-            "numAwarded": 1369,
-            "numAwardedHardcore": 1369,
+            "numAwarded": 1370,
+            "numAwardedHardcore": 1370,
             "displayOrder": 0
         },
         "642671": {
@@ -1320,8 +1320,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "734553",
-            "numAwarded": 3456,
-            "numAwardedHardcore": 3456,
+            "numAwarded": 3457,
+            "numAwardedHardcore": 3457,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:46:19",
             "dateEarnedHardcore": "2026-10-10 01:46:19"
@@ -1439,7 +1439,7 @@
             "title": "Diamond Champion",
             "description": "Clear Diamond Stage 10",
             "points": 25,
-            "trueRatio": 36,
+            "trueRatio": 37,
             "type": null,
             "badgeName": "734571",
             "numAwarded": 1668,
@@ -1502,8 +1502,8 @@
             "trueRatio": 16,
             "type": null,
             "badgeName": "734576",
-            "numAwarded": 1404,
-            "numAwardedHardcore": 1404,
+            "numAwarded": 1405,
+            "numAwardedHardcore": 1405,
             "displayOrder": 0
         },
         "642695": {
@@ -1574,8 +1574,8 @@
             "trueRatio": 2,
             "type": null,
             "badgeName": "734582",
-            "numAwarded": 3507,
-            "numAwardedHardcore": 3507,
+            "numAwarded": 3508,
+            "numAwardedHardcore": 3508,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:43:35",
             "dateEarnedHardcore": "2026-10-10 01:43:35"
@@ -1616,8 +1616,8 @@
             "trueRatio": 11,
             "type": null,
             "badgeName": "734585",
-            "numAwarded": 2798,
-            "numAwardedHardcore": 2798,
+            "numAwarded": 2799,
+            "numAwardedHardcore": 2799,
             "displayOrder": 0,
             "dateEarned": "2026-10-16 23:40:46",
             "dateEarnedHardcore": "2026-10-16 23:40:46"
@@ -1822,8 +1822,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "734612",
-            "numAwarded": 3465,
-            "numAwardedHardcore": 3465,
+            "numAwarded": 3466,
+            "numAwardedHardcore": 3466,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:43:05",
             "dateEarnedHardcore": "2026-10-10 01:43:05"
@@ -1874,8 +1874,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734616",
-            "numAwarded": 3214,
-            "numAwardedHardcore": 3214,
+            "numAwarded": 3215,
+            "numAwardedHardcore": 3215,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 01:42:49",
             "dateEarnedHardcore": "2026-10-10 01:42:49"
@@ -1888,8 +1888,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "734617",
-            "numAwarded": 2702,
-            "numAwardedHardcore": 2702,
+            "numAwarded": 2703,
+            "numAwardedHardcore": 2703,
             "displayOrder": 0,
             "dateEarned": "2026-10-10 02:13:21",
             "dateEarnedHardcore": "2026-10-10 02:13:21"
