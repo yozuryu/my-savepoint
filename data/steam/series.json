@@ -252,6 +252,17 @@
     ]
   },
   {
+    "id": "staamonhun",
+    "name": "Monster Hunter",
+    "gameIds": [
+      582010,
+      2356560,
+      1277400,
+      1446780
+    ],
+    "showProgress": true
+  },
+  {
     "id": "staacf7a74",
     "name": "Neptunia",
     "gameIds": [
@@ -315,6 +326,16 @@
         ]
       }
     ]
+  },
+  {
+    "id": "staaninja",
+    "name": "Ninja Theory",
+    "gameIds": [
+      220440,
+      245280,
+      414340
+    ],
+    "showProgress": true
   },
   {
     "id": "staacf7a79",

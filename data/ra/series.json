@@ -732,6 +732,20 @@
     "showProgress": true
   },
   {
+    "id": "mharrypot",
+    "name": "Harry Potter",
+    "gameIds": [
+      11404,
+      17309,
+      20989,
+      20986,
+      20987,
+      3037,
+      3038
+    ],
+    "showProgress": true
+  },
+  {
     "id": "mnlzm74i",
     "name": "Harvest Moon / Rune Factory",
     "gameIds": [

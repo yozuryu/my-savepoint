@@ -28,7 +28,9 @@ Share cards show more of the game, with seven new designs, one of them painted w
 ### Structure
 
 - improved: **Series** match between the shared list and each platform
-  New SpongeBob series on RetroAchievements and Steam and Souls on Xbox, sub-series for four more series, and Kaze no Densetsu Xanadu II in Dragon Slayer. Backlog games are in their series too, and appear once played.
+  New SpongeBob series on RetroAchievements and Steam, Harry Potter on RetroAchievements, Ninja Theory on Steam and Souls on Xbox, sub-series for four more series, and Kaze no Densetsu Xanadu II in Dragon Slayer. Backlog games are in their series too, and appear once played.
+- new: **Monster Hunter** series on Steam: World, Rise, Stories and Stories 2
+  It shows up once three of them have been played.
 - new: **Badge art** share card
   The game's art painted with the badges you earned. A game still in progress fills up from the bottom as you go.
 - new: **Save files** share card
