@@ -395,7 +395,8 @@
     .pv .mnav-popup-tx { position: relative; flex: 1; min-width: 0; text-shadow: 0 1px 3px #000, 0 0 10px #12171f; }
     .pv .mnav-popup-item-label { display: block; font-size: 15px; font-weight: 700; line-height: 19px; text-transform: none; letter-spacing: 0; }
     .pv .mnav-popup-active .mnav-popup-item-label { color: #66c0f4; }
-    .pv .mnav-popup-last { display: flex; min-height: 17px; margin-top: 1px; font: 400 12.5px/17px 'Segoe UI', Arial, sans-serif; color: #c6d4df; animation: motion-fade 240ms ease-out backwards; }
+    .pv .mnav-popup-last { display: flex; max-width: 62vw; min-height: 17px; margin-top: 1px; font: 400 12.5px/17px 'Segoe UI', Arial, sans-serif; color: #c6d4df; animation: motion-fade 240ms ease-out backwards; }
+    .pv .mnav-popup-last:not(.wait):empty { display: none; }
     .pv .mnav-popup-last b { font-weight: 400; overflow: hidden; text-overflow: ellipsis; } .pv .mnav-popup-last i { flex-shrink: 0; font-style: normal; color: #a9b3bc; white-space: pre; }
     .pv .mnav-popup-last.wait::before { content: ''; width: 130px; height: 10px; margin-top: 4px; border-radius: 2px; background: #22303e; animation: mnav-sk 1.2s ease-in-out infinite alternate; }
     .pv .mnav-popup-item:has(.mnav-popup-ic) .mnav-popup-tx { padding-right: 62px; }
