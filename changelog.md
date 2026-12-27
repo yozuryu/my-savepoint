@@ -1,5 +1,19 @@
 # Changelog
 
+## v26.12.28
+
+Proper art for old Steam games that never had any
+
+### Steam
+
+- new: **Proper art** for old games Steam never made pictures for
+  Wide art, covers and logos picked from SteamGridDB for more than 100 games, on every page. The few whose own pictures were broken got new ones too, like Star Ocean: The Last Hope.
+
+### Admin
+
+- new: **Art** page for Steam games missing a cover, wide art or a logo
+  Shows what each game lacks, suggests pictures from SteamGridDB and can fill all the gaps in one go. Steam's own picture stays unless you pick another.
+
 ## v26.12.27
 
 One Preview button for the whole app, new navigation bars, a pull to refresh of our own, clearer sheets and smoother loading in the preview

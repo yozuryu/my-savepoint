@@ -6,6 +6,7 @@
 - `../../data/steam/profile.json` — fetched on mount
 - `../../data/steam/games/index.json` — fetched when any game tab opens (~200KB, no `achievements[]`)
 - `../../data/steam/games/{appId}.json` — lazy-fetched per game when user opens achievement modal (`handleViewDetails`)
+- `../../data/steam/art.json` — pictures picked on SteamGridDB where Steam has none (root CLAUDE.md "Steam art picks"), awaited before the profile is shown
 - `../../data/steam/backlog.json` and `unplayed.json` — fetched when the Backlog tab first opens
 - `../../data/steam/achievements/1–4.json` — all four fetched when Activity tab opens (the heatmap is built in the browser from these chunks, in the viewer's timezone); the timeline reveals them one at a time (`shownChunks`) via IntersectionObserver
 

@@ -1,0 +1,2572 @@
+{
+  "metadata": {
+    "updatedAt": "2026-12-27T16:50:01.662Z"
+  },
+  "games": {
+    "3620": {
+      "hero": {
+        "id": 30193,
+        "url": "https://cdn2.steamgriddb.com/hero/de81daf004a31370f811e649f9a6252a.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/de81daf004a31370f811e649f9a6252a.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "96%"
+      },
+      "logo": {
+        "id": 50394,
+        "url": "https://cdn2.steamgriddb.com/logo/42a0872e8bb68ad51fbc39fa6f4568bf.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/42a0872e8bb68ad51fbc39fa6f4568bf.png",
+        "width": 1053,
+        "height": 362
+      }
+    },
+    "204180": {
+      "hero": {
+        "id": 4350,
+        "url": "https://cdn2.steamgriddb.com/hero/244edd7e85dc81602b7615cd705545f5.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/244edd7e85dc81602b7615cd705545f5.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "100%"
+      },
+      "cover": {
+        "id": 95725,
+        "url": "https://cdn2.steamgriddb.com/grid/009730d34197a205d5f1b03804a118a8.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/009730d34197a205d5f1b03804a118a8.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 16376,
+        "url": "https://cdn2.steamgriddb.com/logo/6cd3f3cfef62c9dbf52ea6645d16fb6b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/6cd3f3cfef62c9dbf52ea6645d16fb6b.png",
+        "width": 2220,
+        "height": 305
+      }
+    },
+    "209080": {
+      "hero": {
+        "id": 1310,
+        "url": "https://cdn2.steamgriddb.com/hero/535ab76633d94208236a2e829ea6d888.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/535ab76633d94208236a2e829ea6d888.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "95%"
+      },
+      "logo": {
+        "id": 1862,
+        "url": "https://cdn2.steamgriddb.com/logo/4e87337f366f72daa424dae11df0538c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4e87337f366f72daa424dae11df0538c.png",
+        "width": 786,
+        "height": 384
+      }
+    },
+    "217140": {
+      "hero": {
+        "id": 3163,
+        "url": "https://cdn2.steamgriddb.com/hero/6a4d5952d4c018a1c1af9fa590a10dda.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6a4d5952d4c018a1c1af9fa590a10dda.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "72%"
+      },
+      "logo": {
+        "id": 11207,
+        "url": "https://cdn2.steamgriddb.com/logo/5781a2637b476d781eb3134581b32044.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/5781a2637b476d781eb3134581b32044.png",
+        "width": 1225,
+        "height": 337
+      }
+    },
+    "223870": {
+      "hero": {
+        "id": 12425,
+        "url": "https://cdn2.steamgriddb.com/hero/cb9c528565c30d49b548831022bc9b32.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/cb9c528565c30d49b548831022bc9b32.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "73%"
+      },
+      "cover": {
+        "id": 38158,
+        "url": "https://cdn2.steamgriddb.com/grid/c182e3a40c87876b592585b7a5b5ab08.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c182e3a40c87876b592585b7a5b5ab08.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 5460,
+        "url": "https://cdn2.steamgriddb.com/logo/fb4c835feb0a65cc39739320d7a51c02.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/fb4c835feb0a65cc39739320d7a51c02.png",
+        "width": 640,
+        "height": 218
+      }
+    },
+    "224760": {
+      "logo": {
+        "id": 117484,
+        "url": "https://cdn2.steamgriddb.com/logo/bbed151258e4bc1d73aaddc255760961.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/bbed151258e4bc1d73aaddc255760961.png",
+        "width": 1155,
+        "height": 1110
+      }
+    },
+    "233290": {
+      "hero": {
+        "id": 1247,
+        "url": "https://cdn2.steamgriddb.com/hero/e6d8545daa42d5ced125a4bf747b3688.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/e6d8545daa42d5ced125a4bf747b3688.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "36%"
+      },
+      "cover": {
+        "id": 39488,
+        "url": "https://cdn2.steamgriddb.com/grid/c24f9ae141fa02c7fa1deea7e1149557.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c24f9ae141fa02c7fa1deea7e1149557.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 32012,
+        "url": "https://cdn2.steamgriddb.com/logo/955fda27a2b8c63b1a738968656ce939.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/955fda27a2b8c63b1a738968656ce939.png",
+        "width": 5773,
+        "height": 1313
+      }
+    },
+    "234670": {
+      "hero": {
+        "id": 15708,
+        "url": "https://cdn2.steamgriddb.com/hero/db639185398d079ec797dcaa27598f0b.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/db639185398d079ec797dcaa27598f0b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "30%"
+      },
+      "cover": {
+        "id": 70090,
+        "url": "https://cdn2.steamgriddb.com/grid/6804210a06da6995a235cc47d75a390e.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/6804210a06da6995a235cc47d75a390e.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 7161,
+        "url": "https://cdn2.steamgriddb.com/logo/8860a4e27cbbe4c63821b429211684a3.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8860a4e27cbbe4c63821b429211684a3.png",
+        "width": 1025,
+        "height": 593
+      }
+    },
+    "234940": {
+      "hero": {
+        "id": 3557,
+        "url": "https://cdn2.steamgriddb.com/hero/51da85a3c3dfa1f360b48852b64218b2.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/51da85a3c3dfa1f360b48852b64218b2.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "68%"
+      },
+      "cover": {
+        "id": 37847,
+        "url": "https://cdn2.steamgriddb.com/grid/72b06526c9563289847a9be2d9b33336.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/72b06526c9563289847a9be2d9b33336.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 1988,
+        "url": "https://cdn2.steamgriddb.com/logo/9d7311ba459f9e45ed746755a32dcd11.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/9d7311ba459f9e45ed746755a32dcd11.png",
+        "width": 349,
+        "height": 174
+      }
+    },
+    "245280": {
+      "hero": {
+        "id": 450,
+        "url": "https://cdn2.steamgriddb.com/hero/f5f8590cd58a54e94377e6ae2eded4d9.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f5f8590cd58a54e94377e6ae2eded4d9.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "71%"
+      },
+      "cover": {
+        "id": 48986,
+        "url": "https://cdn2.steamgriddb.com/grid/d6140c51d9f0507b9a747e63e335be7d.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/d6140c51d9f0507b9a747e63e335be7d.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 792,
+        "url": "https://cdn2.steamgriddb.com/logo/96ea64f3a1aa2fd00c72faacf0cb8ac9.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/96ea64f3a1aa2fd00c72faacf0cb8ac9.png",
+        "width": 1000,
+        "height": 299
+      }
+    },
+    "256460": {
+      "hero": {
+        "id": 144,
+        "url": "https://cdn2.steamgriddb.com/hero/0a09c8844ba8f0936c20bd791130d6b6.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/0a09c8844ba8f0936c20bd791130d6b6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "62%"
+      },
+      "cover": {
+        "id": 63782,
+        "url": "https://cdn2.steamgriddb.com/grid/56f00a07eb31796f72bb4745fe2cbdbf.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/56f00a07eb31796f72bb4745fe2cbdbf.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 26169,
+        "url": "https://cdn2.steamgriddb.com/logo/4b8cdf66647df5b1d9549039eca7819e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4b8cdf66647df5b1d9549039eca7819e.png",
+        "width": 3200,
+        "height": 1406
+      }
+    },
+    "261490": {
+      "hero": {
+        "id": 99131,
+        "url": "https://cdn2.steamgriddb.com/hero/94db6ec8e082ae1ef5a889867c718722.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/94db6ec8e082ae1ef5a889867c718722.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "90%"
+      },
+      "cover": {
+        "id": 46311,
+        "url": "https://cdn2.steamgriddb.com/grid/7a04fdcf6f0e51992c2dfd7cfd3e99aa.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/7a04fdcf6f0e51992c2dfd7cfd3e99aa.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 1047,
+        "url": "https://cdn2.steamgriddb.com/logo/20b5e1cf8694af7a3c1ba4a87f073021.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/20b5e1cf8694af7a3c1ba4a87f073021.png",
+        "width": 701,
+        "height": 131
+      }
+    },
+    "265890": {
+      "logo": {
+        "id": 119671,
+        "url": "https://cdn2.steamgriddb.com/logo/f9c558cb67aa3f697b4bf6e6481e4f0e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f9c558cb67aa3f697b4bf6e6481e4f0e.png",
+        "width": 1264,
+        "height": 220
+      }
+    },
+    "269490": {
+      "hero": {
+        "id": 8777,
+        "url": "https://cdn2.steamgriddb.com/hero/9399e0b02c73fcc14cd11d9b4e685f2e.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9399e0b02c73fcc14cd11d9b4e685f2e.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "65%"
+      },
+      "cover": {
+        "id": 77509,
+        "url": "https://cdn2.steamgriddb.com/grid/8c0bed3bc5676d0a55fee0c77517d685.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8c0bed3bc5676d0a55fee0c77517d685.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 11262,
+        "url": "https://cdn2.steamgriddb.com/logo/3029352d500acce2c1d5b2c6575c5718.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3029352d500acce2c1d5b2c6575c5718.png",
+        "width": 1589,
+        "height": 359
+      }
+    },
+    "271570": {
+      "hero": {
+        "id": 21464,
+        "url": "https://cdn2.steamgriddb.com/hero/50806d9f6a9a340bcbd59d1f7ee5126c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/50806d9f6a9a340bcbd59d1f7ee5126c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "85%"
+      },
+      "cover": {
+        "id": 169744,
+        "url": "https://cdn2.steamgriddb.com/grid/2efca49040e64d816300c3c27c3454b6.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/2efca49040e64d816300c3c27c3454b6.png",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 2273,
+        "url": "https://cdn2.steamgriddb.com/logo/074177d3eb6371e32c16c55a3b8f706b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/074177d3eb6371e32c16c55a3b8f706b.png",
+        "width": 599,
+        "height": 160
+      }
+    },
+    "272330": {
+      "hero": {
+        "id": 52553,
+        "url": "https://cdn2.steamgriddb.com/hero/6551eee9b14143cac7eb1baf35ed4739.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6551eee9b14143cac7eb1baf35ed4739.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "cover": {
+        "id": 54268,
+        "url": "https://cdn2.steamgriddb.com/grid/b724df2654f65c8639ddc924654aab6c.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/b724df2654f65c8639ddc924654aab6c.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 27992,
+        "url": "https://cdn2.steamgriddb.com/logo/35fe071cd4426fe8a90666101fff1bf0.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/35fe071cd4426fe8a90666101fff1bf0.png",
+        "width": 521,
+        "height": 169
+      }
+    },
+    "275490": {
+      "hero": {
+        "id": 7766,
+        "url": "https://cdn2.steamgriddb.com/hero/4b7f871c66be5ac7630c27bb5e21fe7f.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4b7f871c66be5ac7630c27bb5e21fe7f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "81%"
+      },
+      "cover": {
+        "id": 68608,
+        "url": "https://cdn2.steamgriddb.com/grid/4d4162879237abd9b3fe3ec92bc126ab.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/4d4162879237abd9b3fe3ec92bc126ab.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 5185,
+        "url": "https://cdn2.steamgriddb.com/logo/c8da655dbb57d68ec776f214a7908b6d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c8da655dbb57d68ec776f214a7908b6d.png",
+        "width": 1030,
+        "height": 165
+      }
+    },
+    "275530": {
+      "hero": {
+        "id": 36019,
+        "url": "https://cdn2.steamgriddb.com/hero/7a8940a8e598612e4e91d4478c968409.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/7a8940a8e598612e4e91d4478c968409.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "77%"
+      },
+      "cover": {
+        "id": 57449,
+        "url": "https://cdn2.steamgriddb.com/grid/792b2eb6ecb026c35f5d189a2d727003.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/792b2eb6ecb026c35f5d189a2d727003.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 41322,
+        "url": "https://cdn2.steamgriddb.com/logo/7390570152113f820a3e4068500df41d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7390570152113f820a3e4068500df41d.png",
+        "width": 779,
+        "height": 862
+      }
+    },
+    "278100": {
+      "hero": {
+        "id": 4102,
+        "url": "https://cdn2.steamgriddb.com/hero/9ca8c9b0996bbf05ae7753d34667a6fd.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9ca8c9b0996bbf05ae7753d34667a6fd.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "81%"
+      },
+      "cover": {
+        "id": 53434,
+        "url": "https://cdn2.steamgriddb.com/grid/853adc44af3dc0f3e0854283b6ae196c.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/853adc44af3dc0f3e0854283b6ae196c.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 5787,
+        "url": "https://cdn2.steamgriddb.com/logo/a32d7eeaae19821fd9ce317f3ce952a7.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/a32d7eeaae19821fd9ce317f3ce952a7.png",
+        "width": 3422,
+        "height": 1898
+      }
+    },
+    "284930": {
+      "hero": {
+        "id": 25789,
+        "url": "https://cdn2.steamgriddb.com/hero/da1a1f1432f7c77b215aa2cea33ecd55.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/da1a1f1432f7c77b215aa2cea33ecd55.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "40%"
+      },
+      "cover": {
+        "id": 48215,
+        "url": "https://cdn2.steamgriddb.com/grid/e7f99b7b2b7cb062458cdbd24bc36b2c.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e7f99b7b2b7cb062458cdbd24bc36b2c.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 26910,
+        "url": "https://cdn2.steamgriddb.com/logo/ce8839a5ecda19985f2dc1129646bee7.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ce8839a5ecda19985f2dc1129646bee7.png",
+        "width": 348,
+        "height": 354
+      }
+    },
+    "285130": {
+      "hero": {
+        "id": 17671,
+        "url": "https://cdn2.steamgriddb.com/hero/5624e6ca4bb96789d1a7658ac27895d1.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/5624e6ca4bb96789d1a7658ac27895d1.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "43%"
+      },
+      "cover": {
+        "id": 39014,
+        "url": "https://cdn2.steamgriddb.com/grid/6e9365004b6395b837cbc0515b726caf.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/6e9365004b6395b837cbc0515b726caf.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 14610,
+        "url": "https://cdn2.steamgriddb.com/logo/ac9768a5017d092a06f8b8b1fc28c20c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ac9768a5017d092a06f8b8b1fc28c20c.png",
+        "width": 292,
+        "height": 174
+      }
+    },
+    "287120": {
+      "hero": {
+        "id": 9515,
+        "url": "https://cdn2.steamgriddb.com/hero/d1eb4985123f83a3414f41fffe4dde42.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d1eb4985123f83a3414f41fffe4dde42.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "1%"
+      },
+      "cover": {
+        "id": 53097,
+        "url": "https://cdn2.steamgriddb.com/grid/1d89489ef93142f71ad9a0cd7cba45d1.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/1d89489ef93142f71ad9a0cd7cba45d1.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10081,
+        "url": "https://cdn2.steamgriddb.com/logo/725215ed82ab6306919b485b81ff9615.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/725215ed82ab6306919b485b81ff9615.png",
+        "width": 1543,
+        "height": 350
+      }
+    },
+    "288470": {
+      "hero": {
+        "id": 474,
+        "url": "https://cdn2.steamgriddb.com/hero/25ddc0f8c9d3e22e03d3076f98d83cb2.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/25ddc0f8c9d3e22e03d3076f98d83cb2.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "84%"
+      },
+      "logo": {
+        "id": 2291,
+        "url": "https://cdn2.steamgriddb.com/logo/98e6f17209029f4ae6dc9d88ec8eac2c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/98e6f17209029f4ae6dc9d88ec8eac2c.png",
+        "width": 959,
+        "height": 250
+      }
+    },
+    "289090": {
+      "hero": {
+        "id": 10090,
+        "url": "https://cdn2.steamgriddb.com/hero/4392e631da381761421d5e1e0c3de25f.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4392e631da381761421d5e1e0c3de25f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "87%"
+      },
+      "cover": {
+        "id": 64405,
+        "url": "https://cdn2.steamgriddb.com/grid/04aa012142aa9ec52fe43b24e12b5fc2.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/04aa012142aa9ec52fe43b24e12b5fc2.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 12693,
+        "url": "https://cdn2.steamgriddb.com/logo/0ec5ba872f1179835987f9028c4cc4df.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0ec5ba872f1179835987f9028c4cc4df.png",
+        "width": 1207,
+        "height": 295
+      }
+    },
+    "299800": {
+      "hero": {
+        "id": 18731,
+        "url": "https://cdn2.steamgriddb.com/hero/dfa54381225d763cc2e6b12d2d6c64ac.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/dfa54381225d763cc2e6b12d2d6c64ac.png",
+        "width": 1920,
+        "height": 620,
+        "focus": "81%"
+      },
+      "cover": {
+        "id": 58321,
+        "url": "https://cdn2.steamgriddb.com/grid/59a57741f6a6f1bee074bd73607a71b8.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/59a57741f6a6f1bee074bd73607a71b8.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 21272,
+        "url": "https://cdn2.steamgriddb.com/logo/f12de3887632b43871d23c31ab73902b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f12de3887632b43871d23c31ab73902b.png",
+        "width": 644,
+        "height": 557
+      }
+    },
+    "300300": {
+      "hero": {
+        "id": 2958,
+        "url": "https://cdn2.steamgriddb.com/hero/b91b1facf3b3a7890177f02ac188f14c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b91b1facf3b3a7890177f02ac188f14c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "98%"
+      },
+      "cover": {
+        "id": 45734,
+        "url": "https://cdn2.steamgriddb.com/grid/e8692656a12b4f6719d5aad145c55987.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e8692656a12b4f6719d5aad145c55987.png",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 9763,
+        "url": "https://cdn2.steamgriddb.com/logo/0ffd15f002b98f6bd62346b947b8d15a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0ffd15f002b98f6bd62346b947b8d15a.png",
+        "width": 770,
+        "height": 435
+      }
+    },
+    "310360": {
+      "hero": {
+        "id": 43606,
+        "url": "https://cdn2.steamgriddb.com/hero/77bf56892ce1f5ba79671eff6f421419.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/77bf56892ce1f5ba79671eff6f421419.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "89%"
+      },
+      "logo": {
+        "id": 9715,
+        "url": "https://cdn2.steamgriddb.com/logo/72e0ac3a885b78926065a979b6a46206.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/72e0ac3a885b78926065a979b6a46206.png",
+        "width": 2275,
+        "height": 671
+      }
+    },
+    "311010": {
+      "hero": {
+        "id": 16005,
+        "url": "https://cdn2.steamgriddb.com/hero/5229d8196492346e8c788286a6f2a81a.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/5229d8196492346e8c788286a6f2a81a.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "76%"
+      },
+      "cover": {
+        "id": 59390,
+        "url": "https://cdn2.steamgriddb.com/grid/799986dabb01736d65cff84b35269e67.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/799986dabb01736d65cff84b35269e67.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 2633,
+        "url": "https://cdn2.steamgriddb.com/logo/fc03d48253286a798f5116ec00e99b2b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/fc03d48253286a798f5116ec00e99b2b.png",
+        "width": 953,
+        "height": 656
+      }
+    },
+    "312960": {
+      "hero": {
+        "id": 80751,
+        "url": "https://cdn2.steamgriddb.com/hero/f50138e44513e32ed931886c24067ba7.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f50138e44513e32ed931886c24067ba7.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "94%"
+      },
+      "cover": {
+        "id": 55094,
+        "url": "https://cdn2.steamgriddb.com/grid/9853aed1c15d7b9a5d3ad1ce20a4110c.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/9853aed1c15d7b9a5d3ad1ce20a4110c.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 38059,
+        "url": "https://cdn2.steamgriddb.com/logo/3d194d58a6470121c92f29c1ee4c936f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3d194d58a6470121c92f29c1ee4c936f.png",
+        "width": 791,
+        "height": 447
+      }
+    },
+    "315860": {
+      "hero": {
+        "id": 40637,
+        "url": "https://cdn2.steamgriddb.com/hero/1d29da606fed544500238ad95495a2a0.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1d29da606fed544500238ad95495a2a0.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "70%"
+      },
+      "cover": {
+        "id": 51462,
+        "url": "https://cdn2.steamgriddb.com/grid/c01bb5a306ff305fccf4e814d8f927d3.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c01bb5a306ff305fccf4e814d8f927d3.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 4957,
+        "url": "https://cdn2.steamgriddb.com/logo/78e8dffe65a2898eef68a33b8db35b78.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/78e8dffe65a2898eef68a33b8db35b78.png",
+        "width": 1148,
+        "height": 377
+      }
+    },
+    "317060": {
+      "hero": {
+        "id": 17801,
+        "url": "https://cdn2.steamgriddb.com/hero/b1709d399a1bcd12fc1ce06cce6be277.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b1709d399a1bcd12fc1ce06cce6be277.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "cover": {
+        "id": 43645,
+        "url": "https://cdn2.steamgriddb.com/grid/332d62c00e4e7218915d19a6f084d0ae.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/332d62c00e4e7218915d19a6f084d0ae.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 20099,
+        "url": "https://cdn2.steamgriddb.com/logo/5b389582f1b5885330ec8d7ba4cd54a4.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/5b389582f1b5885330ec8d7ba4cd54a4.png",
+        "width": 1846,
+        "height": 450
+      }
+    },
+    "321150": {
+      "hero": {
+        "id": 7823,
+        "url": "https://cdn2.steamgriddb.com/hero/14ad095ecc1c3e1b87f3c522836e9158.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/14ad095ecc1c3e1b87f3c522836e9158.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "62%"
+      },
+      "cover": {
+        "id": 48262,
+        "url": "https://cdn2.steamgriddb.com/grid/664a957c202add8576f90d1a76263132.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/664a957c202add8576f90d1a76263132.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 7633,
+        "url": "https://cdn2.steamgriddb.com/logo/e3eb4194278df0f91258632682d0ae92.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e3eb4194278df0f91258632682d0ae92.png",
+        "width": 4659,
+        "height": 2548
+      }
+    },
+    "326120": {
+      "hero": {
+        "id": 11475,
+        "url": "https://cdn2.steamgriddb.com/hero/661b1e76b95cc50a7a11a85619a67d95.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/661b1e76b95cc50a7a11a85619a67d95.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "cover": {
+        "id": 78737,
+        "url": "https://cdn2.steamgriddb.com/grid/ca1b99a4c66399b7b8c024be3fd7ba63.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ca1b99a4c66399b7b8c024be3fd7ba63.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 14015,
+        "url": "https://cdn2.steamgriddb.com/logo/fb7b1850ba96e427e01404c3ed805cc2.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/fb7b1850ba96e427e01404c3ed805cc2.png",
+        "width": 862,
+        "height": 202
+      }
+    },
+    "327310": {
+      "hero": {
+        "id": 8679,
+        "url": "https://cdn2.steamgriddb.com/hero/db64f68dee27eb08d29117c7da678f81.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/db64f68dee27eb08d29117c7da678f81.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "53%"
+      },
+      "cover": {
+        "id": 44581,
+        "url": "https://cdn2.steamgriddb.com/grid/c848ffbf5a922d82ba53d867b429e1dd.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c848ffbf5a922d82ba53d867b429e1dd.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 60567,
+        "url": "https://cdn2.steamgriddb.com/logo/f7f169ff800d1728f4317445a66beb7c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f7f169ff800d1728f4317445a66beb7c.png",
+        "width": 1248,
+        "height": 410
+      }
+    },
+    "328680": {
+      "hero": {
+        "id": 18599,
+        "url": "https://cdn2.steamgriddb.com/hero/7f841c9b91fcd2891b7ffbc612b80934.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/7f841c9b91fcd2891b7ffbc612b80934.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "64%"
+      },
+      "cover": {
+        "id": 58011,
+        "url": "https://cdn2.steamgriddb.com/grid/a5b33f0c94a30c8304c0142b8d495ffe.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/a5b33f0c94a30c8304c0142b8d495ffe.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 21145,
+        "url": "https://cdn2.steamgriddb.com/logo/307d1094c1f5857935838964f2ae4db4.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/307d1094c1f5857935838964f2ae4db4.png",
+        "width": 736,
+        "height": 419
+      }
+    },
+    "332620": {
+      "hero": {
+        "id": 69254,
+        "url": "https://cdn2.steamgriddb.com/hero/c07deb86bba96ccd1f809dd85122be13.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c07deb86bba96ccd1f809dd85122be13.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "43%"
+      },
+      "cover": {
+        "id": 107460,
+        "url": "https://cdn2.steamgriddb.com/grid/474cd5fd7932b5c5278d24092e96aea5.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/474cd5fd7932b5c5278d24092e96aea5.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 19898,
+        "url": "https://cdn2.steamgriddb.com/logo/200b82cedecce3347016d71ecc2bb2b6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/200b82cedecce3347016d71ecc2bb2b6.png",
+        "width": 574,
+        "height": 114
+      }
+    },
+    "334070": {
+      "hero": {
+        "id": 2929,
+        "url": "https://cdn2.steamgriddb.com/hero/a36b0dcd1e6384abc0e1867860ad3ee3.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a36b0dcd1e6384abc0e1867860ad3ee3.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "95%"
+      },
+      "cover": {
+        "id": 55981,
+        "url": "https://cdn2.steamgriddb.com/grid/27f41f3571d040867df283c7a6532df5.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/27f41f3571d040867df283c7a6532df5.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10743,
+        "url": "https://cdn2.steamgriddb.com/logo/c9f06258da6455f5bf50c5b9260efeff.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c9f06258da6455f5bf50c5b9260efeff.png",
+        "width": 701,
+        "height": 248
+      }
+    },
+    "341020": {
+      "hero": {
+        "id": 3621,
+        "url": "https://cdn2.steamgriddb.com/hero/c5b270a763686e776039618cc709f3a6.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c5b270a763686e776039618cc709f3a6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "32%"
+      },
+      "cover": {
+        "id": 43227,
+        "url": "https://cdn2.steamgriddb.com/grid/a24bce95b0afc158687c2af760cc4d46.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/a24bce95b0afc158687c2af760cc4d46.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 14986,
+        "url": "https://cdn2.steamgriddb.com/logo/a2bb46e362d70a83673a822206f5062e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/a2bb46e362d70a83673a822206f5062e.png",
+        "width": 1154,
+        "height": 706
+      }
+    },
+    "344130": {
+      "hero": {
+        "id": 5773,
+        "url": "https://cdn2.steamgriddb.com/hero/7e448ed9dd44e6e22442dac8e21856ae.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/7e448ed9dd44e6e22442dac8e21856ae.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "79%"
+      },
+      "cover": {
+        "id": 51346,
+        "url": "https://cdn2.steamgriddb.com/grid/46f7269d07490bb7bb9937f5a0647913.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/46f7269d07490bb7bb9937f5a0647913.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 769,
+        "url": "https://cdn2.steamgriddb.com/logo/288cc0ff022877bd3df94bc9360b9c5d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/288cc0ff022877bd3df94bc9360b9c5d.png",
+        "width": 577,
+        "height": 239
+      }
+    },
+    "344300": {
+      "hero": {
+        "id": 44924,
+        "url": "https://cdn2.steamgriddb.com/hero/dc2eb29b2e1b6e0f36ceedc12cb00032.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/dc2eb29b2e1b6e0f36ceedc12cb00032.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "98%"
+      },
+      "cover": {
+        "id": 51650,
+        "url": "https://cdn2.steamgriddb.com/grid/f60c1886f4c0b55caab4f18ae7c4bbcf.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/f60c1886f4c0b55caab4f18ae7c4bbcf.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 14070,
+        "url": "https://cdn2.steamgriddb.com/logo/3ee7811d398ae2240f5d3f0684ecb8d3.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3ee7811d398ae2240f5d3f0684ecb8d3.png",
+        "width": 1128,
+        "height": 469
+      }
+    },
+    "345220": {
+      "hero": {
+        "id": 2269,
+        "url": "https://cdn2.steamgriddb.com/hero/51de85ddd068f0bc787691d356176df9.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/51de85ddd068f0bc787691d356176df9.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "89%"
+      },
+      "cover": {
+        "id": 81676,
+        "url": "https://cdn2.steamgriddb.com/grid/6c88cf428de660cc00c028e2eb73dcdc.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/6c88cf428de660cc00c028e2eb73dcdc.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 19489,
+        "url": "https://cdn2.steamgriddb.com/logo/db2ed8586b1b0c3bb5e046904a1b1f59.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/db2ed8586b1b0c3bb5e046904a1b1f59.png",
+        "width": 1045,
+        "height": 942
+      }
+    },
+    "346830": {
+      "hero": {
+        "id": 7703,
+        "url": "https://cdn2.steamgriddb.com/hero/c1b8bf9e071c0dabb899e7a27f353762.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c1b8bf9e071c0dabb899e7a27f353762.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "74%"
+      },
+      "cover": {
+        "id": 126845,
+        "url": "https://cdn2.steamgriddb.com/grid/cd6544b0ab90949c415ed0d775c25384.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/cd6544b0ab90949c415ed0d775c25384.png",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 26029,
+        "url": "https://cdn2.steamgriddb.com/logo/16af635d9bcc11766919e03aebcb8cf8.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/16af635d9bcc11766919e03aebcb8cf8.png",
+        "width": 2725,
+        "height": 1923
+      }
+    },
+    "351970": {
+      "hero": {
+        "id": 33280,
+        "url": "https://cdn2.steamgriddb.com/hero/0bb275959bab94a82b9d376d39efdace.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/0bb275959bab94a82b9d376d39efdace.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "78%"
+      },
+      "cover": {
+        "id": 129722,
+        "url": "https://cdn2.steamgriddb.com/grid/457e7f7202e02bc05533389d9e9aef86.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/457e7f7202e02bc05533389d9e9aef86.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 27599,
+        "url": "https://cdn2.steamgriddb.com/logo/b856243e684b903de6085dc70830792a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b856243e684b903de6085dc70830792a.png",
+        "width": 992,
+        "height": 375
+      }
+    },
+    "361990": {
+      "hero": {
+        "id": 2993,
+        "url": "https://cdn2.steamgriddb.com/hero/58aaee7ae94b52697ad3b9275d46ec7f.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/58aaee7ae94b52697ad3b9275d46ec7f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "65%"
+      },
+      "cover": {
+        "id": 93638,
+        "url": "https://cdn2.steamgriddb.com/grid/56f1a09566bc388a65b3007a201f0ff5.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/56f1a09566bc388a65b3007a201f0ff5.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 1878,
+        "url": "https://cdn2.steamgriddb.com/logo/dc5d637ed5e62c36ecb73b654b05ba2a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/dc5d637ed5e62c36ecb73b654b05ba2a.png",
+        "width": 715,
+        "height": 389
+      }
+    },
+    "367580": {
+      "hero": {
+        "id": 56800,
+        "url": "https://cdn2.steamgriddb.com/hero/75ea6c4782bcc53ca0e23347dc0dbbfd.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/75ea6c4782bcc53ca0e23347dc0dbbfd.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "27%"
+      },
+      "logo": {
+        "id": 14806,
+        "url": "https://cdn2.steamgriddb.com/logo/da16089c5560ff14541029aceefc54de.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/da16089c5560ff14541029aceefc54de.png",
+        "width": 314,
+        "height": 315
+      }
+    },
+    "371330": {
+      "hero": {
+        "id": 23698,
+        "url": "https://cdn2.steamgriddb.com/hero/32ce0810156d354c895196cef68b2762.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/32ce0810156d354c895196cef68b2762.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "60%"
+      },
+      "cover": {
+        "id": 92327,
+        "url": "https://cdn2.steamgriddb.com/grid/2c9be8953c9a0075813e237cf76d49b4.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/2c9be8953c9a0075813e237cf76d49b4.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 27026,
+        "url": "https://cdn2.steamgriddb.com/logo/76652668cad0e5ab9abedb7d7357d6fd.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/76652668cad0e5ab9abedb7d7357d6fd.png",
+        "width": 226,
+        "height": 185
+      }
+    },
+    "372360": {
+      "hero": {
+        "id": 24172,
+        "url": "https://cdn2.steamgriddb.com/hero/69a439a315090bb3660bf73909829363.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/69a439a315090bb3660bf73909829363.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "81%"
+      },
+      "cover": {
+        "id": 100701,
+        "url": "https://cdn2.steamgriddb.com/grid/416d07c6075b83e829f5caa29891cdf2.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/416d07c6075b83e829f5caa29891cdf2.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 1070,
+        "url": "https://cdn2.steamgriddb.com/logo/dc58e3a306451c9d670adcd37004f48f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/dc58e3a306451c9d670adcd37004f48f.png",
+        "width": 993,
+        "height": 417
+      }
+    },
+    "374830": {
+      "hero": {
+        "id": 58420,
+        "url": "https://cdn2.steamgriddb.com/hero/97b666ef0cb5b02f3eeb171050a97a39.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/97b666ef0cb5b02f3eeb171050a97a39.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "9%"
+      },
+      "cover": {
+        "id": 57940,
+        "url": "https://cdn2.steamgriddb.com/grid/14c469519a2a389d90d58318d120c3ac.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/14c469519a2a389d90d58318d120c3ac.jpg",
+        "width": 600,
+        "height": 900
+      }
+    },
+    "383230": {
+      "hero": {
+        "id": 4437,
+        "url": "https://cdn2.steamgriddb.com/hero/4bbbe6cb5982b9110413c40f3cce680b.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4bbbe6cb5982b9110413c40f3cce680b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "43%"
+      },
+      "cover": {
+        "id": 45499,
+        "url": "https://cdn2.steamgriddb.com/grid/0259efa4c1af4483993ba098982ae298.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/0259efa4c1af4483993ba098982ae298.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 3725,
+        "url": "https://cdn2.steamgriddb.com/logo/94ef7214c4a90790186e255304f8fd1f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/94ef7214c4a90790186e255304f8fd1f.png",
+        "width": 868,
+        "height": 488
+      }
+    },
+    "383690": {
+      "cover": {
+        "id": 51351,
+        "url": "https://cdn2.steamgriddb.com/grid/df923feaac652f83477b5fffc19a9930.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/df923feaac652f83477b5fffc19a9930.png",
+        "width": 600,
+        "height": 900
+      }
+    },
+    "390520": {
+      "hero": {
+        "id": 43343,
+        "url": "https://cdn2.steamgriddb.com/hero/c888f742e4c25846c0733b03607e6078.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c888f742e4c25846c0733b03607e6078.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "39%"
+      },
+      "logo": {
+        "id": 54397,
+        "url": "https://cdn2.steamgriddb.com/logo/c715b7f9c127a03df75863d57da84c6c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c715b7f9c127a03df75863d57da84c6c.png",
+        "width": 851,
+        "height": 274
+      }
+    },
+    "394160": {
+      "hero": {
+        "id": 11036,
+        "url": "https://cdn2.steamgriddb.com/hero/bbf37bc29caa653170cf5a578f1e7464.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/bbf37bc29caa653170cf5a578f1e7464.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "35%"
+      },
+      "cover": {
+        "id": 50062,
+        "url": "https://cdn2.steamgriddb.com/grid/02dd0428a167bde5e5b544cc1aae3f74.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/02dd0428a167bde5e5b544cc1aae3f74.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 102219,
+        "url": "https://cdn2.steamgriddb.com/logo/275894ffe88d9bb011e871234a03f83b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/275894ffe88d9bb011e871234a03f83b.png",
+        "width": 1567,
+        "height": 535
+      }
+    },
+    "394830": {
+      "hero": {
+        "id": 35909,
+        "url": "https://cdn2.steamgriddb.com/hero/84ee449117836706100e5c10b2c8ce38.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/84ee449117836706100e5c10b2c8ce38.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "30%"
+      },
+      "cover": {
+        "id": 63487,
+        "url": "https://cdn2.steamgriddb.com/grid/3a661b9cc5e2249971a261424f1ce405.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/3a661b9cc5e2249971a261424f1ce405.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 85492,
+        "url": "https://cdn2.steamgriddb.com/logo/7e0897a3707fb6bf914fe2ac4c5d6fff.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7e0897a3707fb6bf914fe2ac4c5d6fff.png",
+        "width": 949,
+        "height": 882
+      }
+    },
+    "397270": {
+      "logo": {
+        "id": 4551,
+        "url": "https://cdn2.steamgriddb.com/logo/19eca5979ccbb752778e6c5f090dc9b6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/19eca5979ccbb752778e6c5f090dc9b6.png",
+        "width": 972,
+        "height": 227
+      }
+    },
+    "401190": {
+      "hero": {
+        "id": 80771,
+        "url": "https://cdn2.steamgriddb.com/hero/ef6c6bd7a0dc9be0335a2f008fa1e210.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ef6c6bd7a0dc9be0335a2f008fa1e210.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "77%"
+      },
+      "cover": {
+        "id": 51316,
+        "url": "https://cdn2.steamgriddb.com/grid/3fa6337ffc1e0d497ac2f894b4ae7084.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/3fa6337ffc1e0d497ac2f894b4ae7084.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 238,
+        "url": "https://cdn2.steamgriddb.com/logo/ac1dd209cbcc5e5d1c6e28598e8cbbe8.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ac1dd209cbcc5e5d1c6e28598e8cbbe8.png",
+        "width": 1920,
+        "height": 299
+      }
+    },
+    "403430": {
+      "hero": {
+        "id": 9575,
+        "url": "https://cdn2.steamgriddb.com/hero/4d8bd3f7351f4fee76ba17594f070ddd.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4d8bd3f7351f4fee76ba17594f070ddd.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "90%"
+      },
+      "cover": {
+        "id": 50064,
+        "url": "https://cdn2.steamgriddb.com/grid/9165d83699e3d014274f4737d169a2a0.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/9165d83699e3d014274f4737d169a2a0.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 64574,
+        "url": "https://cdn2.steamgriddb.com/logo/e21175138405a0e904b14145055dd4a4.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e21175138405a0e904b14145055dd4a4.png",
+        "width": 1498,
+        "height": 993
+      }
+    },
+    "409070": {
+      "hero": {
+        "id": 8091,
+        "url": "https://cdn2.steamgriddb.com/hero/37740d59bb0eb7b4493725b2e0e5289b.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/37740d59bb0eb7b4493725b2e0e5289b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "86%"
+      },
+      "cover": {
+        "id": 75365,
+        "url": "https://cdn2.steamgriddb.com/grid/001a3678cacf4ea11a20f88a8ea80cea.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/001a3678cacf4ea11a20f88a8ea80cea.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10241,
+        "url": "https://cdn2.steamgriddb.com/logo/1379719828be9ee6b08ca64edb818e2b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/1379719828be9ee6b08ca64edb818e2b.png",
+        "width": 896,
+        "height": 226
+      }
+    },
+    "410890": {
+      "hero": {
+        "id": 23861,
+        "url": "https://cdn2.steamgriddb.com/hero/031a2f22d6a36d878fc136c3b170276f.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/031a2f22d6a36d878fc136c3b170276f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "60%"
+      },
+      "logo": {
+        "id": 169613,
+        "url": "https://cdn2.steamgriddb.com/logo/194c94665fa33ae403336e561eaa240c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/194c94665fa33ae403336e561eaa240c.png",
+        "width": 812,
+        "height": 289
+      }
+    },
+    "422250": {
+      "hero": {
+        "id": 4074,
+        "url": "https://cdn2.steamgriddb.com/hero/0f9cafd014db7a619ddb4276af0d692c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/0f9cafd014db7a619ddb4276af0d692c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "77%"
+      },
+      "cover": {
+        "id": 42362,
+        "url": "https://cdn2.steamgriddb.com/grid/e18d4612b5341e4a20de3c095a552597.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e18d4612b5341e4a20de3c095a552597.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 803,
+        "url": "https://cdn2.steamgriddb.com/logo/1aa48fc4880bb0c9b8a3bf979d3b917e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/1aa48fc4880bb0c9b8a3bf979d3b917e.png",
+        "width": 2538,
+        "height": 993
+      }
+    },
+    "429470": {
+      "hero": {
+        "id": 4256,
+        "url": "https://cdn2.steamgriddb.com/hero/ec99dd0bbd9458bc47d4b550b55aa1b2.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ec99dd0bbd9458bc47d4b550b55aa1b2.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "42%"
+      },
+      "cover": {
+        "id": 53394,
+        "url": "https://cdn2.steamgriddb.com/grid/856fe0df69f9bce5aec8661145686ccc.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/856fe0df69f9bce5aec8661145686ccc.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 995,
+        "url": "https://cdn2.steamgriddb.com/logo/2bcab9d935d219641434683dd9d18a03.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2bcab9d935d219641434683dd9d18a03.png",
+        "width": 641,
+        "height": 125
+      }
+    },
+    "431710": {
+      "hero": {
+        "id": 4257,
+        "url": "https://cdn2.steamgriddb.com/hero/c5e1ab9c931df8f5e4c5a8aa53837d52.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c5e1ab9c931df8f5e4c5a8aa53837d52.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "cover": {
+        "id": 53392,
+        "url": "https://cdn2.steamgriddb.com/grid/4ea662b556326c49db642235581ef78a.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/4ea662b556326c49db642235581ef78a.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 996,
+        "url": "https://cdn2.steamgriddb.com/logo/0b8aff0438617c055eb55f0ba5d226fa.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0b8aff0438617c055eb55f0ba5d226fa.png",
+        "width": 641,
+        "height": 125
+      }
+    },
+    "438490": {
+      "hero": {
+        "id": 1367,
+        "url": "https://cdn2.steamgriddb.com/hero/a223c6b3710f85df22e9377d6c4f7553.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a223c6b3710f85df22e9377d6c4f7553.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "63%"
+      },
+      "cover": {
+        "id": 61043,
+        "url": "https://cdn2.steamgriddb.com/grid/03f46deabff97c9545515d60917da1cf.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/03f46deabff97c9545515d60917da1cf.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 15049,
+        "url": "https://cdn2.steamgriddb.com/logo/71e8991cd0a67bcc371061aa0a95bf82.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/71e8991cd0a67bcc371061aa0a95bf82.png",
+        "width": 516,
+        "height": 133
+      }
+    },
+    "439250": {
+      "hero": {
+        "id": 131195,
+        "url": "https://cdn2.steamgriddb.com/hero/170b828c2e941309c1c71ad787335259.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/170b828c2e941309c1c71ad787335259.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "52%"
+      },
+      "cover": {
+        "id": 53393,
+        "url": "https://cdn2.steamgriddb.com/grid/0e4db57136770ae75340c7c61df00315.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/0e4db57136770ae75340c7c61df00315.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 997,
+        "url": "https://cdn2.steamgriddb.com/logo/ec5aa0b7846082a2415f0902f0da88f2.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ec5aa0b7846082a2415f0902f0da88f2.png",
+        "width": 641,
+        "height": 125
+      }
+    },
+    "440730": {
+      "hero": {
+        "id": 37258,
+        "url": "https://cdn2.steamgriddb.com/hero/06781582cbd7179eef4d03e3e72f3ede.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/06781582cbd7179eef4d03e3e72f3ede.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "51%"
+      },
+      "cover": {
+        "id": 147492,
+        "url": "https://cdn2.steamgriddb.com/grid/8d239a3ae4d3c580b513bc16dd8fdda5.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8d239a3ae4d3c580b513bc16dd8fdda5.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 38275,
+        "url": "https://cdn2.steamgriddb.com/logo/4ee3a0ca5b398afe5f6c8610ebf49e39.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4ee3a0ca5b398afe5f6c8610ebf49e39.png",
+        "width": 524,
+        "height": 244
+      }
+    },
+    "441830": {
+      "logo": {
+        "id": 88451,
+        "url": "https://cdn2.steamgriddb.com/logo/79981c4cec64c7e9bafd03b9b7878972.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/79981c4cec64c7e9bafd03b9b7878972.png",
+        "width": 1000,
+        "height": 286
+      }
+    },
+    "444220": {
+      "hero": {
+        "id": 3024,
+        "url": "https://cdn2.steamgriddb.com/hero/e5522f7ac7cd76f19b396595c9c25b40.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/e5522f7ac7cd76f19b396595c9c25b40.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "87%"
+      },
+      "cover": {
+        "id": 46661,
+        "url": "https://cdn2.steamgriddb.com/grid/6fba9ab96aa12c4c9d01e74b66a74485.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/6fba9ab96aa12c4c9d01e74b66a74485.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 4515,
+        "url": "https://cdn2.steamgriddb.com/logo/bf56a1b37b94243486b2034f8479c475.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/bf56a1b37b94243486b2034f8479c475.png",
+        "width": 600,
+        "height": 190
+      }
+    },
+    "446640": {
+      "hero": {
+        "id": 4259,
+        "url": "https://cdn2.steamgriddb.com/hero/094bb65ef46d3eb4be0a87877ec333eb.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/094bb65ef46d3eb4be0a87877ec333eb.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "80%"
+      },
+      "cover": {
+        "id": 53395,
+        "url": "https://cdn2.steamgriddb.com/grid/98d103999c57b2e26b98ab2404d9e12a.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/98d103999c57b2e26b98ab2404d9e12a.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 998,
+        "url": "https://cdn2.steamgriddb.com/logo/9ab0d88431732957a618d4a469a0d4c3.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/9ab0d88431732957a618d4a469a0d4c3.png",
+        "width": 641,
+        "height": 125
+      }
+    },
+    "448850": {
+      "hero": {
+        "id": 4916,
+        "url": "https://cdn2.steamgriddb.com/hero/f5e62af885293cf4d511ceef31e61c80.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f5e62af885293cf4d511ceef31e61c80.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "51%"
+      },
+      "cover": {
+        "id": 37602,
+        "url": "https://cdn2.steamgriddb.com/grid/d0f1a9b2f77a08666d7e113e418643d0.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/d0f1a9b2f77a08666d7e113e418643d0.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 2007,
+        "url": "https://cdn2.steamgriddb.com/logo/a00e5eb0973d24649a4a920fc53d9564.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/a00e5eb0973d24649a4a920fc53d9564.png",
+        "width": 1014,
+        "height": 229
+      }
+    },
+    "455400": {
+      "hero": {
+        "id": 20591,
+        "url": "https://cdn2.steamgriddb.com/hero/2de8d3829c34f96ae608052ecd132895.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/2de8d3829c34f96ae608052ecd132895.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "44%"
+      },
+      "cover": {
+        "id": 36137,
+        "url": "https://cdn2.steamgriddb.com/grid/115627429ce0a6b0c876779fc835f1e1.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/115627429ce0a6b0c876779fc835f1e1.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 7328,
+        "url": "https://cdn2.steamgriddb.com/logo/7c250678f61f49092fa0d4040e5e54e9.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7c250678f61f49092fa0d4040e5e54e9.png",
+        "width": 2048,
+        "height": 1416
+      }
+    },
+    "457760": {
+      "hero": {
+        "id": 16013,
+        "url": "https://cdn2.steamgriddb.com/hero/7842858ddde53cb0a24dc8c9fea4f92b.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/7842858ddde53cb0a24dc8c9fea4f92b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "54%"
+      },
+      "cover": {
+        "id": 67519,
+        "url": "https://cdn2.steamgriddb.com/grid/e586564c9a877f887aaa493460b23ebf.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e586564c9a877f887aaa493460b23ebf.png",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 4717,
+        "url": "https://cdn2.steamgriddb.com/logo/1a344877f11195aaf947ccfe48ee9c89.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/1a344877f11195aaf947ccfe48ee9c89.png",
+        "width": 909,
+        "height": 716
+      }
+    },
+    "460870": {
+      "hero": {
+        "id": 1433,
+        "url": "https://cdn2.steamgriddb.com/hero/b069b3415151fa7217e870017374de7c.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b069b3415151fa7217e870017374de7c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "16%"
+      },
+      "cover": {
+        "id": 39150,
+        "url": "https://cdn2.steamgriddb.com/grid/2db7eeae7f99ed6e1d9da81d5e97682f.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/2db7eeae7f99ed6e1d9da81d5e97682f.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 3383,
+        "url": "https://cdn2.steamgriddb.com/logo/0668e20b3c9e9185b04b3d2a9dc8fa2d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0668e20b3c9e9185b04b3d2a9dc8fa2d.png",
+        "width": 960,
+        "height": 280
+      }
+    },
+    "461840": {
+      "hero": {
+        "id": 10668,
+        "url": "https://cdn2.steamgriddb.com/hero/32609807394d8cca2b23a6d9a75ccedd.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/32609807394d8cca2b23a6d9a75ccedd.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "58%"
+      },
+      "cover": {
+        "id": 121532,
+        "url": "https://cdn2.steamgriddb.com/grid/40d34cbce884996f62ecbfecdcd7d5b1.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/40d34cbce884996f62ecbfecdcd7d5b1.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 13305,
+        "url": "https://cdn2.steamgriddb.com/logo/b0f7ec2784174fdce2f2de20d3941d96.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b0f7ec2784174fdce2f2de20d3941d96.png",
+        "width": 622,
+        "height": 97
+      }
+    },
+    "462960": {
+      "hero": {
+        "id": 23074,
+        "url": "https://cdn2.steamgriddb.com/hero/6f83ec67962a671eafd2e888e6a90dda.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6f83ec67962a671eafd2e888e6a90dda.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "cover": {
+        "id": 114228,
+        "url": "https://cdn2.steamgriddb.com/grid/de8533ddcffdabfdba17d459ddbb865d.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/de8533ddcffdabfdba17d459ddbb865d.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 26506,
+        "url": "https://cdn2.steamgriddb.com/logo/d2914b5a87db31f698feaf32bfd1241f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d2914b5a87db31f698feaf32bfd1241f.png",
+        "width": 682,
+        "height": 561
+      }
+    },
+    "463220": {
+      "hero": {
+        "id": 14075,
+        "url": "https://cdn2.steamgriddb.com/hero/69ee114722e3e7df044c4eaec11ff77c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/69ee114722e3e7df044c4eaec11ff77c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "27%"
+      },
+      "cover": {
+        "id": 68420,
+        "url": "https://cdn2.steamgriddb.com/grid/0a68dd43c227b0e66d52665d6c3ca8ba.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/0a68dd43c227b0e66d52665d6c3ca8ba.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 4604,
+        "url": "https://cdn2.steamgriddb.com/logo/d630553e32ae21fb1a6df39c702d2c5c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d630553e32ae21fb1a6df39c702d2c5c.png",
+        "width": 393,
+        "height": 72
+      }
+    },
+    "467950": {
+      "hero": {
+        "id": 42183,
+        "url": "https://cdn2.steamgriddb.com/hero/43c3f4510eae2b95164a1a07a2852df6.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/43c3f4510eae2b95164a1a07a2852df6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "78%"
+      },
+      "cover": {
+        "id": 164797,
+        "url": "https://cdn2.steamgriddb.com/grid/0e9ed020560aa3d7c6b0d9bdfc7cee7b.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/0e9ed020560aa3d7c6b0d9bdfc7cee7b.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 44367,
+        "url": "https://cdn2.steamgriddb.com/logo/dd31b8ef014fa2630dc87d559037be7c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/dd31b8ef014fa2630dc87d559037be7c.png",
+        "width": 657,
+        "height": 509
+      }
+    },
+    "468490": {
+      "hero": {
+        "id": 40449,
+        "url": "https://cdn2.steamgriddb.com/hero/b57cd62236ca1d303442a2bf5fd71e05.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b57cd62236ca1d303442a2bf5fd71e05.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "34%"
+      },
+      "cover": {
+        "id": 342690,
+        "url": "https://cdn2.steamgriddb.com/grid/af07a91980faf04c25948f07faa4da30.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/af07a91980faf04c25948f07faa4da30.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 42556,
+        "url": "https://cdn2.steamgriddb.com/logo/fb19cd16b3d02a384fadb1100113b41e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/fb19cd16b3d02a384fadb1100113b41e.png",
+        "width": 483,
+        "height": 309
+      }
+    },
+    "470210": {
+      "hero": {
+        "id": 42003,
+        "url": "https://cdn2.steamgriddb.com/hero/e89b40e45012370acb2fc278b3cb64fd.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/e89b40e45012370acb2fc278b3cb64fd.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "16%"
+      },
+      "cover": {
+        "id": 52528,
+        "url": "https://cdn2.steamgriddb.com/grid/0c7f2f29d56d894bf17ab6dee7034082.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/0c7f2f29d56d894bf17ab6dee7034082.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 56642,
+        "url": "https://cdn2.steamgriddb.com/logo/2988178ffc225e59eaeff9e6578e1651.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2988178ffc225e59eaeff9e6578e1651.png",
+        "width": 891,
+        "height": 495
+      }
+    },
+    "494580": {
+      "hero": {
+        "id": 18431,
+        "url": "https://cdn2.steamgriddb.com/hero/9cac92499b25860c07fbe66f3d10eac6.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9cac92499b25860c07fbe66f3d10eac6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "65%"
+      },
+      "cover": {
+        "id": 37164,
+        "url": "https://cdn2.steamgriddb.com/grid/bf050ac42411f066b9f802fe83ae053b.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/bf050ac42411f066b9f802fe83ae053b.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 8134,
+        "url": "https://cdn2.steamgriddb.com/logo/03b92cd507ff5870df0db7f074728830.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/03b92cd507ff5870df0db7f074728830.png",
+        "width": 900,
+        "height": 157
+      }
+    },
+    "500320": {
+      "hero": {
+        "id": 47788,
+        "url": "https://cdn2.steamgriddb.com/hero/f923af82780472d2c31bb6cea94ba72f.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f923af82780472d2c31bb6cea94ba72f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "2%"
+      },
+      "cover": {
+        "id": 61253,
+        "url": "https://cdn2.steamgriddb.com/grid/37a846c5cca3fd0057eefecccb870855.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/37a846c5cca3fd0057eefecccb870855.jpg",
+        "width": 600,
+        "height": 900
+      }
+    },
+    "505210": {
+      "hero": {
+        "id": 64085,
+        "url": "https://cdn2.steamgriddb.com/hero/1754754f941af7bb9c557995d8d24c5b.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1754754f941af7bb9c557995d8d24c5b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "51%"
+      },
+      "cover": {
+        "id": 76588,
+        "url": "https://cdn2.steamgriddb.com/grid/1afec504faa8095b6a5d1cd43e567bf9.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/1afec504faa8095b6a5d1cd43e567bf9.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10846,
+        "url": "https://cdn2.steamgriddb.com/logo/d5b2bbd3e57d6c19003667a447475589.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d5b2bbd3e57d6c19003667a447475589.png",
+        "width": 601,
+        "height": 564
+      }
+    },
+    "506730": {
+      "cover": {
+        "id": 163156,
+        "url": "https://cdn2.steamgriddb.com/grid/1f92acd0ed67aa78861b55404de3eeea.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/1f92acd0ed67aa78861b55404de3eeea.png",
+        "width": 600,
+        "height": 900
+      }
+    },
+    "508180": {
+      "hero": {
+        "id": 18247,
+        "url": "https://cdn2.steamgriddb.com/hero/0a117f2c94a8e5fa07208abbbe46083f.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/0a117f2c94a8e5fa07208abbbe46083f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "0%"
+      },
+      "cover": {
+        "id": 46225,
+        "url": "https://cdn2.steamgriddb.com/grid/28f36aa85fbadc0663c2df15a5af35db.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/28f36aa85fbadc0663c2df15a5af35db.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 37343,
+        "url": "https://cdn2.steamgriddb.com/logo/e7964b868c9e6d6506e5a69c1b680ee0.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e7964b868c9e6d6506e5a69c1b680ee0.png",
+        "width": 800,
+        "height": 64
+      }
+    },
+    "525480": {
+      "hero": {
+        "id": 45277,
+        "url": "https://cdn2.steamgriddb.com/hero/9182e0bb1a9048d6d7440d0d87aae908.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9182e0bb1a9048d6d7440d0d87aae908.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "81%"
+      },
+      "cover": {
+        "id": 89680,
+        "url": "https://cdn2.steamgriddb.com/grid/4af327bd5996dde97cec581196c7d201.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/4af327bd5996dde97cec581196c7d201.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 71082,
+        "url": "https://cdn2.steamgriddb.com/logo/130ea99d1ce3a9a86249ea6ca19b98e7.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/130ea99d1ce3a9a86249ea6ca19b98e7.png",
+        "width": 1011,
+        "height": 228
+      }
+    },
+    "526740": {
+      "hero": {
+        "id": 34816,
+        "url": "https://cdn2.steamgriddb.com/hero/2f7b0e4adddb01cbc82c3159212f91c2.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/2f7b0e4adddb01cbc82c3159212f91c2.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "73%"
+      },
+      "cover": {
+        "id": 50592,
+        "url": "https://cdn2.steamgriddb.com/grid/04963cf82bfcc5e652cd52458ba05fe8.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/04963cf82bfcc5e652cd52458ba05fe8.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 36365,
+        "url": "https://cdn2.steamgriddb.com/logo/75e4b350d35c7e5892cfd9432683c990.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/75e4b350d35c7e5892cfd9432683c990.png",
+        "width": 485,
+        "height": 109
+      }
+    },
+    "527270": {
+      "hero": {
+        "id": 5958,
+        "url": "https://cdn2.steamgriddb.com/hero/8fdd149fcaa7058caccc9c4ad5b0d89a.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/8fdd149fcaa7058caccc9c4ad5b0d89a.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "62%"
+      },
+      "cover": {
+        "id": 50042,
+        "url": "https://cdn2.steamgriddb.com/grid/afa8024de2c03966e71d6f94a93b6b93.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/afa8024de2c03966e71d6f94a93b6b93.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 30917,
+        "url": "https://cdn2.steamgriddb.com/logo/7f272b86ea4f734837b281ad960be2f7.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7f272b86ea4f734837b281ad960be2f7.png",
+        "width": 1825,
+        "height": 706
+      }
+    },
+    "527280": {
+      "hero": {
+        "id": 47515,
+        "url": "https://cdn2.steamgriddb.com/hero/9b6edcffd428da99ae60cc01049a8403.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9b6edcffd428da99ae60cc01049a8403.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "56%"
+      },
+      "cover": {
+        "id": 46159,
+        "url": "https://cdn2.steamgriddb.com/grid/4549427ab501fca3449d6450165e060a.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/4549427ab501fca3449d6450165e060a.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 4518,
+        "url": "https://cdn2.steamgriddb.com/logo/597c7b407a02cc0a92167e7a371eca25.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/597c7b407a02cc0a92167e7a371eca25.png",
+        "width": 1600,
+        "height": 771
+      }
+    },
+    "528660": {
+      "hero": {
+        "id": 8579,
+        "url": "https://cdn2.steamgriddb.com/hero/4f20f7f5d2e7a1b640ebc8244428558c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4f20f7f5d2e7a1b640ebc8244428558c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "85%"
+      },
+      "cover": {
+        "id": 68637,
+        "url": "https://cdn2.steamgriddb.com/grid/b0597d04932a8698589dfb175cb05e69.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/b0597d04932a8698589dfb175cb05e69.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 5202,
+        "url": "https://cdn2.steamgriddb.com/logo/4fbe073f17f161810fdf3dab1307b30f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4fbe073f17f161810fdf3dab1307b30f.png",
+        "width": 1200,
+        "height": 237
+      }
+    },
+    "545690": {
+      "hero": {
+        "id": 17884,
+        "url": "https://cdn2.steamgriddb.com/hero/d468e2fdf2626d801897db0a0e8915d6.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d468e2fdf2626d801897db0a0e8915d6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "57%"
+      },
+      "logo": {
+        "id": 59611,
+        "url": "https://cdn2.steamgriddb.com/logo/b7e2382b9532f5981a9bad12fa0a4349.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b7e2382b9532f5981a9bad12fa0a4349.png",
+        "width": 5000,
+        "height": 2638
+      }
+    },
+    "546930": {
+      "hero": {
+        "id": 153219,
+        "url": "https://cdn2.steamgriddb.com/hero/6d02894c893c44917a4e20a4bb6a9d71.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6d02894c893c44917a4e20a4bb6a9d71.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "40%"
+      },
+      "cover": {
+        "id": 56617,
+        "url": "https://cdn2.steamgriddb.com/grid/956c5963bbe915d03b855c0bd0d1a822.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/956c5963bbe915d03b855c0bd0d1a822.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 51490,
+        "url": "https://cdn2.steamgriddb.com/logo/4ae3e71b9411d00d7882e75f815321df.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4ae3e71b9411d00d7882e75f815321df.png",
+        "width": 1131,
+        "height": 138
+      }
+    },
+    "553640": {
+      "logo": {
+        "id": 107726,
+        "url": "https://cdn2.steamgriddb.com/logo/8bbc1d020288b6cd872a6e1aa8b19d85.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8bbc1d020288b6cd872a6e1aa8b19d85.png",
+        "width": 640,
+        "height": 175
+      }
+    },
+    "556280": {
+      "hero": {
+        "id": 27699,
+        "url": "https://cdn2.steamgriddb.com/hero/c90276ece06f672e8a5abcc3487b37e5.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c90276ece06f672e8a5abcc3487b37e5.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "60%"
+      },
+      "cover": {
+        "id": 76440,
+        "url": "https://cdn2.steamgriddb.com/grid/118c6414bfdd24593df92c122223f804.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/118c6414bfdd24593df92c122223f804.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 129607,
+        "url": "https://cdn2.steamgriddb.com/logo/484d9117eb25032c1358f6079b21183e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/484d9117eb25032c1358f6079b21183e.png",
+        "width": 1719,
+        "height": 232
+      }
+    },
+    "556870": {
+      "hero": {
+        "id": 8551,
+        "url": "https://cdn2.steamgriddb.com/hero/ebeb300882677f350ea818c8f333f5b9.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ebeb300882677f350ea818c8f333f5b9.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "15%"
+      },
+      "cover": {
+        "id": 64867,
+        "url": "https://cdn2.steamgriddb.com/grid/2e5dd1d2ae52daa53c862ffa6cb6afa1.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/2e5dd1d2ae52daa53c862ffa6cb6afa1.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10851,
+        "url": "https://cdn2.steamgriddb.com/logo/7792b558ca0c76d24d695582021ac501.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7792b558ca0c76d24d695582021ac501.png",
+        "width": 225,
+        "height": 186
+      }
+    },
+    "559100": {
+      "hero": {
+        "id": 4039,
+        "url": "https://cdn2.steamgriddb.com/hero/1cd73be1e256a7405516501e94e892ac.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1cd73be1e256a7405516501e94e892ac.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "60%"
+      },
+      "logo": {
+        "id": 2151,
+        "url": "https://cdn2.steamgriddb.com/logo/350db081a661525235354dd3e19b8c05.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/350db081a661525235354dd3e19b8c05.png",
+        "width": 2031,
+        "height": 2048
+      }
+    },
+    "567280": {
+      "hero": {
+        "id": 8559,
+        "url": "https://cdn2.steamgriddb.com/hero/c0ad6deb373037e7f63f219c850e3396.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c0ad6deb373037e7f63f219c850e3396.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "80%"
+      },
+      "cover": {
+        "id": 55168,
+        "url": "https://cdn2.steamgriddb.com/grid/86cf104146188633762d3b4f267dbce9.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/86cf104146188633762d3b4f267dbce9.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10858,
+        "url": "https://cdn2.steamgriddb.com/logo/c05c0c0aa89b97effea59096cad7bd60.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c05c0c0aa89b97effea59096cad7bd60.png",
+        "width": 426,
+        "height": 65
+      }
+    },
+    "567290": {
+      "hero": {
+        "id": 8562,
+        "url": "https://cdn2.steamgriddb.com/hero/37cfff3c04f95b22bcf166df586cd7a9.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/37cfff3c04f95b22bcf166df586cd7a9.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "2%"
+      },
+      "cover": {
+        "id": 50333,
+        "url": "https://cdn2.steamgriddb.com/grid/eeceab35f5e0b21c53a7c5868d1b08cb.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/eeceab35f5e0b21c53a7c5868d1b08cb.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10861,
+        "url": "https://cdn2.steamgriddb.com/logo/a4267159aa970aa5a6542bcbb7ef575e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/a4267159aa970aa5a6542bcbb7ef575e.png",
+        "width": 852,
+        "height": 154
+      }
+    },
+    "567580": {
+      "hero": {
+        "id": 14043,
+        "url": "https://cdn2.steamgriddb.com/hero/999c6838f46b9a572fc823ee0590dd15.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/999c6838f46b9a572fc823ee0590dd15.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "76%"
+      },
+      "cover": {
+        "id": 229161,
+        "url": "https://cdn2.steamgriddb.com/grid/6373a3c0273eb185ad1dacf4295c3247.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/6373a3c0273eb185ad1dacf4295c3247.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 60138,
+        "url": "https://cdn2.steamgriddb.com/logo/5e8c71ec0e99c93959d79794c1b2dd3b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/5e8c71ec0e99c93959d79794c1b2dd3b.png",
+        "width": 505,
+        "height": 55
+      }
+    },
+    "574640": {
+      "hero": {
+        "id": 22460,
+        "url": "https://cdn2.steamgriddb.com/hero/1f7eb1415d86eae96d8058babc672e05.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1f7eb1415d86eae96d8058babc672e05.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "75%"
+      },
+      "cover": {
+        "id": 71119,
+        "url": "https://cdn2.steamgriddb.com/grid/68fed5f437feea792d5db661abc7ac85.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/68fed5f437feea792d5db661abc7ac85.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 39715,
+        "url": "https://cdn2.steamgriddb.com/logo/dc377cb284d45f3425140456dd4cceef.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/dc377cb284d45f3425140456dd4cceef.png",
+        "width": 1651,
+        "height": 313
+      }
+    },
+    "575550": {
+      "hero": {
+        "id": 21198,
+        "url": "https://cdn2.steamgriddb.com/hero/bbbc2dd37f2c9a36f393493b152d7bda.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/bbbc2dd37f2c9a36f393493b152d7bda.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "41%"
+      },
+      "cover": {
+        "id": 88851,
+        "url": "https://cdn2.steamgriddb.com/grid/cfd3134cee684369164c882df21f326b.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/cfd3134cee684369164c882df21f326b.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 5423,
+        "url": "https://cdn2.steamgriddb.com/logo/7cc5ca26d6fbb6db2b134ef07cc68925.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7cc5ca26d6fbb6db2b134ef07cc68925.png",
+        "width": 430,
+        "height": 190
+      }
+    },
+    "575950": {
+      "cover": {
+        "id": 132257,
+        "url": "https://cdn2.steamgriddb.com/grid/85876892f743fd16b7d3054c02443361.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/85876892f743fd16b7d3054c02443361.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 110325,
+        "url": "https://cdn2.steamgriddb.com/logo/3ee3d98f875e780f1f690f15179f0be9.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3ee3d98f875e780f1f690f15179f0be9.png",
+        "width": 338,
+        "height": 175
+      }
+    },
+    "576500": {
+      "hero": {
+        "id": 1643,
+        "url": "https://cdn2.steamgriddb.com/hero/f670ef5d2d6bdf8f29450a970494dd64.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f670ef5d2d6bdf8f29450a970494dd64.png",
+        "width": 1920,
+        "height": 620,
+        "focus": "13%"
+      },
+      "cover": {
+        "id": 116448,
+        "url": "https://cdn2.steamgriddb.com/grid/84197cb58253061874fcc43fce417a7c.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/84197cb58253061874fcc43fce417a7c.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 2125,
+        "url": "https://cdn2.steamgriddb.com/logo/a012869311d64a44b5a0d567cd20de04.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/a012869311d64a44b5a0d567cd20de04.png",
+        "width": 1285,
+        "height": 101
+      }
+    },
+    "583760": {
+      "hero": {
+        "id": 8546,
+        "url": "https://cdn2.steamgriddb.com/hero/2f4059ce1227f021edc5d9c6f0f17dc1.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/2f4059ce1227f021edc5d9c6f0f17dc1.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "98%"
+      },
+      "cover": {
+        "id": 76595,
+        "url": "https://cdn2.steamgriddb.com/grid/7529a1199de9d0ebf9dd613fb6622b84.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/7529a1199de9d0ebf9dd613fb6622b84.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 87240,
+        "url": "https://cdn2.steamgriddb.com/logo/9895f3bc1f1865907dbe86c588f79d8a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/9895f3bc1f1865907dbe86c588f79d8a.png",
+        "width": 1280,
+        "height": 545
+      }
+    },
+    "586960": {
+      "hero": {
+        "id": 8578,
+        "url": "https://cdn2.steamgriddb.com/hero/b7c0c7d6ce233d0fe18625ea3cd5bdb1.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b7c0c7d6ce233d0fe18625ea3cd5bdb1.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "5%"
+      },
+      "cover": {
+        "id": 56391,
+        "url": "https://cdn2.steamgriddb.com/grid/c5f310321fc01f6e2f153dfb7443e435.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c5f310321fc01f6e2f153dfb7443e435.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10907,
+        "url": "https://cdn2.steamgriddb.com/logo/481d462e46c2ab976294271a175b8929.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/481d462e46c2ab976294271a175b8929.png",
+        "width": 610,
+        "height": 263
+      }
+    },
+    "586970": {
+      "hero": {
+        "id": 34823,
+        "url": "https://cdn2.steamgriddb.com/hero/a08b8a9e3da653c1147cabd415627a4e.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a08b8a9e3da653c1147cabd415627a4e.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "66%"
+      },
+      "cover": {
+        "id": 141022,
+        "url": "https://cdn2.steamgriddb.com/grid/e19786c8fe8c39b371b3198fec76e01b.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e19786c8fe8c39b371b3198fec76e01b.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 87242,
+        "url": "https://cdn2.steamgriddb.com/logo/76292630709c5f9429e29d1be817bd5b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/76292630709c5f9429e29d1be817bd5b.png",
+        "width": 1280,
+        "height": 113
+      }
+    },
+    "587260": {
+      "hero": {
+        "id": 33861,
+        "url": "https://cdn2.steamgriddb.com/hero/429b0e69b87e2517efea925bab949a63.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/429b0e69b87e2517efea925bab949a63.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "46%"
+      },
+      "cover": {
+        "id": 50799,
+        "url": "https://cdn2.steamgriddb.com/grid/c7b02e9e11f56f3518c3ca677149e6ee.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c7b02e9e11f56f3518c3ca677149e6ee.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 8770,
+        "url": "https://cdn2.steamgriddb.com/logo/be4e02ac094a09d32e3c09b34f3883a2.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/be4e02ac094a09d32e3c09b34f3883a2.png",
+        "width": 3180,
+        "height": 749
+      }
+    },
+    "598940": {
+      "hero": {
+        "id": 13673,
+        "url": "https://cdn2.steamgriddb.com/hero/930473a02d035f62b3c3c2628a284416.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/930473a02d035f62b3c3c2628a284416.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "93%"
+      },
+      "cover": {
+        "id": 38476,
+        "url": "https://cdn2.steamgriddb.com/grid/55f8c1c115741faf7519ccc644af7074.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/55f8c1c115741faf7519ccc644af7074.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 16120,
+        "url": "https://cdn2.steamgriddb.com/logo/8810db09a185af4c2c17e706b5ff9470.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8810db09a185af4c2c17e706b5ff9470.png",
+        "width": 848,
+        "height": 472
+      }
+    },
+    "607890": {
+      "hero": {
+        "id": 43838,
+        "url": "https://cdn2.steamgriddb.com/hero/832f8bca9465c6df98528ba13891c147.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/832f8bca9465c6df98528ba13891c147.png",
+        "width": 1920,
+        "height": 620,
+        "focus": "88%"
+      },
+      "cover": {
+        "id": 108505,
+        "url": "https://cdn2.steamgriddb.com/grid/a2cf63ca4d6599be06b852dd252d5bef.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/a2cf63ca4d6599be06b852dd252d5bef.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 46357,
+        "url": "https://cdn2.steamgriddb.com/logo/bc55d3363ee659d6ab6c908b932c7705.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/bc55d3363ee659d6ab6c908b932c7705.png",
+        "width": 4533,
+        "height": 1988
+      }
+    },
+    "609150": {
+      "hero": {
+        "id": 118235,
+        "url": "https://cdn2.steamgriddb.com/hero/c5eb4b89597eb0e0329630b79f996291.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c5eb4b89597eb0e0329630b79f996291.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "52%"
+      },
+      "cover": {
+        "id": 50504,
+        "url": "https://cdn2.steamgriddb.com/grid/25de6b51f059080c2444e869d6569876.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/25de6b51f059080c2444e869d6569876.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 28716,
+        "url": "https://cdn2.steamgriddb.com/logo/8ff28835276bec79658f56f14f699674.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8ff28835276bec79658f56f14f699674.png",
+        "width": 1577,
+        "height": 576
+      }
+    },
+    "642560": {
+      "hero": {
+        "id": 23029,
+        "url": "https://cdn2.steamgriddb.com/hero/3065e37608eff557bbbd771c9c0fb34b.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/3065e37608eff557bbbd771c9c0fb34b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "78%"
+      },
+      "cover": {
+        "id": 143312,
+        "url": "https://cdn2.steamgriddb.com/grid/fee8945059ca2647234a60a572c7d054.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/fee8945059ca2647234a60a572c7d054.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 26391,
+        "url": "https://cdn2.steamgriddb.com/logo/4d04ff8c215cf3678bb0b3aaf7ee4939.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4d04ff8c215cf3678bb0b3aaf7ee4939.png",
+        "width": 796,
+        "height": 311
+      }
+    },
+    "656600": {
+      "hero": {
+        "id": 8547,
+        "url": "https://cdn2.steamgriddb.com/hero/00989c20ff1386dc386d8124ebcba1a5.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/00989c20ff1386dc386d8124ebcba1a5.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "65%"
+      },
+      "cover": {
+        "id": 76620,
+        "url": "https://cdn2.steamgriddb.com/grid/1fcb5c4c068ab273a14f94d2bf31a665.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/1fcb5c4c068ab273a14f94d2bf31a665.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 10849,
+        "url": "https://cdn2.steamgriddb.com/logo/3c2e55b31641e3d4cfd7867dd501c5d9.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3c2e55b31641e3d4cfd7867dd501c5d9.png",
+        "width": 491,
+        "height": 228
+      }
+    },
+    "656610": {
+      "hero": {
+        "id": 84946,
+        "url": "https://cdn2.steamgriddb.com/hero/01c81242a060d70f6f700f4f43117eff.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/01c81242a060d70f6f700f4f43117eff.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "54%"
+      },
+      "cover": {
+        "id": 237177,
+        "url": "https://cdn2.steamgriddb.com/grid/517d838cbd663dbaa5246a3d146f1802.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/517d838cbd663dbaa5246a3d146f1802.jpg",
+        "width": 600,
+        "height": 900
+      }
+    },
+    "680480": {
+      "hero": {
+        "id": 3157,
+        "url": "https://cdn2.steamgriddb.com/hero/2b45e8d6abf59038a975faeeb6dc0782.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/2b45e8d6abf59038a975faeeb6dc0782.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "48%"
+      },
+      "cover": {
+        "id": 63417,
+        "url": "https://cdn2.steamgriddb.com/grid/d9a2872036bccc295e23b8f8662143d0.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/d9a2872036bccc295e23b8f8662143d0.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 47147,
+        "url": "https://cdn2.steamgriddb.com/logo/fd582eb497bfc1fdf07f3e7d0e259b70.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/fd582eb497bfc1fdf07f3e7d0e259b70.png",
+        "width": 754,
+        "height": 338
+      }
+    },
+    "705710": {
+      "cover": {
+        "id": 358516,
+        "url": "https://cdn2.steamgriddb.com/grid/e7565ccea34b3c86981fa7058cc0d0e5.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e7565ccea34b3c86981fa7058cc0d0e5.jpg",
+        "width": 600,
+        "height": 900
+      }
+    },
+    "1042550": {
+      "hero": {
+        "id": 41550,
+        "url": "https://cdn2.steamgriddb.com/hero/d1d35acfd20d413bbda1eae8e208f0b5.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d1d35acfd20d413bbda1eae8e208f0b5.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "92%"
+      }
+    },
+    "3124540": {
+      "cover": {
+        "id": 764868,
+        "url": "https://cdn2.steamgriddb.com/grid/1ee9375a181aeefa2e25d816a4562371.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/1ee9375a181aeefa2e25d816a4562371.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 168889,
+        "url": "https://cdn2.steamgriddb.com/logo/3d5c3ec5c7fadb27b78b9986703c90f2.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3d5c3ec5c7fadb27b78b9986703c90f2.png",
+        "width": 2964,
+        "height": 1546
+      }
+    },
+    "4391790": {
+      "sgdbGameId": 5521831,
+      "sgdbName": "Another Eden Begins",
+      "hero": {
+        "id": 179264,
+        "url": "https://cdn2.steamgriddb.com/hero/d33f35f4e98a57e3be05d103b5e7e605.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d33f35f4e98a57e3be05d103b5e7e605.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "48%"
+      },
+      "cover": {
+        "id": 819101,
+        "url": "https://cdn2.steamgriddb.com/grid/f7df4bd051a7facdd6018b29818d5b5c.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/f7df4bd051a7facdd6018b29818d5b5c.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 176646,
+        "url": "https://cdn2.steamgriddb.com/logo/0b6b4197b785099420dd444724998421.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0b6b4197b785099420dd444724998421.png",
+        "width": 1061,
+        "height": 452
+      }
+    },
+    "4474710": {
+      "sgdbGameId": 5532712,
+      "sgdbName": "Final Fantasy Resonance",
+      "hero": {
+        "id": 182539,
+        "url": "https://cdn2.steamgriddb.com/hero/8a7acb63d0c19c17d85846eba895a56e.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/8a7acb63d0c19c17d85846eba895a56e.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "81%"
+      },
+      "cover": {
+        "id": 835275,
+        "url": "https://cdn2.steamgriddb.com/grid/eb38749822d816b73bbb30c47f59611f.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/eb38749822d816b73bbb30c47f59611f.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 187743,
+        "url": "https://cdn2.steamgriddb.com/logo/9188227a3d436a367fa75d4fd149a925.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/9188227a3d436a367fa75d4fd149a925.png",
+        "width": 997,
+        "height": 463
+      }
+    },
+    "4630570": {
+      "sgdbGameId": 5525386,
+      "sgdbName": "RUNNING TRAIN",
+      "cover": {
+        "id": 847248,
+        "url": "https://cdn2.steamgriddb.com/grid/a39f3d6dc4680627a7ebc9945e4fb7bc.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/a39f3d6dc4680627a7ebc9945e4fb7bc.jpg",
+        "width": 600,
+        "height": 900
+      },
+      "logo": {
+        "id": 185110,
+        "url": "https://cdn2.steamgriddb.com/logo/61c936584f33db623b342c11bba567f1.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/61c936584f33db623b342c11bba567f1.png",
+        "width": 1280,
+        "height": 303
+      }
+    }
+  }
+}
