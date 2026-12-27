@@ -1,10 +1,17 @@
 {
   "metadata": {
     "about": "Wide art for RA games from SteamGridDB, picked in the admin (RA Art). URLs only: thumb for rows and tiles, url behind sheet headers. `marked`: games worth picking art for, with why (admin filter); the site ignores it",
-    "updatedAt": "2026-11-11T13:26:32.399Z"
+    "updatedAt": "2026-12-27T17:13:31.063Z"
   },
   "games": {
     "449": {
+      "logo": {
+        "id": 94395,
+        "url": "https://cdn2.steamgriddb.com/logo/42f685a62d250e19746c2190e21ccf7d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/42f685a62d250e19746c2190e21ccf7d.png",
+        "width": 2961,
+        "height": 1538
+      },
       "sgdbGameId": 12891,
       "sgdbName": "Breath of Fire",
       "grid": {
@@ -23,7 +30,144 @@
         "focus": "60%"
       }
     },
+    "503": {
+      "logo": {
+        "id": 1946,
+        "url": "https://cdn2.steamgriddb.com/logo/1f71e393b3809197ed66df836fe833e5.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/1f71e393b3809197ed66df836fe833e5.png",
+        "width": 545,
+        "height": 538
+      },
+      "sgdbGameId": 35728,
+      "sgdbName": "Tetris Worlds",
+      "grid": {
+        "id": 44318,
+        "url": "https://cdn2.steamgriddb.com/grid/245e57794c369c8617378e285ee9755c.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/245e57794c369c8617378e285ee9755c.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 1755,
+        "url": "https://cdn2.steamgriddb.com/hero/d8d31bd778da8bdd536187c36e48892b.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d8d31bd778da8bdd536187c36e48892b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "86%"
+      }
+    },
+    "508": {
+      "logo": {
+        "id": 24679,
+        "url": "https://cdn2.steamgriddb.com/logo/07b4498a303789d2829445c725dae35a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/07b4498a303789d2829445c725dae35a.png",
+        "width": 2364,
+        "height": 704
+      },
+      "sgdbGameId": 5249689,
+      "sgdbName": "Tetris (Game Boy)",
+      "grid": {
+        "id": 111313,
+        "url": "https://cdn2.steamgriddb.com/grid/8a48999eb24db3f3ead254646577306f.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8a48999eb24db3f3ead254646577306f.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 54619,
+        "url": "https://cdn2.steamgriddb.com/hero/1ce7e1b08aefa82dca980ed52b550310.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1ce7e1b08aefa82dca980ed52b550310.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "15%"
+      }
+    },
+    "515": {
+      "logo": {
+        "id": 73541,
+        "url": "https://cdn2.steamgriddb.com/logo/27d46017e2bfacef1fb6a88ab6ea11af.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/27d46017e2bfacef1fb6a88ab6ea11af.png",
+        "width": 10000,
+        "height": 6004
+      },
+      "sgdbGameId": 33987,
+      "sgdbName": "Pokémon FireRed Version",
+      "grid": {
+        "id": 501152,
+        "url": "https://cdn2.steamgriddb.com/grid/d88cfff42952ea4e0bef4cc0ea19af66.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/d88cfff42952ea4e0bef4cc0ea19af66.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 54754,
+        "url": "https://cdn2.steamgriddb.com/hero/6c71c32d4dbcd21cd73552855eed2d79.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6c71c32d4dbcd21cd73552855eed2d79.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "55%"
+      }
+    },
+    "519": {
+      "sgdbGameId": 34478,
+      "sgdbName": "Final Fantasy Tactics Advance",
+      "hero": {
+        "id": 30845,
+        "url": "https://cdn2.steamgriddb.com/hero/6dd2f7fb9018bfcd8c3be1f8e65224ae.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6dd2f7fb9018bfcd8c3be1f8e65224ae.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "63%"
+      },
+      "grid": {
+        "id": 39646,
+        "url": "https://cdn2.steamgriddb.com/grid/7ac6d80c42fdb4020030b1cb9ed708f5.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/7ac6d80c42fdb4020030b1cb9ed708f5.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 31876,
+        "url": "https://cdn2.steamgriddb.com/logo/3695c15033a98875d655072649e59b27.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3695c15033a98875d655072649e59b27.png",
+        "width": 1207,
+        "height": 643
+      }
+    },
+    "559": {
+      "sgdbGameId": 34539,
+      "sgdbName": "The Legend of Zelda: The Minish Cap",
+      "hero": {
+        "id": 72710,
+        "url": "https://cdn2.steamgriddb.com/hero/87294011f0e8aa7e329fa6184874bc44.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/87294011f0e8aa7e329fa6184874bc44.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "48%"
+      },
+      "grid": {
+        "id": 197732,
+        "url": "https://cdn2.steamgriddb.com/grid/ecc7537454d05fef5168f43c10f44733.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ecc7537454d05fef5168f43c10f44733.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 6431,
+        "url": "https://cdn2.steamgriddb.com/logo/e1dc4bf1f94e87fdfeb2d91ae3dc10ef.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e1dc4bf1f94e87fdfeb2d91ae3dc10ef.png",
+        "width": 1698,
+        "height": 988
+      }
+    },
     "575": {
+      "logo": {
+        "id": 25254,
+        "url": "https://cdn2.steamgriddb.com/logo/596676c0468e1aa77be2d247aa42455e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/596676c0468e1aa77be2d247aa42455e.png",
+        "width": 2879,
+        "height": 900
+      },
       "sgdbGameId": 5,
       "sgdbName": "Mega Man Battle Network",
       "grid": {
@@ -42,7 +186,40 @@
         "focus": "49%"
       }
     },
+    "668": {
+      "logo": {
+        "id": 6894,
+        "url": "https://cdn2.steamgriddb.com/logo/69ec5030f78a9b735402d133317bf5f6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/69ec5030f78a9b735402d133317bf5f6.png",
+        "width": 3611,
+        "height": 1877
+      },
+      "sgdbGameId": 34971,
+      "sgdbName": "Pokémon Emerald Version",
+      "grid": {
+        "id": 157476,
+        "url": "https://cdn2.steamgriddb.com/grid/e19c7d31307eae4d2bb7e42905452422.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e19c7d31307eae4d2bb7e42905452422.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 18798,
+        "url": "https://cdn2.steamgriddb.com/hero/66bd939ad7010829ab65a6aaf28c9a96.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/66bd939ad7010829ab65a6aaf28c9a96.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "100%"
+      }
+    },
     "676": {
+      "logo": {
+        "id": 6346,
+        "url": "https://cdn2.steamgriddb.com/logo/c16882e007c5c7a773acd7c5e8869ab7.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c16882e007c5c7a773acd7c5e8869ab7.png",
+        "width": 1526,
+        "height": 1041
+      },
       "sgdbGameId": 38450,
       "sgdbName": "The Legend of Zelda: Oracle of Seasons",
       "grid": {
@@ -61,7 +238,77 @@
         "focus": "67%"
       }
     },
+    "723": {
+      "sgdbGameId": 34084,
+      "sgdbName": "Pokémon Yellow Version",
+      "grid": {
+        "id": 819606,
+        "url": "https://cdn2.steamgriddb.com/grid/6540ea4afc5548a76072c2a4fea5ffa3.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/6540ea4afc5548a76072c2a4fea5ffa3.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 57073,
+        "url": "https://cdn2.steamgriddb.com/hero/09cc0d5be9501b967639b04bd0e2ce37.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/09cc0d5be9501b967639b04bd0e2ce37.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 27442,
+        "url": "https://cdn2.steamgriddb.com/logo/b6ecac22311ccb4c6370be154552f3e5.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b6ecac22311ccb4c6370be154552f3e5.png",
+        "width": 552,
+        "height": 320
+      }
+    },
+    "724": {
+      "logo": {
+        "id": 73537,
+        "url": "https://cdn2.steamgriddb.com/logo/711679f479bcda7e13c471859df7475a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/711679f479bcda7e13c471859df7475a.png",
+        "width": 10000,
+        "height": 5244
+      },
+      "sgdbGameId": 33831,
+      "sgdbName": "Pokémon Red Version",
+      "grid": {
+        "id": 817404,
+        "url": "https://cdn2.steamgriddb.com/grid/c5cc559a50aa3b1e647667052c3e474b.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c5cc559a50aa3b1e647667052c3e474b.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 32783,
+        "url": "https://cdn2.steamgriddb.com/hero/803523d233c42a1fc11cc41033a7b76f.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/803523d233c42a1fc11cc41033a7b76f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "32%"
+      }
+    },
+    "748": {
+      "sgdbGameId": 36767,
+      "sgdbName": "Classic NES Series: The Legend of Zelda",
+      "grid": {
+        "id": 323537,
+        "url": "https://cdn2.steamgriddb.com/grid/c142db629c7ed4a74a55884ecb0a2007.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c142db629c7ed4a74a55884ecb0a2007.jpg",
+        "width": 460,
+        "height": 215
+      }
+    },
     "767": {
+      "logo": {
+        "id": 48060,
+        "url": "https://cdn2.steamgriddb.com/logo/0e55ef5f7354c3851d022f15f418c8b1.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0e55ef5f7354c3851d022f15f418c8b1.png",
+        "width": 922,
+        "height": 439
+      },
       "sgdbGameId": 37072,
       "sgdbName": "Golden Sun",
       "grid": {
@@ -81,6 +328,13 @@
       }
     },
     "782": {
+      "logo": {
+        "id": 7938,
+        "url": "https://cdn2.steamgriddb.com/logo/b4892f808f9efbd561cecbfbec3ad20d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b4892f808f9efbd561cecbfbec3ad20d.png",
+        "width": 2607,
+        "height": 1030
+      },
       "sgdbGameId": 38780,
       "sgdbName": "Mega Man Zero",
       "grid": {
@@ -99,7 +353,92 @@
         "focus": "43%"
       }
     },
+    "783": {
+      "sgdbGameId": 34049,
+      "sgdbName": "Mega Man Zero 2",
+      "hero": {
+        "id": 28320,
+        "url": "https://cdn2.steamgriddb.com/hero/fe2e8c9e03498e3bd2c4c2205afdfc44.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/fe2e8c9e03498e3bd2c4c2205afdfc44.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "42%"
+      },
+      "grid": {
+        "id": 107011,
+        "url": "https://cdn2.steamgriddb.com/grid/f2c7f7fbabc46218a6ed40a7111f7d39.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/f2c7f7fbabc46218a6ed40a7111f7d39.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 6426,
+        "url": "https://cdn2.steamgriddb.com/logo/653c579e3f9ba5c03f2f2f8cf4512b39.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/653c579e3f9ba5c03f2f2f8cf4512b39.png",
+        "width": 1327,
+        "height": 464
+      }
+    },
+    "810": {
+      "sgdbGameId": 35848,
+      "sgdbName": "Pokémon Crystal Version",
+      "hero": {
+        "id": 15909,
+        "url": "https://cdn2.steamgriddb.com/hero/ad67121c769f2435b84cb30f1086a520.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ad67121c769f2435b84cb30f1086a520.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "grid": {
+        "id": 85748,
+        "url": "https://cdn2.steamgriddb.com/grid/8d75be2183b4d51484fbe05a71a58888.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8d75be2183b4d51484fbe05a71a58888.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 8487,
+        "url": "https://cdn2.steamgriddb.com/logo/18c7c32f90d25fbe5c1b9ac0e8d5e475.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/18c7c32f90d25fbe5c1b9ac0e8d5e475.png",
+        "width": 1297,
+        "height": 992
+      }
+    },
+    "819": {
+      "sgdbGameId": 35894,
+      "sgdbName": "Shin Megami Tensei",
+      "grid": {
+        "id": 430874,
+        "url": "https://cdn2.steamgriddb.com/grid/0669917a9c98c587dfa12db63182bbf9.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/0669917a9c98c587dfa12db63182bbf9.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 103612,
+        "url": "https://cdn2.steamgriddb.com/hero/562a41cac1ad4444d8116a8091b564c8.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/562a41cac1ad4444d8116a8091b564c8.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "72%"
+      },
+      "logo": {
+        "id": 131068,
+        "url": "https://cdn2.steamgriddb.com/logo/75861df61ecd4e6b108d8f6f18f736fe.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/75861df61ecd4e6b108d8f6f18f736fe.png",
+        "width": 3841,
+        "height": 694
+      }
+    },
     "1275": {
+      "logo": {
+        "id": 15881,
+        "url": "https://cdn2.steamgriddb.com/logo/f9915a71fed113978ef38aca492f4753.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f9915a71fed113978ef38aca492f4753.png",
+        "width": 498,
+        "height": 115
+      },
       "sgdbGameId": 34783,
       "sgdbName": "Fatal Frame / Project Zero",
       "hero": {
@@ -119,6 +458,13 @@
       }
     },
     "1392": {
+      "logo": {
+        "id": 74975,
+        "url": "https://cdn2.steamgriddb.com/logo/3c6d00e36f10b21401907f7064b4b4f1.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3c6d00e36f10b21401907f7064b4b4f1.png",
+        "width": 398,
+        "height": 115
+      },
       "sgdbGameId": 38690,
       "sgdbName": "Star Ocean",
       "grid": {
@@ -137,7 +483,170 @@
         "focus": "97%"
       }
     },
+    "1449": {
+      "logo": {
+        "id": 15574,
+        "url": "https://cdn2.steamgriddb.com/logo/75814c64e85b3353a7a71fcf0d3c4a2f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/75814c64e85b3353a7a71fcf0d3c4a2f.png",
+        "width": 388,
+        "height": 188
+      },
+      "sgdbGameId": 33565,
+      "sgdbName": "Final Fantasy",
+      "grid": {
+        "id": 9584,
+        "url": "https://cdn2.steamgriddb.com/grid/130214d369d555e15e6b1621771809ad.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/130214d369d555e15e6b1621771809ad.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 41283,
+        "url": "https://cdn2.steamgriddb.com/hero/ad2c7bc5576a11bf1515a540862af2d6.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ad2c7bc5576a11bf1515a540862af2d6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "38%"
+      }
+    },
+    "1523": {
+      "sgdbGameId": 35215,
+      "sgdbName": "Advanced Dungeons & Dragons: Pool of Radiance",
+      "hero": {
+        "id": 134783,
+        "url": "https://cdn2.steamgriddb.com/hero/e0c105116a58b64c25ab0ccb23d485bf.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/e0c105116a58b64c25ab0ccb23d485bf.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "56%"
+      },
+      "grid": {
+        "id": 564560,
+        "url": "https://cdn2.steamgriddb.com/grid/98dd23fa239cfbfad81c1e2dcea9823d.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/98dd23fa239cfbfad81c1e2dcea9823d.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 67535,
+        "url": "https://cdn2.steamgriddb.com/logo/fd9c0c3f7d3064bc3af66fe9580fdbb9.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/fd9c0c3f7d3064bc3af66fe9580fdbb9.png",
+        "width": 310,
+        "height": 172
+      }
+    },
+    "2021": {
+      "grid": {
+        "id": 9642,
+        "url": "https://cdn2.steamgriddb.com/grid/137ffea9336f8b47a66439fc34e981ee.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/137ffea9336f8b47a66439fc34e981ee.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 83247,
+        "url": "https://cdn2.steamgriddb.com/logo/4997b1eb758112ab9c772813e2abc604.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4997b1eb758112ab9c772813e2abc604.png",
+        "width": 592,
+        "height": 269
+      },
+      "sgdbGameId": 36990,
+      "sgdbName": "Tetris (IBM DOS)",
+      "hero": {
+        "id": 193769,
+        "url": "https://cdn2.steamgriddb.com/hero/042b83624d400e841045a4ccf5129e7c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/042b83624d400e841045a4ccf5129e7c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "95%"
+      }
+    },
+    "2022": {
+      "logo": {
+        "id": 6340,
+        "url": "https://cdn2.steamgriddb.com/logo/ef1f4d925a67ffc924862f69f6bb120b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ef1f4d925a67ffc924862f69f6bb120b.png",
+        "width": 1870,
+        "height": 555
+      },
+      "sgdbGameId": 5259994,
+      "sgdbName": "Tetris (NES)",
+      "grid": {
+        "id": 30212,
+        "url": "https://cdn2.steamgriddb.com/grid/75ef1021ee69eb5414f2103193d4c8dc.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/75ef1021ee69eb5414f2103193d4c8dc.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 1077,
+        "url": "https://cdn2.steamgriddb.com/hero/062ddb6c727310e76b6200b7c71f63b5.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/062ddb6c727310e76b6200b7c71f63b5.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      }
+    },
+    "2198": {
+      "logo": {
+        "id": 1380,
+        "url": "https://cdn2.steamgriddb.com/logo/ea8fcd92d59581717e06eb187f10666d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ea8fcd92d59581717e06eb187f10666d.png",
+        "width": 460,
+        "height": 412
+      },
+      "sgdbGameId": 36040,
+      "sgdbName": "The Legend of Zelda: Collector's Edition",
+      "grid": {
+        "id": 200972,
+        "url": "https://cdn2.steamgriddb.com/grid/5328bd4f14403cb8481bfeed7e42b345.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/5328bd4f14403cb8481bfeed7e42b345.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 25080,
+        "url": "https://cdn2.steamgriddb.com/hero/b0bad21adb7b77a1503abfc43a27f934.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b0bad21adb7b77a1503abfc43a27f934.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "100%"
+      }
+    },
+    "2403": {
+      "logo": {
+        "id": 8934,
+        "url": "https://cdn2.steamgriddb.com/logo/56e2cacee3013d65899f9d0522a893f8.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/56e2cacee3013d65899f9d0522a893f8.png",
+        "width": 576,
+        "height": 883
+      },
+      "sgdbGameId": 35087,
+      "sgdbName": "Final Fantasy Adventure",
+      "grid": {
+        "id": 5665,
+        "url": "https://cdn2.steamgriddb.com/grid/f900afc719d7d86bd7d17b9d3be0aafe.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/f900afc719d7d86bd7d17b9d3be0aafe.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 42754,
+        "url": "https://cdn2.steamgriddb.com/hero/384008daaa0f14b58912d8648101fdd0.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/384008daaa0f14b58912d8648101fdd0.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "85%"
+      }
+    },
     "2588": {
+      "logo": {
+        "id": 6442,
+        "url": "https://cdn2.steamgriddb.com/logo/cebd648f9146a6345d604ab093b02c73.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/cebd648f9146a6345d604ab093b02c73.png",
+        "width": 1030,
+        "height": 704
+      },
       "sgdbGameId": 35450,
       "sgdbName": "Summon Night: Swordcraft Story",
       "grid": {
@@ -175,7 +684,40 @@
         "focus": "90%"
       }
     },
+    "2666": {
+      "sgdbGameId": 34772,
+      "sgdbName": "Odin Sphere",
+      "hero": {
+        "id": 9831,
+        "url": "https://cdn2.steamgriddb.com/hero/a62dd1eb9b15f8d11a8bf167591c2f17.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a62dd1eb9b15f8d11a8bf167591c2f17.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "grid": {
+        "id": 120956,
+        "url": "https://cdn2.steamgriddb.com/grid/98adb936e9d862fd42db6269a76e2258.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/98adb936e9d862fd42db6269a76e2258.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 7214,
+        "url": "https://cdn2.steamgriddb.com/logo/cdbc9bca0a9fd93852571cced0089c4d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/cdbc9bca0a9fd93852571cced0089c4d.png",
+        "width": 1599,
+        "height": 701
+      }
+    },
     "2873": {
+      "logo": {
+        "id": 106136,
+        "url": "https://cdn2.steamgriddb.com/logo/6b957f2167a12d2fbeeb14cbe12a59f5.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/6b957f2167a12d2fbeeb14cbe12a59f5.png",
+        "width": 1200,
+        "height": 516
+      },
       "sgdbGameId": 34924,
       "sgdbName": "Disney's Donald Duck: Goin' Quackers",
       "grid": {
@@ -195,6 +737,13 @@
       }
     },
     "2883": {
+      "logo": {
+        "id": 55319,
+        "url": "https://cdn2.steamgriddb.com/logo/9ab2583bd0ed0fe7f09586aaef8f3c0b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/9ab2583bd0ed0fe7f09586aaef8f3c0b.png",
+        "width": 934,
+        "height": 330
+      },
       "sgdbGameId": 36568,
       "sgdbName": "Hexyz Force",
       "grid": {
@@ -213,7 +762,40 @@
         "focus": "48%"
       }
     },
+    "2995": {
+      "sgdbGameId": 36465,
+      "sgdbName": "Rayman 2: Revolution",
+      "hero": {
+        "id": 120083,
+        "url": "https://cdn2.steamgriddb.com/hero/c3400224d0b3b3b2620babdf903ca7f1.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c3400224d0b3b3b2620babdf903ca7f1.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "77%"
+      },
+      "grid": {
+        "id": 415543,
+        "url": "https://cdn2.steamgriddb.com/grid/44eeed9fdb8e29ae424d7be5c8b34830.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/44eeed9fdb8e29ae424d7be5c8b34830.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 7201,
+        "url": "https://cdn2.steamgriddb.com/logo/f9ab16852d455ce9203da64f4fc7f92d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f9ab16852d455ce9203da64f4fc7f92d.png",
+        "width": 1024,
+        "height": 480
+      }
+    },
     "3298": {
+      "logo": {
+        "id": 13345,
+        "url": "https://cdn2.steamgriddb.com/logo/57ed1337fe4fdf9c65ddaf8555a9a1bb.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/57ed1337fe4fdf9c65ddaf8555a9a1bb.png",
+        "width": 1390,
+        "height": 770
+      },
       "sgdbGameId": 36950,
       "sgdbName": "Tales of the Abyss",
       "grid": {
@@ -232,7 +814,40 @@
         "focus": "97%"
       }
     },
+    "3515": {
+      "sgdbGameId": 36808,
+      "sgdbName": "Dissidia 012 Final Fantasy",
+      "grid": {
+        "id": 3992,
+        "url": "https://cdn2.steamgriddb.com/grid/0de5d1a081a3095d62b416e44e055e7a.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/0de5d1a081a3095d62b416e44e055e7a.png",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 175391,
+        "url": "https://cdn2.steamgriddb.com/hero/6f9dc52ad8338f33f7e22323c23239be.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6f9dc52ad8338f33f7e22323c23239be.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "36%"
+      },
+      "logo": {
+        "id": 7297,
+        "url": "https://cdn2.steamgriddb.com/logo/142536b9b535b78e681c11b0195d962f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/142536b9b535b78e681c11b0195d962f.png",
+        "width": 1200,
+        "height": 756
+      }
+    },
     "3517": {
+      "logo": {
+        "id": 67880,
+        "url": "https://cdn2.steamgriddb.com/logo/4da947c0bc7c4b2df38f9236b3c53590.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4da947c0bc7c4b2df38f9236b3c53590.png",
+        "width": 565,
+        "height": 124
+      },
       "sgdbGameId": 33859,
       "sgdbName": "Dissidia: Final Fantasy",
       "grid": {
@@ -262,6 +877,32 @@
         "height": 256
       }
     },
+    "3818": {
+      "sgdbGameId": 5252144,
+      "sgdbName": "Dragon Quest I & II",
+      "grid": {
+        "id": 66178,
+        "url": "https://cdn2.steamgriddb.com/grid/b45569825d3d2952b8016ea039d908d1.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/b45569825d3d2952b8016ea039d908d1.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 21685,
+        "url": "https://cdn2.steamgriddb.com/hero/c908ec320f803c559792b5b23ac0688b.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c908ec320f803c559792b5b23ac0688b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "30%"
+      },
+      "logo": {
+        "id": 21757,
+        "url": "https://cdn2.steamgriddb.com/logo/2a506b217a5a867a204d645bbd486ad3.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2a506b217a5a867a204d645bbd486ad3.png",
+        "width": 906,
+        "height": 306
+      }
+    },
     "3890": {
       "sgdbGameId": 12894,
       "sgdbName": "Riviera: The Promised Land",
@@ -271,6 +912,32 @@
         "thumb": "https://cdn2.steamgriddb.com/icon_thumb/c667d53acd899a97a85de0c201ba99be.png",
         "width": 128,
         "height": 128
+      }
+    },
+    "3894": {
+      "logo": {
+        "id": 88427,
+        "url": "https://cdn2.steamgriddb.com/logo/1d916278be8123ce15f8bc9924e23e2d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/1d916278be8123ce15f8bc9924e23e2d.png",
+        "width": 790,
+        "height": 342
+      },
+      "sgdbGameId": 5252191,
+      "sgdbName": "SaGa 2: Hihou Densetsu: Goddess of Destiny",
+      "grid": {
+        "id": 659540,
+        "url": "https://cdn2.steamgriddb.com/grid/39b168a9c1bbbe0a07106ca1f12614b2.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/39b168a9c1bbbe0a07106ca1f12614b2.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 121983,
+        "url": "https://cdn2.steamgriddb.com/hero/1d8af88a8d6fdf3749a66d7ac2cf39dd.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1d8af88a8d6fdf3749a66d7ac2cf39dd.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "46%"
       }
     },
     "3908": {
@@ -293,6 +960,13 @@
       }
     },
     "3909": {
+      "logo": {
+        "id": 14475,
+        "url": "https://cdn2.steamgriddb.com/logo/47c25f64f2b40398afb5cd9e67e53f28.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/47c25f64f2b40398afb5cd9e67e53f28.png",
+        "width": 592,
+        "height": 658
+      },
       "sgdbGameId": 36327,
       "sgdbName": "Star Ocean: Second Evolution",
       "grid": {
@@ -312,6 +986,13 @@
       }
     },
     "3952": {
+      "logo": {
+        "id": 94306,
+        "url": "https://cdn2.steamgriddb.com/logo/02e807f9070ff9776a1c9275ff733e24.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/02e807f9070ff9776a1c9275ff733e24.png",
+        "width": 500,
+        "height": 125
+      },
       "sgdbGameId": 5248412,
       "sgdbName": "7th Dragon",
       "grid": {
@@ -328,6 +1009,58 @@
         "width": 1920,
         "height": 620,
         "focus": "46%"
+      }
+    },
+    "4703": {
+      "sgdbGameId": 35457,
+      "sgdbName": "Shining Soul",
+      "hero": {
+        "id": 85276,
+        "url": "https://cdn2.steamgriddb.com/hero/a5f092d3ecbf285be4c88e1bd484ac64.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a5f092d3ecbf285be4c88e1bd484ac64.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "62%"
+      },
+      "grid": {
+        "id": 145943,
+        "url": "https://cdn2.steamgriddb.com/grid/44e1e15c8198b708f53b87d6ec9e1a07.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/44e1e15c8198b708f53b87d6ec9e1a07.png",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 27307,
+        "url": "https://cdn2.steamgriddb.com/logo/2bd17730427116dbfd936f57fbca0237.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2bd17730427116dbfd936f57fbca0237.png",
+        "width": 343,
+        "height": 175
+      }
+    },
+    "5142": {
+      "logo": {
+        "id": 97815,
+        "url": "https://cdn2.steamgriddb.com/logo/d64da67860baa920564b02aeaab7203d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d64da67860baa920564b02aeaab7203d.png",
+        "width": 1934,
+        "height": 805
+      },
+      "sgdbGameId": 5436266,
+      "sgdbName": "Romancia",
+      "grid": {
+        "id": 382466,
+        "url": "https://cdn2.steamgriddb.com/grid/b5c2e8e6d24ccf0304f7c2a43bcf214a.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/b5c2e8e6d24ccf0304f7c2a43bcf214a.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 129376,
+        "url": "https://cdn2.steamgriddb.com/hero/04509b01f0f7069d3470ec0f74a6dfaf.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/04509b01f0f7069d3470ec0f74a6dfaf.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "66%"
       }
     },
     "5208": {
@@ -409,6 +1142,84 @@
         "height": 256
       }
     },
+    "7095": {
+      "sgdbGameId": 1265,
+      "sgdbName": "Shining Soul II",
+      "hero": {
+        "id": 31378,
+        "url": "https://cdn2.steamgriddb.com/hero/4fa0a0925c9527b40fb2353fc03e2bf0.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4fa0a0925c9527b40fb2353fc03e2bf0.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "14%"
+      },
+      "grid": {
+        "id": 27295,
+        "url": "https://cdn2.steamgriddb.com/grid/5f9f2b84db061c9b34e26060cb78dbae.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/5f9f2b84db061c9b34e26060cb78dbae.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 37778,
+        "url": "https://cdn2.steamgriddb.com/logo/045a1fb3d059ec8dbeefa2a4b616e511.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/045a1fb3d059ec8dbeefa2a4b616e511.png",
+        "width": 857,
+        "height": 430
+      }
+    },
+    "8306": {
+      "sgdbGameId": 29886,
+      "sgdbName": "Mega Man ZX Advent",
+      "hero": {
+        "id": 32285,
+        "url": "https://cdn2.steamgriddb.com/hero/1e4e35498ab5ae64e2c32576328487ba.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1e4e35498ab5ae64e2c32576328487ba.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "33%"
+      },
+      "grid": {
+        "id": 7536,
+        "url": "https://cdn2.steamgriddb.com/grid/a4b4a777d704346280fc18fc9ca1d6b1.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/a4b4a777d704346280fc18fc9ca1d6b1.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 34436,
+        "url": "https://cdn2.steamgriddb.com/logo/ccd986d2de4c75133c049e26005b3dbc.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ccd986d2de4c75133c049e26005b3dbc.png",
+        "width": 1970,
+        "height": 678
+      }
+    },
+    "8376": {
+      "sgdbGameId": 5252253,
+      "sgdbName": "Mega Man Zero Collection",
+      "hero": {
+        "id": 17695,
+        "url": "https://cdn2.steamgriddb.com/hero/20197c7d76e929ae6f23cda2b67f66d3.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/20197c7d76e929ae6f23cda2b67f66d3.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "100%"
+      },
+      "grid": {
+        "id": 102129,
+        "url": "https://cdn2.steamgriddb.com/grid/80d2f169f1a586475915139d767a3f99.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/80d2f169f1a586475915139d767a3f99.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 51682,
+        "url": "https://cdn2.steamgriddb.com/logo/d689653dce7bb32245a5a9587ece86a2.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d689653dce7bb32245a5a9587ece86a2.png",
+        "width": 4751,
+        "height": 1855
+      }
+    },
     "8409": {
       "sgdbGameId": 35258,
       "sgdbName": "Deception III: Dark Delusion",
@@ -428,7 +1239,40 @@
         "height": 430
       }
     },
+    "9190": {
+      "logo": {
+        "id": 1382,
+        "url": "https://cdn2.steamgriddb.com/logo/4e0d67e54ad6626e957d15b08ae128a6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4e0d67e54ad6626e957d15b08ae128a6.png",
+        "width": 1014,
+        "height": 579
+      },
+      "sgdbGameId": 37510,
+      "sgdbName": "The Legend of Zelda: The Wind Waker",
+      "grid": {
+        "id": 2233,
+        "url": "https://cdn2.steamgriddb.com/grid/e0f7a4d0ef9b84b83b693bbf3feb8e6e.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e0f7a4d0ef9b84b83b693bbf3feb8e6e.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 79703,
+        "url": "https://cdn2.steamgriddb.com/hero/3afa7b5aa70fc9e1f9e1464cc636e5bd.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/3afa7b5aa70fc9e1f9e1464cc636e5bd.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "41%"
+      }
+    },
     "9334": {
+      "logo": {
+        "id": 101534,
+        "url": "https://cdn2.steamgriddb.com/logo/4cb70423fbd01750747f24fd7cc2e410.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4cb70423fbd01750747f24fd7cc2e410.png",
+        "width": 2014,
+        "height": 1196
+      },
       "sgdbGameId": 38240,
       "sgdbName": "Summon Night Craft Sword Monogatari: Hajimari no Ishi",
       "grid": {
@@ -448,6 +1292,13 @@
       }
     },
     "9818": {
+      "logo": {
+        "id": 34435,
+        "url": "https://cdn2.steamgriddb.com/logo/5c6ef67e6079f0cdd640a5ad7c288e36.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/5c6ef67e6079f0cdd640a5ad7c288e36.png",
+        "width": 1113,
+        "height": 384
+      },
       "sgdbGameId": 34314,
       "sgdbName": "Mega Man ZX",
       "grid": {
@@ -464,6 +1315,32 @@
         "width": 1920,
         "height": 620,
         "focus": "17%"
+      }
+    },
+    "9878": {
+      "logo": {
+        "id": 14334,
+        "url": "https://cdn2.steamgriddb.com/logo/b083c8db8880429bba105c048a7ea1b6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b083c8db8880429bba105c048a7ea1b6.png",
+        "width": 2000,
+        "height": 1330
+      },
+      "sgdbGameId": 34820,
+      "sgdbName": "Tetris DS",
+      "grid": {
+        "id": 9716,
+        "url": "https://cdn2.steamgriddb.com/grid/5c5bc7df3d37b2a7ea29e1b47b2bd4ab.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/5c5bc7df3d37b2a7ea29e1b47b2bd4ab.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 11362,
+        "url": "https://cdn2.steamgriddb.com/hero/0de109fef33cf60a1961608c8befd161.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/0de109fef33cf60a1961608c8befd161.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "92%"
       }
     },
     "9880": {
@@ -485,7 +1362,40 @@
         "height": 215
       }
     },
+    "9896": {
+      "sgdbGameId": 37202,
+      "sgdbName": "Legacy of Ys: Books I & II",
+      "hero": {
+        "id": 89303,
+        "url": "https://cdn2.steamgriddb.com/hero/4c9c150813ffc3fe80df71797896fd98.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4c9c150813ffc3fe80df71797896fd98.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "grid": {
+        "id": 370177,
+        "url": "https://cdn2.steamgriddb.com/grid/afb651e1ee78c2003c1fda86ce92f5a7.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/afb651e1ee78c2003c1fda86ce92f5a7.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 94401,
+        "url": "https://cdn2.steamgriddb.com/logo/1def8ddcd3e3223e89a79afe2711b2b6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/1def8ddcd3e3223e89a79afe2711b2b6.png",
+        "width": 951,
+        "height": 736
+      }
+    },
     "9931": {
+      "logo": {
+        "id": 60727,
+        "url": "https://cdn2.steamgriddb.com/logo/9e70346d681ac30b01a566a7dabece16.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/9e70346d681ac30b01a566a7dabece16.png",
+        "width": 1214,
+        "height": 741
+      },
       "sgdbGameId": 37973,
       "sgdbName": "Ragnarok DS",
       "hero": {
@@ -504,7 +1414,92 @@
         "height": 430
       }
     },
+    "10433": {
+      "logo": {
+        "id": 153425,
+        "url": "https://cdn2.steamgriddb.com/logo/ecc970bbb66ec5be8e61b4d468c3dca2.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ecc970bbb66ec5be8e61b4d468c3dca2.png",
+        "width": 3874,
+        "height": 2662
+      },
+      "sgdbGameId": 35404,
+      "sgdbName": "Crash Bandicoot 3: Warped",
+      "grid": {
+        "id": 27517,
+        "url": "https://cdn2.steamgriddb.com/grid/a256147c9ed7998d36a10038d1eaa7ea.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/a256147c9ed7998d36a10038d1eaa7ea.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 15277,
+        "url": "https://cdn2.steamgriddb.com/hero/971bbe989ad132e834b0ccb3f32e92ee.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/971bbe989ad132e834b0ccb3f32e92ee.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "68%"
+      }
+    },
+    "10525": {
+      "sgdbGameId": 5248920,
+      "sgdbName": "Patapon",
+      "hero": {
+        "id": 135400,
+        "url": "https://cdn2.steamgriddb.com/hero/e271ff99994663f5363f7e0d4456a17a.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/e271ff99994663f5363f7e0d4456a17a.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "55%"
+      },
+      "grid": {
+        "id": 104342,
+        "url": "https://cdn2.steamgriddb.com/grid/eae23e5cc98f4632f8d8c0e9d7b1a7f0.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/eae23e5cc98f4632f8d8c0e9d7b1a7f0.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 7882,
+        "url": "https://cdn2.steamgriddb.com/logo/3dde11a7673e90ad96fafd0b3b27a477.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3dde11a7673e90ad96fafd0b3b27a477.png",
+        "width": 1215,
+        "height": 449
+      }
+    },
+    "11242": {
+      "logo": {
+        "id": 4122,
+        "url": "https://cdn2.steamgriddb.com/logo/6098ed616e715171f0dabad60a8e5197.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/6098ed616e715171f0dabad60a8e5197.png",
+        "width": 1556,
+        "height": 791
+      },
+      "sgdbGameId": 8631,
+      "sgdbName": "Final Fantasy VII",
+      "grid": {
+        "id": 90914,
+        "url": "https://cdn2.steamgriddb.com/grid/75d39da149b417acd80ac7f94314e08d.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/75d39da149b417acd80ac7f94314e08d.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 135945,
+        "url": "https://cdn2.steamgriddb.com/hero/1c816b986d0ee906357ffea9737192df.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1c816b986d0ee906357ffea9737192df.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "67%"
+      }
+    },
     "11253": {
+      "logo": {
+        "id": 34902,
+        "url": "https://cdn2.steamgriddb.com/logo/b2fdb4e6edcd80ed0c1620ddf6ff5389.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b2fdb4e6edcd80ed0c1620ddf6ff5389.png",
+        "width": 478,
+        "height": 89
+      },
       "sgdbGameId": 25582,
       "sgdbName": "Star Ocean: The Second Story",
       "hero": {
@@ -524,6 +1519,13 @@
       }
     },
     "11274": {
+      "logo": {
+        "id": 98307,
+        "url": "https://cdn2.steamgriddb.com/logo/f201437eb265a3b9571188f88ec65c73.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f201437eb265a3b9571188f88ec65c73.png",
+        "width": 1010,
+        "height": 315
+      },
       "sgdbGameId": 5339329,
       "sgdbName": "Tales of Destiny II",
       "grid": {
@@ -540,6 +1542,58 @@
         "width": 3840,
         "height": 1240,
         "focus": "85%"
+      }
+    },
+    "11275": {
+      "sgdbGameId": 12,
+      "sgdbName": "Vagrant Story",
+      "hero": {
+        "id": 11866,
+        "url": "https://cdn2.steamgriddb.com/hero/ab28ad5cc818e94cad99e7f95055dd22.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ab28ad5cc818e94cad99e7f95055dd22.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "69%"
+      },
+      "grid": {
+        "id": 27534,
+        "url": "https://cdn2.steamgriddb.com/grid/779146e5712cfe402503e06a5184bd69.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/779146e5712cfe402503e06a5184bd69.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 181023,
+        "url": "https://cdn2.steamgriddb.com/logo/8a970175ce458895e757b7f65f699e5f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8a970175ce458895e757b7f65f699e5f.png",
+        "width": 1256,
+        "height": 354
+      }
+    },
+    "11276": {
+      "sgdbGameId": 34124,
+      "sgdbName": "Tomba!",
+      "hero": {
+        "id": 2954,
+        "url": "https://cdn2.steamgriddb.com/hero/dc20d1211f3e7a99d775b26052e0163e.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/dc20d1211f3e7a99d775b26052e0163e.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "75%"
+      },
+      "grid": {
+        "id": 241623,
+        "url": "https://cdn2.steamgriddb.com/grid/65f5aff2e20e6a79811752f213d98d76.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/65f5aff2e20e6a79811752f213d98d76.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 86830,
+        "url": "https://cdn2.steamgriddb.com/logo/2efeb41a1a7085a1dbd469c4895ac23e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2efeb41a1a7085a1dbd469c4895ac23e.png",
+        "width": 1474,
+        "height": 572
       }
     },
     "11283": {
@@ -562,6 +1616,13 @@
       }
     },
     "11290": {
+      "logo": {
+        "id": 85146,
+        "url": "https://cdn2.steamgriddb.com/logo/0395069857b7fb1b1093aa2be0014015.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0395069857b7fb1b1093aa2be0014015.png",
+        "width": 291,
+        "height": 128
+      },
       "sgdbGameId": 38504,
       "sgdbName": "Brave Fencer Musashi",
       "grid": {
@@ -600,6 +1661,13 @@
       }
     },
     "11299": {
+      "logo": {
+        "id": 169970,
+        "url": "https://cdn2.steamgriddb.com/logo/2232f30cfb819b91b49e55a1b29841dc.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2232f30cfb819b91b49e55a1b29841dc.png",
+        "width": 2651,
+        "height": 1769
+      },
       "sgdbGameId": 37002,
       "sgdbName": "Legend of Legaia",
       "grid": {
@@ -619,6 +1687,13 @@
       }
     },
     "11301": {
+      "logo": {
+        "id": 25246,
+        "url": "https://cdn2.steamgriddb.com/logo/873111dfe6a0f5f2008f00687567e5d8.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/873111dfe6a0f5f2008f00687567e5d8.png",
+        "width": 672,
+        "height": 128
+      },
       "sgdbGameId": 37692,
       "sgdbName": "Tales of Phantasia",
       "grid": {
@@ -638,6 +1713,13 @@
       }
     },
     "11306": {
+      "logo": {
+        "id": 67743,
+        "url": "https://cdn2.steamgriddb.com/logo/c886a0743c334e4a270054fdc9459a06.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c886a0743c334e4a270054fdc9459a06.png",
+        "width": 2241,
+        "height": 648
+      },
       "sgdbGameId": 36291,
       "sgdbName": "Tomba! 2: The Evil Swine Return",
       "grid": {
@@ -676,6 +1758,13 @@
       }
     },
     "11328": {
+      "logo": {
+        "id": 105391,
+        "url": "https://cdn2.steamgriddb.com/logo/c43b520d07b8f6fcb4ad733c4db5ff78.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c43b520d07b8f6fcb4ad733c4db5ff78.png",
+        "width": 1600,
+        "height": 472
+      },
       "sgdbGameId": 35434,
       "sgdbName": "Digimon World 3",
       "grid": {
@@ -695,6 +1784,13 @@
       }
     },
     "11340": {
+      "logo": {
+        "id": 52139,
+        "url": "https://cdn2.steamgriddb.com/logo/0ff0ca3dffc1a64964edbd3b1d14f85d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0ff0ca3dffc1a64964edbd3b1d14f85d.png",
+        "width": 798,
+        "height": 429
+      },
       "sgdbGameId": 5138392,
       "sgdbName": "Threads of Fate",
       "grid": {
@@ -733,6 +1829,13 @@
       }
     },
     "11372": {
+      "logo": {
+        "id": 46010,
+        "url": "https://cdn2.steamgriddb.com/logo/c019e5d65444e81b4fce9422cab6ddf6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c019e5d65444e81b4fce9422cab6ddf6.png",
+        "width": 1174,
+        "height": 456
+      },
       "sgdbGameId": 38838,
       "sgdbName": "Thousand Arms",
       "grid": {
@@ -751,7 +1854,92 @@
         "focus": "98%"
       }
     },
+    "11379": {
+      "sgdbGameId": 36649,
+      "sgdbName": "Digimon Rumble Arena",
+      "hero": {
+        "id": 8386,
+        "url": "https://cdn2.steamgriddb.com/hero/516341c3e8f4543c8d465b0c514a6f92.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/516341c3e8f4543c8d465b0c514a6f92.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "62%"
+      },
+      "grid": {
+        "id": 26232,
+        "url": "https://cdn2.steamgriddb.com/grid/3e50e8000abcae07f804133720d7d172.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/3e50e8000abcae07f804133720d7d172.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 10610,
+        "url": "https://cdn2.steamgriddb.com/logo/5b708c065dfab38528050a84d852bf13.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/5b708c065dfab38528050a84d852bf13.png",
+        "width": 884,
+        "height": 475
+      }
+    },
+    "11382": {
+      "logo": {
+        "id": 35924,
+        "url": "https://cdn2.steamgriddb.com/logo/d9ff4e5efa087c26ac440ffcf4ad83f9.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d9ff4e5efa087c26ac440ffcf4ad83f9.png",
+        "width": 622,
+        "height": 177
+      },
+      "sgdbGameId": 33539,
+      "sgdbName": "Mega Man X6",
+      "grid": {
+        "id": 283486,
+        "url": "https://cdn2.steamgriddb.com/grid/101b7bcab91729ea31c56723cb7fdaad.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/101b7bcab91729ea31c56723cb7fdaad.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 74795,
+        "url": "https://cdn2.steamgriddb.com/hero/f0ff6a6ed5127a1ab6817f3f38f9ebdc.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f0ff6a6ed5127a1ab6817f3f38f9ebdc.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      }
+    },
+    "11407": {
+      "sgdbGameId": 36782,
+      "sgdbName": "Alundra 2: A New Legend Begins",
+      "hero": {
+        "id": 32566,
+        "url": "https://cdn2.steamgriddb.com/hero/5cf804803360a972e4d810f6bd181881.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/5cf804803360a972e4d810f6bd181881.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "41%"
+      },
+      "grid": {
+        "id": 33474,
+        "url": "https://cdn2.steamgriddb.com/grid/c263ece839aaa8c274b4f8a6a9317f15.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c263ece839aaa8c274b4f8a6a9317f15.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 34796,
+        "url": "https://cdn2.steamgriddb.com/logo/7a7338ef00146590a3e2d10d1713e176.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7a7338ef00146590a3e2d10d1713e176.png",
+        "width": 395,
+        "height": 171
+      }
+    },
     "11415": {
+      "logo": {
+        "id": 169012,
+        "url": "https://cdn2.steamgriddb.com/logo/e416e3c2eab9f4c789eaa87563b8feb8.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e416e3c2eab9f4c789eaa87563b8feb8.png",
+        "width": 1524,
+        "height": 1023
+      },
       "sgdbGameId": 33970,
       "sgdbName": "Beyond the Beyond",
       "grid": {
@@ -771,6 +1959,13 @@
       }
     },
     "12746": {
+      "logo": {
+        "id": 21028,
+        "url": "https://cdn2.steamgriddb.com/logo/1d8535d9bbe1c66cb6ba50e7f9bb9ee9.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/1d8535d9bbe1c66cb6ba50e7f9bb9ee9.png",
+        "width": 733,
+        "height": 480
+      },
       "sgdbGameId": 35806,
       "sgdbName": "Clock Tower II: The Struggle Within",
       "grid": {
@@ -790,6 +1985,13 @@
       }
     },
     "13444": {
+      "logo": {
+        "id": 61411,
+        "url": "https://cdn2.steamgriddb.com/logo/d29086e1236e44097e5f4eb2238d9d3e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d29086e1236e44097e5f4eb2238d9d3e.png",
+        "width": 1592,
+        "height": 492
+      },
       "sgdbGameId": 5173846,
       "sgdbName": "Pepsiman",
       "grid": {
@@ -808,7 +2010,66 @@
         "focus": "87%"
       }
     },
+    "14369": {
+      "sgdbGameId": 38891,
+      "sgdbName": "Arc the Lad",
+      "hero": {
+        "id": 97983,
+        "url": "https://cdn2.steamgriddb.com/hero/9d9f593f99fd213833a0522e5b651f16.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9d9f593f99fd213833a0522e5b651f16.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "65%"
+      },
+      "grid": {
+        "id": 405188,
+        "url": "https://cdn2.steamgriddb.com/grid/ab9e2147591e7f8c3fc05fc9dd1fcb86.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ab9e2147591e7f8c3fc05fc9dd1fcb86.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 168751,
+        "url": "https://cdn2.steamgriddb.com/logo/8d0b26ba4552da275254bbb2b8320347.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8d0b26ba4552da275254bbb2b8320347.png",
+        "width": 1586,
+        "height": 992
+      }
+    },
+    "14635": {
+      "sgdbGameId": 4923414,
+      "sgdbName": "Disney's Hercules: Action Game",
+      "hero": {
+        "id": 10269,
+        "url": "https://cdn2.steamgriddb.com/hero/0b518a250c90421f0a3b4f32e8312e3d.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/0b518a250c90421f0a3b4f32e8312e3d.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "grid": {
+        "id": 31760,
+        "url": "https://cdn2.steamgriddb.com/grid/a7290c5bd7bc2aaa7ea2b6c957ef639b.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/a7290c5bd7bc2aaa7ea2b6c957ef639b.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 9344,
+        "url": "https://cdn2.steamgriddb.com/logo/4042483f5c2c4015e2a6abd47aa76b6f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4042483f5c2c4015e2a6abd47aa76b6f.png",
+        "width": 1268,
+        "height": 525
+      }
+    },
     "14837": {
+      "logo": {
+        "id": 12256,
+        "url": "https://cdn2.steamgriddb.com/logo/7880d7226e872b776d8b9f23975e2a3d.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7880d7226e872b776d8b9f23975e2a3d.png",
+        "width": 601,
+        "height": 176
+      },
       "sgdbGameId": 34805,
       "sgdbName": "Final Fantasy: The 4 Heroes of Light",
       "grid": {
@@ -827,7 +2088,111 @@
         "focus": "55%"
       }
     },
+    "15537": {
+      "sgdbGameId": 5336078,
+      "sgdbName": "Monkey Magic",
+      "hero": {
+        "id": 181641,
+        "url": "https://cdn2.steamgriddb.com/hero/c143aab4a0dd9700e22a3aa0422a2c81.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/c143aab4a0dd9700e22a3aa0422a2c81.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "98%"
+      },
+      "logo": {
+        "id": 162536,
+        "url": "https://cdn2.steamgriddb.com/logo/fe6021b88db5bb0064292b04daf4de45.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/fe6021b88db5bb0064292b04daf4de45.png",
+        "width": 600,
+        "height": 227
+      }
+    },
+    "16084": {
+      "logo": {
+        "id": 73537,
+        "url": "https://cdn2.steamgriddb.com/logo/711679f479bcda7e13c471859df7475a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/711679f479bcda7e13c471859df7475a.png",
+        "width": 10000,
+        "height": 5244
+      },
+      "sgdbGameId": 33831,
+      "sgdbName": "Pokémon Red Version",
+      "grid": {
+        "id": 817404,
+        "url": "https://cdn2.steamgriddb.com/grid/c5cc559a50aa3b1e647667052c3e474b.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c5cc559a50aa3b1e647667052c3e474b.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 32783,
+        "url": "https://cdn2.steamgriddb.com/hero/803523d233c42a1fc11cc41033a7b76f.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/803523d233c42a1fc11cc41033a7b76f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "32%"
+      }
+    },
+    "16211": {
+      "sgdbGameId": 5245275,
+      "sgdbName": "Pokémon White Version",
+      "hero": {
+        "id": 3427,
+        "url": "https://cdn2.steamgriddb.com/hero/5421e013565f7f1afa0cfe8ad87a99ab.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/5421e013565f7f1afa0cfe8ad87a99ab.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "80%"
+      },
+      "grid": {
+        "id": 157486,
+        "url": "https://cdn2.steamgriddb.com/grid/600c7d73a9344c779368c57da6fb66f8.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/600c7d73a9344c779368c57da6fb66f8.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 916,
+        "url": "https://cdn2.steamgriddb.com/logo/23ce1851341ec1fa9e0c259de10bf87c.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/23ce1851341ec1fa9e0c259de10bf87c.png",
+        "width": 4576,
+        "height": 2783
+      }
+    },
+    "16225": {
+      "sgdbGameId": 37848,
+      "sgdbName": "Disney's Tarzan",
+      "grid": {
+        "id": 242442,
+        "url": "https://cdn2.steamgriddb.com/grid/f2c5ea256dddb8acffe6d41e1fff47c0.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/f2c5ea256dddb8acffe6d41e1fff47c0.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 34244,
+        "url": "https://cdn2.steamgriddb.com/hero/00c37b7a1f13daf967813da9b68937f3.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/00c37b7a1f13daf967813da9b68937f3.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "51%"
+      },
+      "logo": {
+        "id": 62566,
+        "url": "https://cdn2.steamgriddb.com/logo/d7433fab4dc833b32f404e2a2bb5d084.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d7433fab4dc833b32f404e2a2bb5d084.png",
+        "width": 1998,
+        "height": 831
+      }
+    },
     "16244": {
+      "logo": {
+        "id": 8931,
+        "url": "https://cdn2.steamgriddb.com/logo/32b8923dc22023d09a67564a1d45d210.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/32b8923dc22023d09a67564a1d45d210.png",
+        "width": 1277,
+        "height": 878
+      },
       "sgdbGameId": 35083,
       "sgdbName": "Final Fantasy: Crystal Chronicles - Ring of Fates",
       "grid": {
@@ -847,6 +2212,13 @@
       }
     },
     "16452": {
+      "logo": {
+        "id": 143626,
+        "url": "https://cdn2.steamgriddb.com/logo/4ad20414a56b5b035698d0e686911a07.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4ad20414a56b5b035698d0e686911a07.png",
+        "width": 2970,
+        "height": 726
+      },
       "sgdbGameId": 37449,
       "sgdbName": "7th Dragon 2020",
       "grid": {
@@ -874,6 +2246,69 @@
         "thumb": "https://cdn2.steamgriddb.com/thumb/a71a531e40bd50bcbd63dea2ece70072.jpg",
         "width": 1024,
         "height": 1024
+      }
+    },
+    "17492": {
+      "sgdbGameId": 5245280,
+      "sgdbName": "Pokémon Mystery Dungeon: Blue Rescue Team",
+      "hero": {
+        "id": 6501,
+        "url": "https://cdn2.steamgriddb.com/hero/692baebec3bb4b53d7ebc3b9fabac31b.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/692baebec3bb4b53d7ebc3b9fabac31b.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "77%"
+      },
+      "grid": {
+        "id": 255203,
+        "url": "https://cdn2.steamgriddb.com/grid/c1e84f01c98fe73f3459c7ac393f391a.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c1e84f01c98fe73f3459c7ac393f391a.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 7646,
+        "url": "https://cdn2.steamgriddb.com/logo/5af12af744c7a634787ec678b7dbdaf0.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/5af12af744c7a634787ec678b7dbdaf0.png",
+        "width": 2776,
+        "height": 1698
+      }
+    },
+    "18142": {
+      "sgdbGameId": 36531,
+      "sgdbName": "Digimon Adventure",
+      "hero": {
+        "id": 56985,
+        "url": "https://cdn2.steamgriddb.com/hero/97d810f41d48561d74719865ce0841ef.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/97d810f41d48561d74719865ce0841ef.png",
+        "width": 1920,
+        "height": 620,
+        "focus": "22%"
+      },
+      "grid": {
+        "id": 327534,
+        "url": "https://cdn2.steamgriddb.com/grid/ef837756cc302a6e8409515106b93dcf.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ef837756cc302a6e8409515106b93dcf.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 183989,
+        "url": "https://cdn2.steamgriddb.com/logo/e70a9309c2d23006a8e4dbbb8c57dfc1.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e70a9309c2d23006a8e4dbbb8c57dfc1.png",
+        "width": 1271,
+        "height": 608
+      }
+    },
+    "18157": {
+      "sgdbGameId": 5258652,
+      "sgdbName": "DJ Max Fever",
+      "logo": {
+        "id": 189755,
+        "url": "https://cdn2.steamgriddb.com/logo/fbd4347ae4d3f8b7f1316155f2f0b095.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/fbd4347ae4d3f8b7f1316155f2f0b095.png",
+        "width": 518,
+        "height": 191
       }
     },
     "18318": {
@@ -923,9 +2358,23 @@
         "width": 1920,
         "height": 620,
         "focus": "50%"
+      },
+      "logo": {
+        "id": 64222,
+        "url": "https://cdn2.steamgriddb.com/logo/51de47405d32dcce3988f139f04c103a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/51de47405d32dcce3988f139f04c103a.png",
+        "width": 1000,
+        "height": 369
       }
     },
     "19038": {
+      "logo": {
+        "id": 46064,
+        "url": "https://cdn2.steamgriddb.com/logo/f6f0655687b41bca41c7cb54c5d407ba.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f6f0655687b41bca41c7cb54c5d407ba.png",
+        "width": 809,
+        "height": 512
+      },
       "sgdbGameId": 29906,
       "sgdbName": "Ar tonelico II: Melody of Metafalica",
       "hero": {
@@ -945,6 +2394,13 @@
       }
     },
     "19046": {
+      "logo": {
+        "id": 7199,
+        "url": "https://cdn2.steamgriddb.com/logo/b0b07fecb2354efcdfc9671484b6eaa9.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b0b07fecb2354efcdfc9671484b6eaa9.png",
+        "width": 1239,
+        "height": 575
+      },
       "sgdbGameId": 36882,
       "sgdbName": "Drakengard",
       "hero": {
@@ -975,6 +2431,13 @@
       }
     },
     "19070": {
+      "logo": {
+        "id": 26095,
+        "url": "https://cdn2.steamgriddb.com/logo/84648eaca6a7fc8394fbdb9cf07fd236.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/84648eaca6a7fc8394fbdb9cf07fd236.png",
+        "width": 2244,
+        "height": 1733
+      },
       "sgdbGameId": 35530,
       "sgdbName": "Star Ocean: Till the End of Time",
       "grid": {
@@ -1032,6 +2495,13 @@
       }
     },
     "22343": {
+      "logo": {
+        "id": 24988,
+        "url": "https://cdn2.steamgriddb.com/logo/228817faf36305ff344e4d7cbe4dc222.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/228817faf36305ff344e4d7cbe4dc222.png",
+        "width": 1510,
+        "height": 1384
+      },
       "sgdbGameId": 2330,
       "sgdbName": "Cut the Rope",
       "grid": {
@@ -1048,6 +2518,136 @@
         "width": 1920,
         "height": 620,
         "focus": "85%"
+      }
+    },
+    "22693": {
+      "logo": {
+        "id": 20294,
+        "url": "https://cdn2.steamgriddb.com/logo/13d763a5838ca85acd2d4ff824ab03ea.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/13d763a5838ca85acd2d4ff824ab03ea.png",
+        "width": 1400,
+        "height": 759
+      },
+      "sgdbGameId": 5245279,
+      "sgdbName": "Pokémon SoulSilver Version",
+      "grid": {
+        "id": 263626,
+        "url": "https://cdn2.steamgriddb.com/grid/fa711375b23d470bc445a46e36d33173.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/fa711375b23d470bc445a46e36d33173.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 65533,
+        "url": "https://cdn2.steamgriddb.com/hero/b43a5e5173829680413743204b70d55d.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b43a5e5173829680413743204b70d55d.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "82%"
+      }
+    },
+    "22862": {
+      "logo": {
+        "id": 5433,
+        "url": "https://cdn2.steamgriddb.com/logo/bf25356fd2a6e038f1a3a59c26687e80.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/bf25356fd2a6e038f1a3a59c26687e80.png",
+        "width": 1400,
+        "height": 739
+      },
+      "sgdbGameId": 38123,
+      "sgdbName": "Pokémon HeartGold Version",
+      "grid": {
+        "id": 263627,
+        "url": "https://cdn2.steamgriddb.com/grid/701dc3cac6c4b87902414e3cde53b62e.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/701dc3cac6c4b87902414e3cde53b62e.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 150674,
+        "url": "https://cdn2.steamgriddb.com/hero/490acd14a17988b1c4aa2b7cd3e5ff0e.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/490acd14a17988b1c4aa2b7cd3e5ff0e.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "94%"
+      }
+    },
+    "23905": {
+      "logo": {
+        "id": 73541,
+        "url": "https://cdn2.steamgriddb.com/logo/27d46017e2bfacef1fb6a88ab6ea11af.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/27d46017e2bfacef1fb6a88ab6ea11af.png",
+        "width": 10000,
+        "height": 6004
+      },
+      "sgdbGameId": 33987,
+      "sgdbName": "Pokémon FireRed Version",
+      "grid": {
+        "id": 501152,
+        "url": "https://cdn2.steamgriddb.com/grid/d88cfff42952ea4e0bef4cc0ea19af66.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/d88cfff42952ea4e0bef4cc0ea19af66.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 54754,
+        "url": "https://cdn2.steamgriddb.com/hero/6c71c32d4dbcd21cd73552855eed2d79.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/6c71c32d4dbcd21cd73552855eed2d79.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "55%"
+      }
+    },
+    "24140": {
+      "logo": {
+        "id": 8487,
+        "url": "https://cdn2.steamgriddb.com/logo/18c7c32f90d25fbe5c1b9ac0e8d5e475.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/18c7c32f90d25fbe5c1b9ac0e8d5e475.png",
+        "width": 1297,
+        "height": 992
+      },
+      "sgdbGameId": 35848,
+      "sgdbName": "Pokémon Crystal Version",
+      "grid": {
+        "id": 85748,
+        "url": "https://cdn2.steamgriddb.com/grid/8d75be2183b4d51484fbe05a71a58888.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8d75be2183b4d51484fbe05a71a58888.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 15909,
+        "url": "https://cdn2.steamgriddb.com/hero/ad67121c769f2435b84cb30f1086a520.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ad67121c769f2435b84cb30f1086a520.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      }
+    },
+    "24186": {
+      "logo": {
+        "id": 6894,
+        "url": "https://cdn2.steamgriddb.com/logo/69ec5030f78a9b735402d133317bf5f6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/69ec5030f78a9b735402d133317bf5f6.png",
+        "width": 3611,
+        "height": 1877
+      },
+      "sgdbGameId": 34971,
+      "sgdbName": "Pokémon Emerald Version",
+      "grid": {
+        "id": 157476,
+        "url": "https://cdn2.steamgriddb.com/grid/e19c7d31307eae4d2bb7e42905452422.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e19c7d31307eae4d2bb7e42905452422.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 18798,
+        "url": "https://cdn2.steamgriddb.com/hero/66bd939ad7010829ab65a6aaf28c9a96.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/66bd939ad7010829ab65a6aaf28c9a96.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "100%"
       }
     },
     "24979": {
@@ -1076,7 +2676,40 @@
         "focus": "62%"
       }
     },
+    "30125": {
+      "sgdbGameId": 33621,
+      "sgdbName": "Mega Man X: Command Mission",
+      "hero": {
+        "id": 196466,
+        "url": "https://cdn2.steamgriddb.com/hero/b5cd8b0760391b92c65d9d5624ddb80c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b5cd8b0760391b92c65d9d5624ddb80c.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "73%"
+      },
+      "grid": {
+        "id": 302079,
+        "url": "https://cdn2.steamgriddb.com/grid/2b78e06a9587c203e669437ee49ddf3f.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/2b78e06a9587c203e669437ee49ddf3f.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "logo": {
+        "id": 190996,
+        "url": "https://cdn2.steamgriddb.com/logo/89ca650104151696ac871662236830b3.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/89ca650104151696ac871662236830b3.png",
+        "width": 1127,
+        "height": 592
+      }
+    },
     "30725": {
+      "logo": {
+        "id": 143678,
+        "url": "https://cdn2.steamgriddb.com/logo/f44d6e2bdbb5428b3f62b960a3334b70.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f44d6e2bdbb5428b3f62b960a3334b70.png",
+        "width": 948,
+        "height": 492
+      },
       "sgdbGameId": 5494627,
       "sgdbName": "Hatsune Miku Bomb Squad!",
       "grid": {
@@ -1093,6 +2726,32 @@
         "width": 1920,
         "height": 620,
         "focus": "48%"
+      }
+    },
+    "31367": {
+      "logo": {
+        "id": 28310,
+        "url": "https://cdn2.steamgriddb.com/logo/0237aedd1eafebe97db4611a4328b141.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0237aedd1eafebe97db4611a4328b141.png",
+        "width": 562,
+        "height": 182
+      },
+      "sgdbGameId": 5857,
+      "sgdbName": "Zuma Deluxe",
+      "grid": {
+        "id": 415139,
+        "url": "https://cdn2.steamgriddb.com/grid/91d12775214ad0e61158bf0c8c5a83f6.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/91d12775214ad0e61158bf0c8c5a83f6.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 73466,
+        "url": "https://cdn2.steamgriddb.com/hero/f787cfbfd4fff9cdc0243d1d2cb91d34.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f787cfbfd4fff9cdc0243d1d2cb91d34.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "69%"
       }
     },
     "32817": {
@@ -1125,7 +2784,26 @@
         "height": 1024
       }
     },
+    "34313": {
+      "sgdbGameId": 5325570,
+      "sgdbName": "Umamusume: Pretty Derby",
+      "hero": {
+        "id": 67670,
+        "url": "https://cdn2.steamgriddb.com/hero/d34c1046c7ca0a5c41b281ab73f29918.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d34c1046c7ca0a5c41b281ab73f29918.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      }
+    },
     "38014": {
+      "logo": {
+        "id": 162318,
+        "url": "https://cdn2.steamgriddb.com/logo/e2a9ecfc43137e4dc9141340dacbec3a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e2a9ecfc43137e4dc9141340dacbec3a.png",
+        "width": 480,
+        "height": 150
+      },
       "sgdbGameId": 5517887,
       "sgdbName": "Walfie's Nonograms",
       "grid": {
@@ -1145,6 +2823,28 @@
       }
     },
     "40459": {
+      "hero": {
+        "id": 30193,
+        "url": "https://cdn2.steamgriddb.com/hero/de81daf004a31370f811e649f9a6252a.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/de81daf004a31370f811e649f9a6252a.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "96%"
+      },
+      "grid": {
+        "id": 1644,
+        "url": "https://cdn2.steamgriddb.com/grid/89f03f7d02720160f1b04cf5b27f5ccb.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/89f03f7d02720160f1b04cf5b27f5ccb.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "logo": {
+        "id": 50394,
+        "url": "https://cdn2.steamgriddb.com/logo/42a0872e8bb68ad51fbc39fa6f4568bf.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/42a0872e8bb68ad51fbc39fa6f4568bf.png",
+        "width": 1053,
+        "height": 362
+      },
       "sgdbGameId": 7268,
       "sgdbName": "Zuma's Revenge!",
       "icon": {
