@@ -47,7 +47,7 @@ Two layouts, switched at 1024px (`useMedia`, only one is mounted): the **timelin
 - **Completed and beaten never look alike**: completed games lie wide in gold (phone: `Frame`; stage: `Banner`, 460:215: Steam banner, RA's picked banner or else the icon on its blurred screenshot, Xbox wide art), beaten ones stand tall in silver (`Case`, 2:3: Steam `library_600x900`, Xbox poster, RA icon on blurred art; the cover as it is, no box spine or fold drawn on it, removed 2026-12-26). Never stack or shrink the completed ones: they are the showcase (the owner's call)
 - **The achievement worth naming** (`factOf`): the rarest of a completed game, the win condition of a beaten one. On the timeline it is decoration, 8px with a 12px icon (`Ach`, the owner's call); RA rates in red (hardcore, flame) or grey (softcore, feather), others in their rarity colour
 - **`Opening`** (timeline only): the newest finish the filters show, as the page's stage (`Stage`): its art and logo, when, playtime, and the achievement as the foot (`.cmp-k`, `.cmp-f`). The same game stands on the timeline as words only (`Slim`), so its art isn't on one screen twice
-- **`Title`**: a Steam game's own logo (`logoOf`), its name when there is none or it takes over a second. On the stage and the big panel
+- **`Title`**: a Steam game's own logo (the kit's `useLogo`), its name when there is none or it takes over 1.5 s; settled once, a shimmer until then. On the stage and the big panel
 - Every game leads to the game sheet: **All achievements** on the stage and the phone's panel (`linkOf`), a second click on the stage's picked cover (`openGame`)
 
 ### Timeline (`Timeline`, below 1024px)
