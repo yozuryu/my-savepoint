@@ -16,6 +16,12 @@ Proper art for old Steam games that never had any, and logos and wide art for Re
 - new: **Proper art** for old games Steam never made pictures for
   Wide art, covers and logos picked from SteamGridDB for more than 100 games, on every page. The few whose own pictures were broken got new ones too, like Star Ocean: The Last Hope.
 
+### Structure
+
+- improved: **Game sheets** shrink their header as you scroll, in the preview
+  The art folds down with your finger to a slim bar with the icon, name and progress, and the filters stay right under it. A tap on the bar goes back up, a pull down closes the sheet. Series sheets do the same.
+- fix: **Game sheets** no longer show a stray strip under them on desktop, in the preview
+
 ### Admin
 
 - new: **Art** page for Steam games missing a cover, wide art or a logo
