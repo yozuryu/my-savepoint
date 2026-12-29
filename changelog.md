@@ -2,12 +2,21 @@
 
 ## v26.12.29
 
-Proper art for every Shin Megami Tensei and Seiken Densetsu game on RetroAchievements
+Proper art for every Shin Megami Tensei and Seiken Densetsu game on RetroAchievements, and new versions that load themselves in the preview
 
 ### RetroAchievements
 
 - new: **Shin Megami Tensei and Seiken Densetsu** games have proper art
   Wide art, a banner and a logo for all 35 games in the two series, played or not. Versions of the same game on different consoles each have their own.
+
+### Structure
+
+- improved: **New versions** load with the next page you open, in the preview
+  The app fetches them quietly in the background, so there is nothing you have to press.
+- improved: **Pull down** to load a new version on a phone, in the preview
+  A line at the top of the page says one is ready. Pull it down like a refresh, or tap it. It takes the place of the blue box above the bottom bar.
+- improved: **The logo** says when there is a new version on desktop, in the preview
+  Its crystal comes apart and it shows the version. Click it to load right away; afterwards it links to what's new for a few seconds.
 
 ## v26.12.28
 
