@@ -2,12 +2,20 @@
 
 ## v26.12.29
 
-Proper art for every Shin Megami Tensei and Seiken Densetsu game on RetroAchievements, and new versions that load themselves in the preview
+A Backlog for RetroAchievements, proper art for every Shin Megami Tensei and Seiken Densetsu game, and new versions that load themselves in the preview
 
 ### RetroAchievements
 
+- new: **Backlog** in place of the Watchlist, in the preview
+  The games to play next in a hand-picked order, with their console, a note and a rough length. The whole want-to-play list is still under it, with the same search and filters.
+- improved: **Tomba! 2** has new wide art
 - new: **Shin Megami Tensei and Seiken Densetsu** games have proper art
   Wide art, a banner and a logo for all 35 games in the two series, played or not. Versions of the same game on different consoles each have their own.
+
+### Hub
+
+- improved: **Backlog** shows the next game on Steam and on RetroAchievements, in the preview
+  One card for each, with the game after it and a link to the full list.
 
 ### Structure
 
@@ -17,6 +25,11 @@ Proper art for every Shin Megami Tensei and Seiken Densetsu game on RetroAchieve
   A line at the top of the page says one is ready. Pull it down like a refresh, or tap it. It takes the place of the blue box above the bottom bar.
 - improved: **The logo** says when there is a new version on desktop, in the preview
   Its crystal comes apart and it shows the version. Click it to load right away; afterwards it links to what's new for a few seconds.
+
+### Admin
+
+- new: **Backlog** page for RetroAchievements
+  Pick games from the want-to-play list, drag them into order and add a note and hours, like the Steam one.
 
 ## v26.12.28
 

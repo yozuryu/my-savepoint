@@ -1,0 +1,84 @@
+{
+  "games": [
+    {
+      "id": 2646,
+      "name": "Shin Megami Tensei: Digital Devil Saga",
+      "console": "PlayStation 2",
+      "icon": "/Images/093350.png",
+      "note": "Eat or be eaten, the Shin Megami Tensei way",
+      "hours": 39
+    },
+    {
+      "id": 11277,
+      "name": "Parasite Eve",
+      "console": "PlayStation",
+      "icon": "/Images/108237.png",
+      "note": "Christmas Eve at the opera, New York",
+      "hours": 10
+    },
+    {
+      "id": 9424,
+      "name": "Radiant Historia",
+      "console": "Nintendo DS",
+      "icon": "/Images/034477.png",
+      "note": "Jump between two timelines to stop a war",
+      "hours": 35
+    },
+    {
+      "id": 11283,
+      "name": "Ape Escape",
+      "console": "PlayStation",
+      "icon": "/Images/061127.png",
+      "note": "Catch every last monkey, one gadget at a time",
+      "hours": 7
+    },
+    {
+      "id": 400,
+      "name": "Secret of Mana",
+      "console": "SNES/Super Famicom",
+      "icon": "/Images/099440.png",
+      "note": "Sword, sprites and one of the best SNES soundtracks",
+      "hours": 22
+    },
+    {
+      "id": 16624,
+      "name": "Time Hollow",
+      "console": "Nintendo DS",
+      "icon": "/Images/099369.png",
+      "note": "A pen that opens holes into yesterday",
+      "hours": 7
+    },
+    {
+      "id": 7285,
+      "name": "Shin Megami Tensei: Devil Survivor",
+      "console": "Nintendo DS",
+      "icon": "/Images/124278.png",
+      "note": "Seven days locked inside Tokyo with demons",
+      "hours": 35
+    },
+    {
+      "id": 17005,
+      "name": "Clock Tower: The First Fear",
+      "console": "PlayStation",
+      "icon": "/Images/111639.png",
+      "note": "One mansion, one pair of scissors, one evening",
+      "hours": 3
+    },
+    {
+      "id": 11255,
+      "name": "Suikoden",
+      "console": "PlayStation",
+      "icon": "/Images/054686.png",
+      "note": "Gather 108 heroes and a castle, then on to II",
+      "hours": 20
+    },
+    {
+      "id": 575,
+      "name": "Mega Man Battle Network",
+      "console": "Game Boy Advance",
+      "icon": "/Images/091410.png",
+      "note": "Chip battles on a grid, inside the net",
+      "hours": 14
+    }
+  ]
+}

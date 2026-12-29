@@ -8,6 +8,7 @@
 - `../../data/ra/games/{id}.json` — one game with its achievements, loaded when its sheet opens (`openGame` → `loadGameFile`, from any tab); merged over the index entry in `rawData`, so `transform.js` gives that game its `achievements`. Until then the sheet shows `ModalListSkeleton`. Progress's progression sort and the Series totals use `summary` (`progTotal` / `progEarned`, points, `lastUnlock`)
 - `../../data/ra/watchlist.json` — fetched separately (split from profile.json)
 - `../../data/ra/series.json` — fetched for Series tab
+- `../../data/ra/backlog.json` — preview only, fetched when its Backlog tab opens (`backlogData` → `pvBacklog`; root CLAUDE.md "Backlog"). The current design has the Watchlist tab in that place (same tab id, `backlog`)
 - `../../data/ra/achievements/1–4.json` — all four fetched when Activity tab opens (the heatmap is built in the browser from these chunks, in the viewer's timezone); the timeline reveals them one at a time (`shownChunks`) as the user scrolls
 
 ## transform.js

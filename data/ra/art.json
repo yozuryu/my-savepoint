@@ -1941,6 +1941,32 @@
         "focus": "67%"
       }
     },
+    "9424": {
+      "sgdbGameId": 4613,
+      "sgdbName": "Radiant Historia",
+      "grid": {
+        "id": 9684,
+        "url": "https://cdn2.steamgriddb.com/grid/03287fcce194dbd958c2ec5b33705912.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/03287fcce194dbd958c2ec5b33705912.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 11869,
+        "url": "https://cdn2.steamgriddb.com/hero/577292a0aa8cb84aa3e6f06fee6f711c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/577292a0aa8cb84aa3e6f06fee6f711c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 29355,
+        "url": "https://cdn2.steamgriddb.com/logo/b0199c060aaef7f56d1995e3e4bf8f8e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b0199c060aaef7f56d1995e3e4bf8f8e.png",
+        "width": 495,
+        "height": 140
+      }
+    },
     "9483": {
       "sgdbGameId": 5245787,
       "sgdbName": "Shin Megami Tensei: Devil Survivor 2",
@@ -2246,6 +2272,32 @@
         "height": 430
       }
     },
+    "11255": {
+      "sgdbGameId": 38126,
+      "sgdbName": "Suikoden",
+      "grid": {
+        "id": 199900,
+        "url": "https://cdn2.steamgriddb.com/grid/d95920548730019743e68d131488bed4.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/d95920548730019743e68d131488bed4.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 66843,
+        "url": "https://cdn2.steamgriddb.com/hero/2750f2c03ba34b325d2099b2895e2e41.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/2750f2c03ba34b325d2099b2895e2e41.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "67%"
+      },
+      "logo": {
+        "id": 7299,
+        "url": "https://cdn2.steamgriddb.com/logo/29e11dc359bad383e1243f730bdbe032.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/29e11dc359bad383e1243f730bdbe032.png",
+        "width": 3751,
+        "height": 1243
+      }
+    },
     "11274": {
       "logo": {
         "id": 98307,
@@ -2324,6 +2376,25 @@
         "height": 572
       }
     },
+    "11277": {
+      "sgdbGameId": 39031,
+      "sgdbName": "Parasite Eve",
+      "grid": {
+        "id": 443861,
+        "url": "https://cdn2.steamgriddb.com/grid/f31260b4022d86c4af157dc5d78520c1.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/f31260b4022d86c4af157dc5d78520c1.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 21953,
+        "url": "https://cdn2.steamgriddb.com/hero/66c3339bb081477acf468be9be7e5415.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/66c3339bb081477acf468be9be7e5415.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "88%"
+      }
+    },
     "11283": {
       "sgdbGameId": 36806,
       "sgdbName": "Ape Escape",
@@ -2341,6 +2412,13 @@
         "width": 1920,
         "height": 620,
         "focus": "47%"
+      },
+      "logo": {
+        "id": 9891,
+        "url": "https://cdn2.steamgriddb.com/logo/ed1d136ff42ccec596038ba1c11c8a46.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ed1d136ff42ccec596038ba1c11c8a46.png",
+        "width": 958,
+        "height": 716
       }
     },
     "11288": {
@@ -2484,12 +2562,12 @@
         "height": 430
       },
       "hero": {
-        "id": 52737,
-        "url": "https://cdn2.steamgriddb.com/hero/75b0b63015303bd206170908b6f62b30.png",
-        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/75b0b63015303bd206170908b6f62b30.jpg",
+        "id": 153976,
+        "url": "https://cdn2.steamgriddb.com/hero/b485f379321cff99168f0dfd48b02b5c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b485f379321cff99168f0dfd48b02b5c.jpg",
         "width": 1920,
         "height": 620,
-        "focus": "91%"
+        "focus": "86%"
       }
     },
     "11324": {
@@ -3104,6 +3182,51 @@
         "thumb": "https://cdn2.steamgriddb.com/thumb/a71a531e40bd50bcbd63dea2ece70072.jpg",
         "width": 1024,
         "height": 1024
+      }
+    },
+    "16624": {
+      "sgdbGameId": 34536,
+      "sgdbName": "Time Hollow",
+      "grid": {
+        "id": 3959,
+        "url": "https://cdn2.steamgriddb.com/grid/806d926414ce19d907700e23177ab4ff.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/806d926414ce19d907700e23177ab4ff.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 147320,
+        "url": "https://cdn2.steamgriddb.com/hero/a033925e44500edecfcfbb8ef8ea481d.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a033925e44500edecfcfbb8ef8ea481d.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "90%"
+      }
+    },
+    "17005": {
+      "sgdbGameId": 34871,
+      "sgdbName": "Clock Tower: The First Fear",
+      "grid": {
+        "id": 611614,
+        "url": "https://cdn2.steamgriddb.com/grid/97f014aaa9e709b011654e682aac728a.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/97f014aaa9e709b011654e682aac728a.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 18501,
+        "url": "https://cdn2.steamgriddb.com/hero/813b02a0d7aae51c1a84fca601b52cad.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/813b02a0d7aae51c1a84fca601b52cad.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "14%"
+      },
+      "logo": {
+        "id": 21026,
+        "url": "https://cdn2.steamgriddb.com/logo/61e670052abeb520b2e8ddd7b57c845e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/61e670052abeb520b2e8ddd7b57c845e.png",
+        "width": 295,
+        "height": 173
       }
     },
     "17492": {
