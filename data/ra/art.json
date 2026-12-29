@@ -1,9 +1,35 @@
 {
   "metadata": {
     "about": "Wide art for RA games from SteamGridDB, picked in the admin (RA Art). URLs only: thumb for rows and tiles, url behind sheet headers. `marked`: games worth picking art for, with why (admin filter); the site ignores it",
-    "updatedAt": "2026-12-27T17:13:31.063Z"
+    "updatedAt": "2026-12-29T11:09:06.328Z"
   },
   "games": {
+    "400": {
+      "sgdbGameId": 5465842,
+      "sgdbName": "Secret of Mana",
+      "grid": {
+        "id": 8166,
+        "url": "https://cdn2.steamgriddb.com/grid/1fc5309ccc651bf6b5d22470f67561ea.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/1fc5309ccc651bf6b5d22470f67561ea.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 6563,
+        "url": "https://cdn2.steamgriddb.com/hero/1b72746255ef01f9d75400995c62ea12.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1b72746255ef01f9d75400995c62ea12.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "66%"
+      },
+      "logo": {
+        "id": 77907,
+        "url": "https://cdn2.steamgriddb.com/logo/728b013dbecd822eb8e9efaee1006e70.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/728b013dbecd822eb8e9efaee1006e70.png",
+        "width": 1016,
+        "height": 378
+      }
+    },
     "449": {
       "logo": {
         "id": 94395,
@@ -457,6 +483,32 @@
         "height": 430
       }
     },
+    "1391": {
+      "sgdbGameId": 35954,
+      "sgdbName": "Seiken Densetsu 3",
+      "grid": {
+        "id": 416759,
+        "url": "https://cdn2.steamgriddb.com/grid/6bef72f32d5e5f52fd6ce8241c517a34.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/6bef72f32d5e5f52fd6ce8241c517a34.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 180120,
+        "url": "https://cdn2.steamgriddb.com/hero/79461810546d5bb1feb6a4389257a607.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/79461810546d5bb1feb6a4389257a607.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 105828,
+        "url": "https://cdn2.steamgriddb.com/logo/6a71825dbf6d876764b845e0fd664e0b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/6a71825dbf6d876764b845e0fd664e0b.png",
+        "width": 1551,
+        "height": 595
+      }
+    },
     "1392": {
       "logo": {
         "id": 74975,
@@ -684,6 +736,110 @@
         "focus": "90%"
       }
     },
+    "2646": {
+      "sgdbGameId": 38976,
+      "sgdbName": "Shin Megami Tensei: Digital Devil Saga",
+      "grid": {
+        "id": 774190,
+        "url": "https://cdn2.steamgriddb.com/grid/bbd1a7479608488070a0a4604db45790.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/bbd1a7479608488070a0a4604db45790.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 678,
+        "url": "https://cdn2.steamgriddb.com/hero/9fe8593a8a330607d76796b35c64c600.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9fe8593a8a330607d76796b35c64c600.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "56%"
+      },
+      "logo": {
+        "id": 23040,
+        "url": "https://cdn2.steamgriddb.com/logo/97f59593ea116ffeac4aae79181c2d86.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/97f59593ea116ffeac4aae79181c2d86.png",
+        "width": 1659,
+        "height": 741
+      }
+    },
+    "2652": {
+      "sgdbGameId": 35477,
+      "sgdbName": "Shin Megami Tensei: Digital Devil Saga 2",
+      "grid": {
+        "id": 108227,
+        "url": "https://cdn2.steamgriddb.com/grid/f8fff1aa0fdf0308889e3c41b467cef2.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/f8fff1aa0fdf0308889e3c41b467cef2.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 148629,
+        "url": "https://cdn2.steamgriddb.com/hero/9e16c8409351922c65fc8ded8d5b90be.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9e16c8409351922c65fc8ded8d5b90be.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "49%"
+      },
+      "logo": {
+        "id": 8482,
+        "url": "https://cdn2.steamgriddb.com/logo/cc3f5463bc4d26bc38eadc8bcffbc654.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/cc3f5463bc4d26bc38eadc8bcffbc654.png",
+        "width": 1746,
+        "height": 610
+      }
+    },
+    "2655": {
+      "sgdbGameId": 22556,
+      "sgdbName": "Shin Megami Tensei III Nocturne",
+      "grid": {
+        "id": 27456,
+        "url": "https://cdn2.steamgriddb.com/grid/3b7dc46bb8c1cd27c5e259d59aec73f3.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/3b7dc46bb8c1cd27c5e259d59aec73f3.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 48690,
+        "url": "https://cdn2.steamgriddb.com/hero/75189197f1edfc7d60d2aa4f0abf02a4.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/75189197f1edfc7d60d2aa4f0abf02a4.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "60%"
+      },
+      "logo": {
+        "id": 19552,
+        "url": "https://cdn2.steamgriddb.com/logo/ec5ec3ab3ae96eb7f5981a59ab485279.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ec5ec3ab3ae96eb7f5981a59ab485279.png",
+        "width": 546,
+        "height": 110
+      }
+    },
+    "2657": {
+      "sgdbGameId": 35402,
+      "sgdbName": "Shin Megami Tensei: Persona 3 FES",
+      "grid": {
+        "id": 476312,
+        "url": "https://cdn2.steamgriddb.com/grid/8d6a7e281a2df3e250329447b3dd03c3.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8d6a7e281a2df3e250329447b3dd03c3.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 27041,
+        "url": "https://cdn2.steamgriddb.com/hero/4423df30c2370b6c952d07397078b3ae.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4423df30c2370b6c952d07397078b3ae.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 23035,
+        "url": "https://cdn2.steamgriddb.com/logo/407c334809565d941338efc9e3a9f687.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/407c334809565d941338efc9e3a9f687.png",
+        "width": 784,
+        "height": 336
+      }
+    },
     "2666": {
       "sgdbGameId": 34772,
       "sgdbName": "Odin Sphere",
@@ -708,6 +864,32 @@
         "thumb": "https://cdn2.steamgriddb.com/logo_thumb/cdbc9bca0a9fd93852571cced0089c4d.png",
         "width": 1599,
         "height": 701
+      }
+    },
+    "2709": {
+      "sgdbGameId": 12913,
+      "sgdbName": "Dawn of Mana",
+      "grid": {
+        "id": 304427,
+        "url": "https://cdn2.steamgriddb.com/grid/bbde4641cca77046380c1d6117f06473.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/bbde4641cca77046380c1d6117f06473.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 58585,
+        "url": "https://cdn2.steamgriddb.com/hero/5ad1011144495f9944612cbbc193cb8f.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/5ad1011144495f9944612cbbc193cb8f.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 62341,
+        "url": "https://cdn2.steamgriddb.com/logo/ae7a1e9f54c777f16aa36391dfdc013f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ae7a1e9f54c777f16aa36391dfdc013f.png",
+        "width": 690,
+        "height": 189
       }
     },
     "2873": {
@@ -788,6 +970,84 @@
         "height": 480
       }
     },
+    "3008": {
+      "sgdbGameId": 38990,
+      "sgdbName": "Shin Megami Tensei: Persona 3",
+      "grid": {
+        "id": 639865,
+        "url": "https://cdn2.steamgriddb.com/grid/dbdb86c9340bea1c2f9fff1c05bacdfc.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/dbdb86c9340bea1c2f9fff1c05bacdfc.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 6696,
+        "url": "https://cdn2.steamgriddb.com/hero/d1ff1ec86b62cd5f3903ff19c3a326b2.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d1ff1ec86b62cd5f3903ff19c3a326b2.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "26%"
+      },
+      "logo": {
+        "id": 38017,
+        "url": "https://cdn2.steamgriddb.com/logo/e4161440b97ffb6c598204e0b9893843.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e4161440b97ffb6c598204e0b9893843.png",
+        "width": 456,
+        "height": 256
+      }
+    },
+    "3030": {
+      "sgdbGameId": 37984,
+      "sgdbName": "Shin Megami Tensei: Persona 4",
+      "grid": {
+        "id": 6825,
+        "url": "https://cdn2.steamgriddb.com/grid/bf1b2f4b901c21a1d8645018ea9aeb05.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/bf1b2f4b901c21a1d8645018ea9aeb05.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 677,
+        "url": "https://cdn2.steamgriddb.com/hero/71a3cb155f8dc89bf3d0365288219936.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/71a3cb155f8dc89bf3d0365288219936.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "92%"
+      },
+      "logo": {
+        "id": 141406,
+        "url": "https://cdn2.steamgriddb.com/logo/b863bcf42cdd86fecf64ec177b1bbed8.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b863bcf42cdd86fecf64ec177b1bbed8.png",
+        "width": 9684,
+        "height": 6633
+      }
+    },
+    "3164": {
+      "sgdbGameId": 37280,
+      "sgdbName": "Shin Megami Tensei: Persona 3 Portable",
+      "grid": {
+        "id": 299630,
+        "url": "https://cdn2.steamgriddb.com/grid/54df30972709bc4162d580e7253f5ee3.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/54df30972709bc4162d580e7253f5ee3.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 6493,
+        "url": "https://cdn2.steamgriddb.com/hero/def130d0b67eb38b7a8f4e7121ed432c.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/def130d0b67eb38b7a8f4e7121ed432c.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "14%"
+      },
+      "logo": {
+        "id": 74238,
+        "url": "https://cdn2.steamgriddb.com/logo/8905ada96d20d5fb3b1c96074dc5a400.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8905ada96d20d5fb3b1c96074dc5a400.png",
+        "width": 970,
+        "height": 330
+      }
+    },
     "3298": {
       "logo": {
         "id": 13345,
@@ -812,6 +1072,58 @@
         "width": 3840,
         "height": 1240,
         "focus": "97%"
+      }
+    },
+    "3495": {
+      "sgdbGameId": 5250113,
+      "sgdbName": "Shin Megami Tensei If...",
+      "grid": {
+        "id": 886588,
+        "url": "https://cdn2.steamgriddb.com/grid/59cc89ec78b8c94bf2f5f917ff46df79.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/59cc89ec78b8c94bf2f5f917ff46df79.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 8292,
+        "url": "https://cdn2.steamgriddb.com/hero/d6b5b6924f7f8118104cd3e3921deeac.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d6b5b6924f7f8118104cd3e3921deeac.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "84%"
+      },
+      "logo": {
+        "id": 110199,
+        "url": "https://cdn2.steamgriddb.com/logo/a7be7d1bbbaef5d3f9e15ecdb9fb396a.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/a7be7d1bbbaef5d3f9e15ecdb9fb396a.png",
+        "width": 1099,
+        "height": 752
+      }
+    },
+    "3496": {
+      "sgdbGameId": 37453,
+      "sgdbName": "Shin Megami Tensei II",
+      "grid": {
+        "id": 430883,
+        "url": "https://cdn2.steamgriddb.com/grid/c0d4e40a25c38b454e9d8cc875912b1f.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c0d4e40a25c38b454e9d8cc875912b1f.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 103614,
+        "url": "https://cdn2.steamgriddb.com/hero/27c50ab36609ff57e867b5deb2a65936.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/27c50ab36609ff57e867b5deb2a65936.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 109389,
+        "url": "https://cdn2.steamgriddb.com/logo/0c88786c660401a6adc4c45b49fd49c1.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0c88786c660401a6adc4c45b49fd49c1.png",
+        "width": 954,
+        "height": 174
       }
     },
     "3515": {
@@ -877,6 +1189,58 @@
         "height": 256
       }
     },
+    "3736": {
+      "sgdbGameId": 34575,
+      "sgdbName": "Persona 2: Eternal Punishment",
+      "grid": {
+        "id": 636254,
+        "url": "https://cdn2.steamgriddb.com/grid/33cdad742a81df0308cab66385e72c3e.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/33cdad742a81df0308cab66385e72c3e.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 10785,
+        "url": "https://cdn2.steamgriddb.com/hero/92316afaebe71e3e55c62c02659c6d5d.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/92316afaebe71e3e55c62c02659c6d5d.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "45%"
+      },
+      "logo": {
+        "id": 102707,
+        "url": "https://cdn2.steamgriddb.com/logo/12c9dbf613d037afcf98830522efbea0.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/12c9dbf613d037afcf98830522efbea0.png",
+        "width": 3869,
+        "height": 705
+      }
+    },
+    "3737": {
+      "sgdbGameId": 37890,
+      "sgdbName": "Shin Megami Tensei: Persona 2 - Innocent Sin",
+      "grid": {
+        "id": 108326,
+        "url": "https://cdn2.steamgriddb.com/grid/ac1004ade39b4bd677ecc557d0150dce.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ac1004ade39b4bd677ecc557d0150dce.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 14414,
+        "url": "https://cdn2.steamgriddb.com/hero/f417d05af72b37f956c906aea42d1511.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f417d05af72b37f956c906aea42d1511.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "48%"
+      },
+      "logo": {
+        "id": 1834,
+        "url": "https://cdn2.steamgriddb.com/logo/d757719ed7c2b66dd17dcee2a3cb29f4.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d757719ed7c2b66dd17dcee2a3cb29f4.png",
+        "width": 720,
+        "height": 182
+      }
+    },
     "3818": {
       "sgdbGameId": 5252144,
       "sgdbName": "Dragon Quest I & II",
@@ -912,6 +1276,32 @@
         "thumb": "https://cdn2.steamgriddb.com/icon_thumb/c667d53acd899a97a85de0c201ba99be.png",
         "width": 128,
         "height": 128
+      }
+    },
+    "3891": {
+      "sgdbGameId": 34428,
+      "sgdbName": "Shin Megami Tensei: Persona",
+      "grid": {
+        "id": 6816,
+        "url": "https://cdn2.steamgriddb.com/grid/8383f931b0cefcc631f070480ef340e1.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8383f931b0cefcc631f070480ef340e1.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 2116,
+        "url": "https://cdn2.steamgriddb.com/hero/4ba3c163cd1efd4c14e3a415fa0a3010.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4ba3c163cd1efd4c14e3a415fa0a3010.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "14%"
+      },
+      "logo": {
+        "id": 70094,
+        "url": "https://cdn2.steamgriddb.com/logo/76d1fa5da1579a92a090dddb006e3f92.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/76d1fa5da1579a92a090dddb006e3f92.png",
+        "width": 957,
+        "height": 190
       }
     },
     "3894": {
@@ -1011,6 +1401,84 @@
         "focus": "46%"
       }
     },
+    "4206": {
+      "sgdbGameId": 34615,
+      "sgdbName": "Sword of Mana",
+      "grid": {
+        "id": 213824,
+        "url": "https://cdn2.steamgriddb.com/grid/ed3322317902870fdfe91092e88a4e83.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ed3322317902870fdfe91092e88a4e83.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 42752,
+        "url": "https://cdn2.steamgriddb.com/hero/0b7f82d5fa92e1e509b6ef635abf09bc.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/0b7f82d5fa92e1e509b6ef635abf09bc.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "80%"
+      },
+      "logo": {
+        "id": 57793,
+        "url": "https://cdn2.steamgriddb.com/logo/8ac0b7c1385516a341a29ca733144026.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8ac0b7c1385516a341a29ca733144026.png",
+        "width": 1200,
+        "height": 607
+      }
+    },
+    "4574": {
+      "sgdbGameId": 37453,
+      "sgdbName": "Shin Megami Tensei II",
+      "grid": {
+        "id": 75961,
+        "url": "https://cdn2.steamgriddb.com/grid/4326f9d7ea13518c025efc660cd629c7.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/4326f9d7ea13518c025efc660cd629c7.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 8293,
+        "url": "https://cdn2.steamgriddb.com/hero/a11513a4f1fd7e7b0c29be2cf7ad701d.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a11513a4f1fd7e7b0c29be2cf7ad701d.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "85%"
+      },
+      "logo": {
+        "id": 10531,
+        "url": "https://cdn2.steamgriddb.com/logo/b84a25d15d9d44f58640a485c1387df8.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/b84a25d15d9d44f58640a485c1387df8.png",
+        "width": 929,
+        "height": 209
+      }
+    },
+    "4631": {
+      "sgdbGameId": 35894,
+      "sgdbName": "Shin Megami Tensei",
+      "grid": {
+        "id": 886587,
+        "url": "https://cdn2.steamgriddb.com/grid/d68ca04884fdd343c7b68a272767d7b4.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/d68ca04884fdd343c7b68a272767d7b4.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 17172,
+        "url": "https://cdn2.steamgriddb.com/hero/51c9d0385c088de752dfb41cfa835a37.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/51c9d0385c088de752dfb41cfa835a37.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "72%"
+      },
+      "logo": {
+        "id": 10530,
+        "url": "https://cdn2.steamgriddb.com/logo/f3e0eb8f4ae5f3afd35b5e4b6e5a2d78.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f3e0eb8f4ae5f3afd35b5e4b6e5a2d78.png",
+        "width": 803,
+        "height": 209
+      }
+    },
     "4703": {
       "sgdbGameId": 35457,
       "sgdbName": "Shining Soul",
@@ -1035,6 +1503,136 @@
         "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2bd17730427116dbfd936f57fbca0237.png",
         "width": 343,
         "height": 175
+      }
+    },
+    "4741": {
+      "sgdbGameId": 5250217,
+      "sgdbName": "Persona Q: Shadow of the Labyrinth",
+      "grid": {
+        "id": 86049,
+        "url": "https://cdn2.steamgriddb.com/grid/9e05d8ecd993c0c1ede789db36ad3c66.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/9e05d8ecd993c0c1ede789db36ad3c66.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 30283,
+        "url": "https://cdn2.steamgriddb.com/hero/710ba53b0d353329706ee1bedf4b9b39.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/710ba53b0d353329706ee1bedf4b9b39.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "95%"
+      },
+      "logo": {
+        "id": 25821,
+        "url": "https://cdn2.steamgriddb.com/logo/9c75e36585c849bbac315c81661b0821.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/9c75e36585c849bbac315c81661b0821.png",
+        "width": 3292,
+        "height": 1661
+      }
+    },
+    "4768": {
+      "sgdbGameId": 5248754,
+      "sgdbName": "Persona Q2: New Cinema Labyrinth",
+      "grid": {
+        "id": 88413,
+        "url": "https://cdn2.steamgriddb.com/grid/a891af83c4c009efe6b2ea0e5329a010.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/a891af83c4c009efe6b2ea0e5329a010.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 3110,
+        "url": "https://cdn2.steamgriddb.com/hero/e9fb2eda3d9c55a0d89c98d6c54b5b3e.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/e9fb2eda3d9c55a0d89c98d6c54b5b3e.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 6842,
+        "url": "https://cdn2.steamgriddb.com/logo/74961657ae02e93fc17be9d9fc864620.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/74961657ae02e93fc17be9d9fc864620.png",
+        "width": 1204,
+        "height": 582
+      }
+    },
+    "4929": {
+      "sgdbGameId": 5407182,
+      "sgdbName": "Shin Megami Tensei: Strange Journey Redux",
+      "grid": {
+        "id": 96136,
+        "url": "https://cdn2.steamgriddb.com/grid/0abb5b007a9f331c58ed69a8903b5417.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/0abb5b007a9f331c58ed69a8903b5417.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 17174,
+        "url": "https://cdn2.steamgriddb.com/hero/2d0d322f5fec1cda1b8b4c0020d61c37.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/2d0d322f5fec1cda1b8b4c0020d61c37.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 15739,
+        "url": "https://cdn2.steamgriddb.com/logo/7061e21a9f25d161a08e86b144065bc8.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/7061e21a9f25d161a08e86b144065bc8.png",
+        "width": 1277,
+        "height": 504
+      }
+    },
+    "5000": {
+      "sgdbGameId": 38033,
+      "sgdbName": "Shin Megami Tensei IV",
+      "grid": {
+        "id": 442886,
+        "url": "https://cdn2.steamgriddb.com/grid/5a5a6fd7ae2c26023fb567d6c76f5e93.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/5a5a6fd7ae2c26023fb567d6c76f5e93.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 106544,
+        "url": "https://cdn2.steamgriddb.com/hero/93f26b0150d6e5f01b228b2ab5e4e8e4.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/93f26b0150d6e5f01b228b2ab5e4e8e4.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "32%"
+      },
+      "logo": {
+        "id": 112270,
+        "url": "https://cdn2.steamgriddb.com/logo/dbfea7bdc98b1cf4e5de5010d97f36cd.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/dbfea7bdc98b1cf4e5de5010d97f36cd.png",
+        "width": 7574,
+        "height": 1715
+      }
+    },
+    "5009": {
+      "sgdbGameId": 5250176,
+      "sgdbName": "Shin Megami Tensei IV: Apocalypse",
+      "grid": {
+        "id": 264078,
+        "url": "https://cdn2.steamgriddb.com/grid/769ab3551b171fb23095a41efcf268ae.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/769ab3551b171fb23095a41efcf268ae.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 13401,
+        "url": "https://cdn2.steamgriddb.com/hero/7cf68b210274ef46d38b0cd76e059af6.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/7cf68b210274ef46d38b0cd76e059af6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "95%"
+      },
+      "logo": {
+        "id": 15736,
+        "url": "https://cdn2.steamgriddb.com/logo/9f4312a5051fc213e7f8af90dede9f25.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/9f4312a5051fc213e7f8af90dede9f25.png",
+        "width": 1225,
+        "height": 481
       }
     },
     "5142": {
@@ -1131,6 +1729,32 @@
         "height": 1024
       }
     },
+    "6027": {
+      "sgdbGameId": 33911,
+      "sgdbName": "Shin Megami Tensei: Devil Summoner - Raidou Kuzunoha vs. the Soulless Army",
+      "grid": {
+        "id": 436472,
+        "url": "https://cdn2.steamgriddb.com/grid/523ee9457afd7ddcb794c9ae45e84975.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/523ee9457afd7ddcb794c9ae45e84975.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 17675,
+        "url": "https://cdn2.steamgriddb.com/hero/383d3906a81567a4790639391dc4ecd7.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/383d3906a81567a4790639391dc4ecd7.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "39%"
+      },
+      "logo": {
+        "id": 25992,
+        "url": "https://cdn2.steamgriddb.com/logo/1efc1b615012fad9d233b3f3ca069dd1.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/1efc1b615012fad9d233b3f3ca069dd1.png",
+        "width": 2037,
+        "height": 500
+      }
+    },
     "6061": {
       "sgdbGameId": 35998,
       "sgdbName": "Yggdra Union: We'll Never Fight Alone",
@@ -1166,6 +1790,32 @@
         "thumb": "https://cdn2.steamgriddb.com/logo_thumb/045a1fb3d059ec8dbeefa2a4b616e511.png",
         "width": 857,
         "height": 430
+      }
+    },
+    "7285": {
+      "sgdbGameId": 39022,
+      "sgdbName": "Shin Megami Tensei: Devil Survivor",
+      "grid": {
+        "id": 827393,
+        "url": "https://cdn2.steamgriddb.com/grid/083cc3ca6da3cc0ba862202cc8284a28.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/083cc3ca6da3cc0ba862202cc8284a28.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 158588,
+        "url": "https://cdn2.steamgriddb.com/hero/dfe21f7d0d1075aa96103ec5ad6301bb.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/dfe21f7d0d1075aa96103ec5ad6301bb.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "100%"
+      },
+      "logo": {
+        "id": 14306,
+        "url": "https://cdn2.steamgriddb.com/logo/89ea5cb67579289ce2b6a46c42e30424.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/89ea5cb67579289ce2b6a46c42e30424.png",
+        "width": 1646,
+        "height": 831
       }
     },
     "8306": {
@@ -1289,6 +1939,84 @@
         "width": 1920,
         "height": 620,
         "focus": "67%"
+      }
+    },
+    "9483": {
+      "sgdbGameId": 5245787,
+      "sgdbName": "Shin Megami Tensei: Devil Survivor 2",
+      "grid": {
+        "id": 827394,
+        "url": "https://cdn2.steamgriddb.com/grid/2fba51e48b36edcf8e81ea61f9c9f9b7.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/2fba51e48b36edcf8e81ea61f9c9f9b7.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 110730,
+        "url": "https://cdn2.steamgriddb.com/hero/ae874ab9ccf490d1898aa818dab303f3.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/ae874ab9ccf490d1898aa818dab303f3.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 15688,
+        "url": "https://cdn2.steamgriddb.com/logo/68e4593563e1b425a7717504bca103d6.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/68e4593563e1b425a7717504bca103d6.png",
+        "width": 1006,
+        "height": 532
+      }
+    },
+    "9695": {
+      "sgdbGameId": 37552,
+      "sgdbName": "Heroes of Mana",
+      "grid": {
+        "id": 425371,
+        "url": "https://cdn2.steamgriddb.com/grid/02e4b1d5017a16fadbded3c7effa7889.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/02e4b1d5017a16fadbded3c7effa7889.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 54169,
+        "url": "https://cdn2.steamgriddb.com/hero/35e3dc185e29d7889f2b2250517b2396.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/35e3dc185e29d7889f2b2250517b2396.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 57012,
+        "url": "https://cdn2.steamgriddb.com/logo/2e3ca9c3846806e7a5ad6e9b86edf800.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2e3ca9c3846806e7a5ad6e9b86edf800.png",
+        "width": 490,
+        "height": 248
+      }
+    },
+    "9752": {
+      "sgdbGameId": 36617,
+      "sgdbName": "Children of Mana",
+      "grid": {
+        "id": 626873,
+        "url": "https://cdn2.steamgriddb.com/grid/e66c19daa44c40608dabfe1aa9467f1f.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/e66c19daa44c40608dabfe1aa9467f1f.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 18562,
+        "url": "https://cdn2.steamgriddb.com/hero/9d5a76df25154ff39e7052fa9c3234a6.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9d5a76df25154ff39e7052fa9c3234a6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "89%"
+      },
+      "logo": {
+        "id": 7923,
+        "url": "https://cdn2.steamgriddb.com/logo/ce4449660c6523b377b22a1dc2da5556.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ce4449660c6523b377b22a1dc2da5556.png",
+        "width": 2041,
+        "height": 546
       }
     },
     "9818": {
@@ -1615,6 +2343,32 @@
         "focus": "47%"
       }
     },
+    "11288": {
+      "sgdbGameId": 38832,
+      "sgdbName": "Legend of Mana",
+      "grid": {
+        "id": 293053,
+        "url": "https://cdn2.steamgriddb.com/grid/4203d7255aeaf78c1717a6a4dd6cb4db.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/4203d7255aeaf78c1717a6a4dd6cb4db.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 67331,
+        "url": "https://cdn2.steamgriddb.com/hero/fcf0a2874fe707072a7eb499de7b46d8.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/fcf0a2874fe707072a7eb499de7b46d8.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "62%"
+      },
+      "logo": {
+        "id": 56946,
+        "url": "https://cdn2.steamgriddb.com/logo/2ea667a5830b59ba21bcd2315ddc2014.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/2ea667a5830b59ba21bcd2315ddc2014.png",
+        "width": 1212,
+        "height": 568
+      }
+    },
     "11290": {
       "logo": {
         "id": 85146,
@@ -1757,6 +2511,32 @@
         "focus": "98%"
       }
     },
+    "11325": {
+      "sgdbGameId": 34575,
+      "sgdbName": "Persona 2: Eternal Punishment",
+      "grid": {
+        "id": 799893,
+        "url": "https://cdn2.steamgriddb.com/grid/2e4eeac91d4809f589c52d0cf684e77c.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/2e4eeac91d4809f589c52d0cf684e77c.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 64208,
+        "url": "https://cdn2.steamgriddb.com/hero/57e477db0b75abeeb790d1e27ee6b106.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/57e477db0b75abeeb790d1e27ee6b106.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "56%"
+      },
+      "logo": {
+        "id": 173093,
+        "url": "https://cdn2.steamgriddb.com/logo/c1f017f0cdb5ea4fba5bc60a042c20d7.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/c1f017f0cdb5ea4fba5bc60a042c20d7.png",
+        "width": 3749,
+        "height": 2698
+      }
+    },
     "11328": {
       "logo": {
         "id": 105391,
@@ -1826,6 +2606,58 @@
         "width": 1920,
         "height": 620,
         "focus": "74%"
+      }
+    },
+    "11355": {
+      "sgdbGameId": 37890,
+      "sgdbName": "Shin Megami Tensei: Persona 2 - Innocent Sin",
+      "grid": {
+        "id": 813843,
+        "url": "https://cdn2.steamgriddb.com/grid/c5076d914747da906079350ff7f43857.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/c5076d914747da906079350ff7f43857.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 173821,
+        "url": "https://cdn2.steamgriddb.com/hero/5e4386bb5127d77a5ff4c8f378630d07.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/5e4386bb5127d77a5ff4c8f378630d07.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "64%"
+      },
+      "logo": {
+        "id": 173714,
+        "url": "https://cdn2.steamgriddb.com/logo/556057f6fe9669e90cd5b5c41c5c4d0f.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/556057f6fe9669e90cd5b5c41c5c4d0f.png",
+        "width": 1300,
+        "height": 549
+      }
+    },
+    "11371": {
+      "sgdbGameId": 5259937,
+      "sgdbName": "Revelations: Persona",
+      "grid": {
+        "id": 461434,
+        "url": "https://cdn2.steamgriddb.com/grid/243ecab9d2580ca88bee99a88f1a9f91.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/243ecab9d2580ca88bee99a88f1a9f91.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 105060,
+        "url": "https://cdn2.steamgriddb.com/hero/1a99aae44487990b26c0d98c40afcb49.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/1a99aae44487990b26c0d98c40afcb49.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "56%"
+      },
+      "logo": {
+        "id": 116560,
+        "url": "https://cdn2.steamgriddb.com/logo/68ca51b50a20c5909f8c79c3fdadad90.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/68ca51b50a20c5909f8c79c3fdadad90.png",
+        "width": 3434,
+        "height": 1742
       }
     },
     "11372": {
@@ -1956,6 +2788,32 @@
         "width": 3840,
         "height": 1240,
         "focus": "81%"
+      }
+    },
+    "11644": {
+      "sgdbGameId": 35541,
+      "sgdbName": "Shin Megami Tensei: Strange Journey",
+      "grid": {
+        "id": 27599,
+        "url": "https://cdn2.steamgriddb.com/grid/b856243e684b903de6085dc70830792a.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/b856243e684b903de6085dc70830792a.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 184751,
+        "url": "https://cdn2.steamgriddb.com/hero/3c463542b16d793f392d41304bebed41.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/3c463542b16d793f392d41304bebed41.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "48%"
+      },
+      "logo": {
+        "id": 32924,
+        "url": "https://cdn2.steamgriddb.com/logo/97179371665bba2268a701ac6bb80cf7.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/97179371665bba2268a701ac6bb80cf7.png",
+        "width": 1297,
+        "height": 397
       }
     },
     "12746": {
@@ -2676,6 +3534,58 @@
         "focus": "62%"
       }
     },
+    "27960": {
+      "sgdbGameId": 35402,
+      "sgdbName": "Shin Megami Tensei: Persona 3 FES",
+      "grid": {
+        "id": 476312,
+        "url": "https://cdn2.steamgriddb.com/grid/8d6a7e281a2df3e250329447b3dd03c3.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8d6a7e281a2df3e250329447b3dd03c3.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 27041,
+        "url": "https://cdn2.steamgriddb.com/hero/4423df30c2370b6c952d07397078b3ae.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4423df30c2370b6c952d07397078b3ae.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 23035,
+        "url": "https://cdn2.steamgriddb.com/logo/407c334809565d941338efc9e3a9f687.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/407c334809565d941338efc9e3a9f687.png",
+        "width": 784,
+        "height": 336
+      }
+    },
+    "29844": {
+      "sgdbGameId": 34615,
+      "sgdbName": "Sword of Mana",
+      "grid": {
+        "id": 213824,
+        "url": "https://cdn2.steamgriddb.com/grid/ed3322317902870fdfe91092e88a4e83.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ed3322317902870fdfe91092e88a4e83.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 42752,
+        "url": "https://cdn2.steamgriddb.com/hero/0b7f82d5fa92e1e509b6ef635abf09bc.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/0b7f82d5fa92e1e509b6ef635abf09bc.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "80%"
+      },
+      "logo": {
+        "id": 57793,
+        "url": "https://cdn2.steamgriddb.com/logo/8ac0b7c1385516a341a29ca733144026.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8ac0b7c1385516a341a29ca733144026.png",
+        "width": 1200,
+        "height": 607
+      }
+    },
     "30125": {
       "sgdbGameId": 33621,
       "sgdbName": "Mega Man X: Command Mission",
@@ -2754,6 +3664,32 @@
         "focus": "69%"
       }
     },
+    "32345": {
+      "sgdbGameId": 37890,
+      "sgdbName": "Shin Megami Tensei: Persona 2 - Innocent Sin",
+      "grid": {
+        "id": 108326,
+        "url": "https://cdn2.steamgriddb.com/grid/ac1004ade39b4bd677ecc557d0150dce.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ac1004ade39b4bd677ecc557d0150dce.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 14414,
+        "url": "https://cdn2.steamgriddb.com/hero/f417d05af72b37f956c906aea42d1511.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/f417d05af72b37f956c906aea42d1511.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "48%"
+      },
+      "logo": {
+        "id": 1834,
+        "url": "https://cdn2.steamgriddb.com/logo/d757719ed7c2b66dd17dcee2a3cb29f4.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/d757719ed7c2b66dd17dcee2a3cb29f4.png",
+        "width": 720,
+        "height": 182
+      }
+    },
     "32817": {
       "sgdbGameId": 5475105,
       "sgdbName": "Inventory Full",
@@ -2794,6 +3730,32 @@
         "width": 1920,
         "height": 620,
         "focus": "50%"
+      }
+    },
+    "34881": {
+      "sgdbGameId": 35402,
+      "sgdbName": "Shin Megami Tensei: Persona 3 FES",
+      "grid": {
+        "id": 476312,
+        "url": "https://cdn2.steamgriddb.com/grid/8d6a7e281a2df3e250329447b3dd03c3.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/8d6a7e281a2df3e250329447b3dd03c3.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 27041,
+        "url": "https://cdn2.steamgriddb.com/hero/4423df30c2370b6c952d07397078b3ae.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/4423df30c2370b6c952d07397078b3ae.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 23035,
+        "url": "https://cdn2.steamgriddb.com/logo/407c334809565d941338efc9e3a9f687.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/407c334809565d941338efc9e3a9f687.png",
+        "width": 784,
+        "height": 336
       }
     },
     "38014": {

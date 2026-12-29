@@ -1,5 +1,14 @@
 # Changelog
 
+## v26.12.29
+
+Proper art for every Shin Megami Tensei and Seiken Densetsu game on RetroAchievements
+
+### RetroAchievements
+
+- new: **Shin Megami Tensei and Seiken Densetsu** games have proper art
+  Wide art, a banner and a logo for all 35 games in the two series, played or not. Versions of the same game on different consoles each have their own.
+
 ## v26.12.28
 
 Proper art for old Steam games that never had any, and logos and wide art for RetroAchievements games
