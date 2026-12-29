@@ -4,6 +4,32 @@
     "updatedAt": "2026-12-29T11:09:06.328Z"
   },
   "games": {
+    "270": {
+      "sgdbGameId": 21130,
+      "sgdbName": "ActRaiser",
+      "grid": {
+        "id": 5351,
+        "url": "https://cdn2.steamgriddb.com/grid/b5c24ab1ddc1aecd658a6cd39eb2362d.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/b5c24ab1ddc1aecd658a6cd39eb2362d.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 66257,
+        "url": "https://cdn2.steamgriddb.com/hero/a208b894ffe062914d0192bb4f663114.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a208b894ffe062914d0192bb4f663114.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "72%"
+      },
+      "logo": {
+        "id": 6383,
+        "url": "https://cdn2.steamgriddb.com/logo/800de15c79c8d840f4e78d3af937d4d4.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/800de15c79c8d840f4e78d3af937d4d4.png",
+        "width": 1448,
+        "height": 607
+      }
+    },
     "400": {
       "sgdbGameId": 5465842,
       "sgdbName": "Secret of Mana",
@@ -158,6 +184,32 @@
         "thumb": "https://cdn2.steamgriddb.com/logo_thumb/3695c15033a98875d655072649e59b27.png",
         "width": 1207,
         "height": 643
+      }
+    },
+    "520": {
+      "sgdbGameId": 5247063,
+      "sgdbName": "Metal Gear: Ghost Babel",
+      "grid": {
+        "id": 344332,
+        "url": "https://cdn2.steamgriddb.com/grid/fe70f6f1126fd9e461b7ba3e099e5c0b.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/fe70f6f1126fd9e461b7ba3e099e5c0b.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 122250,
+        "url": "https://cdn2.steamgriddb.com/hero/2fb42a467452b41e946c29860736afb6.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/2fb42a467452b41e946c29860736afb6.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 178940,
+        "url": "https://cdn2.steamgriddb.com/logo/e67b543a4b94450848b3952f14f9287b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/e67b543a4b94450848b3952f14f9287b.png",
+        "width": 761,
+        "height": 201
       }
     },
     "559": {
@@ -734,6 +786,13 @@
         "width": 1920,
         "height": 620,
         "focus": "90%"
+      },
+      "logo": {
+        "id": 6441,
+        "url": "https://cdn2.steamgriddb.com/logo/0b07c4aabfdc28bb8236e195c401e1b2.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/0b07c4aabfdc28bb8236e195c401e1b2.png",
+        "width": 1869,
+        "height": 663
       }
     },
     "2646": {
@@ -942,6 +1001,32 @@
         "width": 3840,
         "height": 1240,
         "focus": "48%"
+      }
+    },
+    "2992": {
+      "sgdbGameId": 86,
+      "sgdbName": "Shadow of the Colossus",
+      "grid": {
+        "id": 559689,
+        "url": "https://cdn2.steamgriddb.com/grid/f712e867964b2ebe187652735fae66fa.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/f712e867964b2ebe187652735fae66fa.png",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 98078,
+        "url": "https://cdn2.steamgriddb.com/hero/52c7db6d13b39481b134729cf341a3db.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/52c7db6d13b39481b134729cf341a3db.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "72%"
+      },
+      "logo": {
+        "id": 190415,
+        "url": "https://cdn2.steamgriddb.com/logo/cfbee4a1989324171bfb342af09eb535.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/cfbee4a1989324171bfb342af09eb535.png",
+        "width": 1250,
+        "height": 428
       }
     },
     "2995": {
@@ -1176,6 +1261,32 @@
         "width": 3840,
         "height": 1240,
         "focus": "49%"
+      }
+    },
+    "3539": {
+      "sgdbGameId": 33724,
+      "sgdbName": "Half-Minute Hero",
+      "grid": {
+        "id": 277249,
+        "url": "https://cdn2.steamgriddb.com/grid/fe8b220f11309dbca7159e63781fac93.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/fe8b220f11309dbca7159e63781fac93.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 69952,
+        "url": "https://cdn2.steamgriddb.com/hero/9d371af4a1877b2f6a83a319aad7c3c1.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/9d371af4a1877b2f6a83a319aad7c3c1.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "62%"
+      },
+      "logo": {
+        "id": 32500,
+        "url": "https://cdn2.steamgriddb.com/logo/5fdb4a28dbe649f89634d06546d454c4.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/5fdb4a28dbe649f89634d06546d454c4.png",
+        "width": 1200,
+        "height": 767
       }
     },
     "3540": {
@@ -1697,6 +1808,13 @@
         "width": 1920,
         "height": 620,
         "focus": "56%"
+      },
+      "logo": {
+        "id": 188061,
+        "url": "https://cdn2.steamgriddb.com/logo/90f5eb858735912cb799a95c6795e028.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/90f5eb858735912cb799a95c6795e028.png",
+        "width": 962,
+        "height": 183
       }
     },
     "5512": {
@@ -2246,6 +2364,32 @@
         "focus": "67%"
       }
     },
+    "11252": {
+      "sgdbGameId": 37313,
+      "sgdbName": "Silent Hill",
+      "grid": {
+        "id": 124071,
+        "url": "https://cdn2.steamgriddb.com/grid/26b4c226cdeb353c5b49ca993af3456e.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/26b4c226cdeb353c5b49ca993af3456e.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 3829,
+        "url": "https://cdn2.steamgriddb.com/hero/b7d0858d41a6c29b873e4aba411e6d04.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/b7d0858d41a6c29b873e4aba411e6d04.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "85%"
+      },
+      "logo": {
+        "id": 549,
+        "url": "https://cdn2.steamgriddb.com/logo/ccb1d45fb76f7c5a0bf619f979c6cf36.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/ccb1d45fb76f7c5a0bf619f979c6cf36.png",
+        "width": 933,
+        "height": 104
+      }
+    },
     "11253": {
       "logo": {
         "id": 34902,
@@ -2300,20 +2444,20 @@
     },
     "11274": {
       "logo": {
-        "id": 98307,
-        "url": "https://cdn2.steamgriddb.com/logo/f201437eb265a3b9571188f88ec65c73.png",
-        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f201437eb265a3b9571188f88ec65c73.png",
-        "width": 1010,
-        "height": 315
+        "id": 171491,
+        "url": "https://cdn2.steamgriddb.com/logo/01f7aba67d433597b42471ca6ec9b398.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/01f7aba67d433597b42471ca6ec9b398.png",
+        "width": 1251,
+        "height": 412
       },
       "sgdbGameId": 5339329,
       "sgdbName": "Tales of Destiny II",
       "grid": {
-        "id": 386670,
-        "url": "https://cdn2.steamgriddb.com/grid/676885bfbd224a56b9248c532804e0be.png",
-        "thumb": "https://cdn2.steamgriddb.com/thumb/676885bfbd224a56b9248c532804e0be.jpg",
-        "width": 920,
-        "height": 430
+        "id": 31629,
+        "url": "https://cdn2.steamgriddb.com/grid/38d0de8f29a1326da65e1f48fa0474d5.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/38d0de8f29a1326da65e1f48fa0474d5.png",
+        "width": 460,
+        "height": 215
       },
       "hero": {
         "id": 167117,
@@ -2587,6 +2731,13 @@
         "width": 1920,
         "height": 620,
         "focus": "98%"
+      },
+      "logo": {
+        "id": 168774,
+        "url": "https://cdn2.steamgriddb.com/logo/59606776e5597e5e07fc0313abca044e.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/59606776e5597e5e07fc0313abca044e.png",
+        "width": 1466,
+        "height": 497
       }
     },
     "11325": {
@@ -3253,6 +3404,32 @@
         "thumb": "https://cdn2.steamgriddb.com/logo_thumb/5af12af744c7a634787ec678b7dbdaf0.png",
         "width": 2776,
         "height": 1698
+      }
+    },
+    "17894": {
+      "sgdbGameId": 5263194,
+      "sgdbName": "Mega Man Star Force: Pegasus",
+      "grid": {
+        "id": 97530,
+        "url": "https://cdn2.steamgriddb.com/grid/507c8b7b935d89fb00bab0609b37de42.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/507c8b7b935d89fb00bab0609b37de42.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 64007,
+        "url": "https://cdn2.steamgriddb.com/hero/8b5efeafbaed4f57b0744d5a746c70a8.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/8b5efeafbaed4f57b0744d5a746c70a8.png",
+        "width": 1920,
+        "height": 620,
+        "focus": "100%"
+      },
+      "logo": {
+        "id": 18380,
+        "url": "https://cdn2.steamgriddb.com/logo/12a7b6573d17a1b1d5c255711e816b8b.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/12a7b6573d17a1b1d5c255711e816b8b.png",
+        "width": 3614,
+        "height": 2560
       }
     },
     "18142": {

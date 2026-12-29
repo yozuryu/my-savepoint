@@ -33,6 +33,38 @@
       "hours": 7
     },
     {
+      "id": 11301,
+      "name": "Tales of Phantasia",
+      "console": "PlayStation",
+      "icon": "/Images/075413.png",
+      "note": "The very first Tales, across time",
+      "hours": 32
+    },
+    {
+      "id": 270,
+      "name": "ActRaiser",
+      "console": "SNES/Super Famicom",
+      "icon": "/Images/110040.png",
+      "note": "Slash the monsters, then build the town",
+      "hours": 5
+    },
+    {
+      "id": 2588,
+      "name": "Summon Night: Swordcraft Story",
+      "console": "Game Boy Advance",
+      "icon": "/Images/167330.png",
+      "note": "Forge a weapon, then duel with it",
+      "hours": 14
+    },
+    {
+      "id": 9818,
+      "name": "Mega Man ZX",
+      "console": "Nintendo DS",
+      "icon": "/Images/171422.png",
+      "note": "A new armour for every boss",
+      "hours": 7
+    },
+    {
       "id": 400,
       "name": "Secret of Mana",
       "console": "SNES/Super Famicom",
@@ -57,12 +89,60 @@
       "hours": 35
     },
     {
+      "id": 2992,
+      "name": "Shadow of the Colossus",
+      "console": "PlayStation 2",
+      "icon": "/Images/078138.png",
+      "note": "Sixteen giants and nobody else",
+      "hours": 7
+    },
+    {
+      "id": 3517,
+      "name": "Dissidia: Final Fantasy",
+      "console": "PlayStation Portable",
+      "icon": "/Images/049135.png",
+      "note": "Every hero, one big fight",
+      "hours": 23
+    },
+    {
       "id": 17005,
       "name": "Clock Tower: The First Fear",
       "console": "PlayStation",
       "icon": "/Images/111639.png",
       "note": "One mansion, one pair of scissors, one evening",
       "hours": 3
+    },
+    {
+      "id": 11324,
+      "name": "Tales of Destiny",
+      "console": "PlayStation",
+      "icon": "/Images/080419.png",
+      "note": "A treasure hunter and his talking sword",
+      "hours": 32
+    },
+    {
+      "id": 3539,
+      "name": "Half-Minute Hero",
+      "console": "PlayStation Portable",
+      "icon": "/Images/125562.png",
+      "note": "Save the world in 30 seconds, many times",
+      "hours": 9
+    },
+    {
+      "id": 575,
+      "name": "Mega Man Battle Network",
+      "console": "Game Boy Advance",
+      "icon": "/Images/091410.png",
+      "note": "Chip battles on a grid, inside the net",
+      "hours": 14
+    },
+    {
+      "id": 11252,
+      "name": "Silent Hill",
+      "console": "PlayStation",
+      "icon": "/Images/099257.png",
+      "note": "Fog, a radio and an empty town",
+      "hours": 7
     },
     {
       "id": 11255,
@@ -73,12 +153,44 @@
       "hours": 20
     },
     {
-      "id": 575,
-      "name": "Mega Man Battle Network",
+      "id": 520,
+      "name": "Metal Gear Solid: Ghost Babel",
+      "console": "Game Boy Color",
+      "icon": "/Images/115935.png",
+      "note": "Full stealth in a Game Boy cartridge",
+      "hours": 7
+    },
+    {
+      "id": 5228,
+      "name": "Star Ocean: Blue Sphere",
+      "console": "Game Boy Color",
+      "icon": "/Images/069501.png",
+      "note": "The Second Story crew crash-lands",
+      "hours": 28
+    },
+    {
+      "id": 2589,
+      "name": "Summon Night: Swordcraft Story 2",
       "console": "Game Boy Advance",
-      "icon": "/Images/091410.png",
-      "note": "Chip battles on a grid, inside the net",
-      "hours": 14
+      "icon": "/Images/167491.png",
+      "note": "Back to the forge with a new hero",
+      "hours": 17
+    },
+    {
+      "id": 11274,
+      "name": "Tales of Eternia",
+      "console": "PlayStation",
+      "icon": "/Images/049638.png",
+      "note": "Two worlds about to collide",
+      "hours": 33
+    },
+    {
+      "id": 17894,
+      "name": "Mega Man Star Force: Pegasus",
+      "console": "Nintendo DS",
+      "icon": "/Images/121881.png",
+      "note": "Radio waves, aliens and card battles",
+      "hours": 17
     }
   ]
 }
