@@ -1378,6 +1378,32 @@
         "height": 306
       }
     },
+    "3843": {
+      "sgdbGameId": 5434350,
+      "sgdbName": "Mickey's Wild Adventure",
+      "grid": {
+        "id": 464222,
+        "url": "https://cdn2.steamgriddb.com/grid/2d7a4b54583294d6343e8710058e82f3.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/2d7a4b54583294d6343e8710058e82f3.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 31096,
+        "url": "https://cdn2.steamgriddb.com/hero/5ea1e18a88ae60182918e2fd6f5c6672.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/5ea1e18a88ae60182918e2fd6f5c6672.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "81%"
+      },
+      "logo": {
+        "id": 65741,
+        "url": "https://cdn2.steamgriddb.com/logo/4e5cd2f8d3a5e092c45e4dadfb76b614.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/4e5cd2f8d3a5e092c45e4dadfb76b614.png",
+        "width": 496,
+        "height": 156
+      }
+    },
     "3890": {
       "sgdbGameId": 12894,
       "sgdbName": "Riviera: The Promised Land",
@@ -2863,6 +2889,32 @@
         "height": 549
       }
     },
+    "11357": {
+      "sgdbGameId": 17828,
+      "sgdbName": "Toy Story 2: Buzz Lightyear to the Rescue!",
+      "grid": {
+        "id": 6770,
+        "url": "https://cdn2.steamgriddb.com/grid/06bf16f1f0372a63d520eac6cf7c5af7.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/06bf16f1f0372a63d520eac6cf7c5af7.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 152540,
+        "url": "https://cdn2.steamgriddb.com/hero/a7164fa812c3c9c8a3e99eaf3903ff34.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/a7164fa812c3c9c8a3e99eaf3903ff34.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "60%"
+      },
+      "logo": {
+        "id": 36673,
+        "url": "https://cdn2.steamgriddb.com/logo/06a79a0a65d14504a0103acdf37f2f62.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/06a79a0a65d14504a0103acdf37f2f62.png",
+        "width": 3980,
+        "height": 1995
+      }
+    },
     "11371": {
       "sgdbGameId": 5259937,
       "sgdbName": "Revelations: Persona",
@@ -3019,6 +3071,32 @@
         "focus": "81%"
       }
     },
+    "11416": {
+      "sgdbGameId": 36991,
+      "sgdbName": "A Bug's Life",
+      "grid": {
+        "id": 289194,
+        "url": "https://cdn2.steamgriddb.com/grid/d4a58e5aa152d1750156ed28852b7a51.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/d4a58e5aa152d1750156ed28852b7a51.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 61253,
+        "url": "https://cdn2.steamgriddb.com/hero/37a846c5cca3fd0057eefecccb870855.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/37a846c5cca3fd0057eefecccb870855.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "41%"
+      },
+      "logo": {
+        "id": 105435,
+        "url": "https://cdn2.steamgriddb.com/logo/f7122fa35de2502b78b89a957202b546.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f7122fa35de2502b78b89a957202b546.png",
+        "width": 3894,
+        "height": 2969
+      }
+    },
     "11644": {
       "sgdbGameId": 35541,
       "sgdbName": "Shin Megami Tensei: Strange Journey",
@@ -3121,6 +3199,58 @@
         "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8d0b26ba4552da275254bbb2b8320347.png",
         "width": 1586,
         "height": 992
+      }
+    },
+    "14417": {
+      "sgdbGameId": 29887,
+      "sgdbName": "Disney's The Emperor's New Groove",
+      "grid": {
+        "id": 850875,
+        "url": "https://cdn2.steamgriddb.com/grid/665130f70a0dac44e6addf3564951920.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/665130f70a0dac44e6addf3564951920.jpg",
+        "width": 460,
+        "height": 215
+      },
+      "hero": {
+        "id": 98311,
+        "url": "https://cdn2.steamgriddb.com/hero/d617e0f9ec059b6b0a21bc69167a963e.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/d617e0f9ec059b6b0a21bc69167a963e.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "86%"
+      },
+      "logo": {
+        "id": 132362,
+        "url": "https://cdn2.steamgriddb.com/logo/295d8c94dccb454b10fd6a0275266dc7.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/295d8c94dccb454b10fd6a0275266dc7.png",
+        "width": 2400,
+        "height": 1004
+      }
+    },
+    "14457": {
+      "sgdbGameId": 5329556,
+      "sgdbName": "Monsters, Inc. Scream Team",
+      "grid": {
+        "id": 204144,
+        "url": "https://cdn2.steamgriddb.com/grid/adec40cee804614aef43cd805350ec50.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/adec40cee804614aef43cd805350ec50.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 10760,
+        "url": "https://cdn2.steamgriddb.com/hero/8e03849e6e9b743611d4f3d35aca26cc.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/8e03849e6e9b743611d4f3d35aca26cc.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "55%"
+      },
+      "logo": {
+        "id": 176562,
+        "url": "https://cdn2.steamgriddb.com/logo/bc6dcbed63a4fd9a9c638fd571ae30d3.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/bc6dcbed63a4fd9a9c638fd571ae30d3.png",
+        "width": 2400,
+        "height": 775
       }
     },
     "14635": {
@@ -3378,6 +3508,32 @@
         "thumb": "https://cdn2.steamgriddb.com/logo_thumb/61e670052abeb520b2e8ddd7b57c845e.png",
         "width": 295,
         "height": 173
+      }
+    },
+    "17074": {
+      "sgdbGameId": 35437,
+      "sgdbName": "Disney's Peter Pan in Return to Neverland",
+      "grid": {
+        "id": 379551,
+        "url": "https://cdn2.steamgriddb.com/grid/75d5ccc3a9b69fb163bb2e4a0771d552.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/75d5ccc3a9b69fb163bb2e4a0771d552.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 70849,
+        "url": "https://cdn2.steamgriddb.com/hero/adb5af2aa231ffe487bf10b666a71f2d.png",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/adb5af2aa231ffe487bf10b666a71f2d.jpg",
+        "width": 1920,
+        "height": 620,
+        "focus": "50%"
+      },
+      "logo": {
+        "id": 75065,
+        "url": "https://cdn2.steamgriddb.com/logo/8f324d539761a3b21c773e02ea006d45.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/8f324d539761a3b21c773e02ea006d45.png",
+        "width": 460,
+        "height": 170
       }
     },
     "17492": {

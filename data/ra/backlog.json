@@ -25,11 +25,11 @@
       "hours": 35
     },
     {
-      "id": 11283,
-      "name": "Ape Escape",
+      "id": 11357,
+      "name": "Toy Story 2: Buzz Lightyear to the Rescue!",
       "console": "PlayStation",
-      "icon": "/Images/061127.png",
-      "note": "Catch every last monkey, one gadget at a time",
+      "icon": "/Images/060240.png",
+      "note": "Buzz sets off to save Woody",
       "hours": 7
     },
     {
@@ -41,12 +41,12 @@
       "hours": 32
     },
     {
-      "id": 270,
-      "name": "ActRaiser",
-      "console": "SNES/Super Famicom",
-      "icon": "/Images/110040.png",
-      "note": "Slash the monsters, then build the town",
-      "hours": 5
+      "id": 14635,
+      "name": "Disney's Hercules Action Game",
+      "console": "PlayStation",
+      "icon": "/Images/159208.png",
+      "note": "From zero to hero",
+      "hours": 3
     },
     {
       "id": 2588,
@@ -73,12 +73,12 @@
       "hours": 22
     },
     {
-      "id": 16624,
-      "name": "Time Hollow",
-      "console": "Nintendo DS",
-      "icon": "/Images/099369.png",
-      "note": "A pen that opens holes into yesterday",
-      "hours": 7
+      "id": 11416,
+      "name": "A Bug's Life",
+      "console": "PlayStation",
+      "icon": "/Images/161455.png",
+      "note": "One ant against the grasshoppers",
+      "hours": 6
     },
     {
       "id": 7285,
@@ -89,12 +89,12 @@
       "hours": 35
     },
     {
-      "id": 2992,
-      "name": "Shadow of the Colossus",
-      "console": "PlayStation 2",
-      "icon": "/Images/078138.png",
-      "note": "Sixteen giants and nobody else",
-      "hours": 7
+      "id": 16225,
+      "name": "Tarzan",
+      "console": "PlayStation",
+      "icon": "/Images/106450.png",
+      "note": "Swinging and tree surfing",
+      "hours": 5
     },
     {
       "id": 3517,
@@ -105,12 +105,12 @@
       "hours": 23
     },
     {
-      "id": 17005,
-      "name": "Clock Tower: The First Fear",
+      "id": 11283,
+      "name": "Ape Escape",
       "console": "PlayStation",
-      "icon": "/Images/111639.png",
-      "note": "One mansion, one pair of scissors, one evening",
-      "hours": 3
+      "icon": "/Images/061127.png",
+      "note": "Catch every last monkey, one gadget at a time",
+      "hours": 7
     },
     {
       "id": 11324,
@@ -121,12 +121,12 @@
       "hours": 32
     },
     {
-      "id": 3539,
-      "name": "Half-Minute Hero",
-      "console": "PlayStation Portable",
-      "icon": "/Images/125562.png",
-      "note": "Save the world in 30 seconds, many times",
-      "hours": 9
+      "id": 14457,
+      "name": "Monsters, Inc. Scream Team",
+      "console": "PlayStation",
+      "icon": "/Images/063933.png",
+      "note": "Scare school for Sulley and Mike",
+      "hours": 3
     },
     {
       "id": 575,
@@ -137,12 +137,12 @@
       "hours": 14
     },
     {
-      "id": 11252,
-      "name": "Silent Hill",
+      "id": 17005,
+      "name": "Clock Tower: The First Fear",
       "console": "PlayStation",
-      "icon": "/Images/099257.png",
-      "note": "Fog, a radio and an empty town",
-      "hours": 7
+      "icon": "/Images/111639.png",
+      "note": "One mansion, one pair of scissors, one evening",
+      "hours": 3
     },
     {
       "id": 11255,
@@ -153,11 +153,11 @@
       "hours": 20
     },
     {
-      "id": 520,
-      "name": "Metal Gear Solid: Ghost Babel",
-      "console": "Game Boy Color",
-      "icon": "/Images/115935.png",
-      "note": "Full stealth in a Game Boy cartridge",
+      "id": 14417,
+      "name": "The Emperor's New Groove",
+      "console": "PlayStation",
+      "icon": "/Images/113700.png",
+      "note": "An emperor stuck as a llama",
       "hours": 7
     },
     {
@@ -169,6 +169,14 @@
       "hours": 28
     },
     {
+      "id": 17074,
+      "name": "Peter Pan: Return to Never Land",
+      "console": "PlayStation",
+      "icon": "/Images/074321.png",
+      "note": "Back to Never Land, by air",
+      "hours": 3
+    },
+    {
       "id": 2589,
       "name": "Summon Night: Swordcraft Story 2",
       "console": "Game Boy Advance",
@@ -177,12 +185,28 @@
       "hours": 17
     },
     {
+      "id": 16624,
+      "name": "Time Hollow",
+      "console": "Nintendo DS",
+      "icon": "/Images/099369.png",
+      "note": "A pen that opens holes into yesterday",
+      "hours": 7
+    },
+    {
       "id": 11274,
       "name": "Tales of Eternia",
       "console": "PlayStation",
       "icon": "/Images/049638.png",
       "note": "Two worlds about to collide",
       "hours": 33
+    },
+    {
+      "id": 3843,
+      "name": "Mickey's Wild Adventure",
+      "console": "PlayStation",
+      "icon": "/Images/069638.png",
+      "note": "Mickey's old cartoons",
+      "hours": 2
     },
     {
       "id": 17894,
