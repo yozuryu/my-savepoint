@@ -60,6 +60,7 @@ const server = http.createServer((req, res) => {
 const READY = "!!window.__mc && !document.body.classList.contains('boot')";
 
 (async () => {
+    if (!fs.existsSync(path.join(MC, 'next.json'))) { console.log('memory card pictures: no years yet'); return; }
     const data = JSON.parse(fs.readFileSync(path.join(MC, 'next.json'), 'utf8')), site = data.site, years = data.Y.map(y => y.year), latest = years[years.length - 1], pick = years.filter(y => !only.length || only.includes(y));
     const code = ['mc', 'covers', 'story', 'share'].flatMap(f => [`${f}.js`, `${f}.css`]).map(f => fs.readFileSync(path.join(MC, 'next', f), 'utf8')).join('\n');
     // A year's pictures change with its own data, its games' art, the owner, the number of its card and the page's files
