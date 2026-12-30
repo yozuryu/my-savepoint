@@ -43,7 +43,7 @@ A new Memory Card in the preview: a real card in a slot, a recap made for sharin
 - improved: **Recap** and share cards use the same art as the rest of the site, in the preview
   Five games had a picture of their own there.
 - new: **Memory Card** has its own logo and four start-ups, in the preview
-  Savepoint's crystal turns into a memory card with the save arrow going in. A hero runs to the save point, blocks fall into place, a small world is saved at nightfall, or swords, potions and keys jump into the card. One at random, never the same twice in a row.
+  Savepoint's crystal turns into a memory card with the save arrow going in. A hero runs to the save point, blocks fall into place, a small world is saved at nightfall, or swords, potions and keys jump into the card. One at random, never the same twice in a row, and larger on a large screen.
 - new: **Start-up sounds** in the style of an old handheld, in the preview
   Off until you tap Sound in the corner, which plays the start-up again with sound. Your choice is kept on that device.
 - improved: **Recap** starts right at the top of the screen and the phone's status bar takes its colour, in the preview
