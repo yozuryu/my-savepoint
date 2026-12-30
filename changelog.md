@@ -4,6 +4,11 @@
 
 A new Memory Card in the preview: a real card in a slot, a recap made for sharing and a bigger strip on the hub
 
+### RetroAchievements
+
+- improved: **Pokémon SoulSilver** has new, sharper key art
+  Twice the size of the old one, on the profile, the game sheet and the Memory Card.
+
 ### Hub
 
 - improved: **Memory Card** strip shows the card in its slot, in the preview
@@ -27,6 +32,9 @@ A new Memory Card in the preview: a real card in a slot, a recap made for sharin
   The play button sits in the middle of the picture. A tap pauses it.
 - fix: **Share cards** always have their art, in the preview
   A new site's first pictures came out empty, and long names were cut on the wide ones.
+- improved: **Recap** and share cards use the same art as the rest of the site, in the preview
+  Five games had a picture of their own there.
+- fix: **Recap** pictures that take turns are all the same size, in the preview
 - fix: **Recap** stays under a minute for a year with many finished games, in the preview
 - fix: **Memory Card** months stand above their own days, and the colour key shows its colours again
 

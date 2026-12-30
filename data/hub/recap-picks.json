@@ -1,12 +1,9 @@
 {
  "about": "Memory Card: key art chosen by hand for big pictures, and how to cut it. hero: address (else the pick in ra/art.json or steam/art.json, else the platform's own). middle: where its subject is, 0-1 across (else found by scripts/recap-art.js). box: the part to use, [left, top, right, bottom] 0-1, with look: [subject across the box 0-1, crop from the top in %]. skip: its key art is never shown large",
  "games": {
-  "ra:13444": {"name": "Pepsiman: The Running Hero", "hero": "https://cdn2.steamgriddb.com/hero/85987161ae3652fd3eb6137b5f1dcaec.png", "middle": 0.66},
+  "ra:723": {"name": "Pokémon Yellow Version: Special Pikachu Edition", "box": [0.2, 0, 0.8, 1], "look": [0.35, 48]},
   "ra:16244": {"name": "Final Fantasy Crystal Chronicles: Ring of Fates", "skip": true},
-  "ra:16452": {"name": "7th Dragon 2020", "hero": "https://cdn2.steamgriddb.com/hero/81d634ee041e7f7c813b9e008e8db41b.png", "box": [0.7, 0, 1, 1], "look": [0.55, 8]},
-  "ra:22693": {"name": "Pokémon SoulSilver Version", "hero": "https://cdn2.steamgriddb.com/hero/f3a9efe8fb7c646801db38b6e7837832.png", "middle": 0.66},
   "ra:2873": {"name": "Donald Duck: Goin' Quackers", "box": [0.27, 0, 0.75, 1], "look": [0.5, 0]},
-  "ra:767": {"name": "Golden Sun", "hero": "https://cdn2.steamgriddb.com/hero/b6871e6a0bad9366942c192e95284bf2.png", "box": [0.2, 0, 0.8, 1], "look": [0.5, 20]},
   "steam:107100": {"name": "Bastion", "hero": "https://cdn2.steamgriddb.com/hero/fadba6db839c36f9c6876396e55083df.png", "middle": 0.64},
   "steam:1282150": {"name": "SpongeBob SquarePants: The Cosmic Shake", "hero": "https://cdn2.steamgriddb.com/hero/34fccf2e098a63fe1a95c705ec03a220.png"},
   "steam:1369630": {"name": "ENDER LILIES: Quietus of the Knights", "hero": "https://cdn2.steamgriddb.com/hero/069039bb4deb5706b9ac1d2e8d8a3fad.png"},
@@ -19,7 +16,6 @@
   "steam:340170": {"name": "FINAL FANTASY TYPE-0 HD", "box": [0.55, 0, 0.97, 1], "look": [0.45, 0]},
   "steam:351970": {"name": "Tales of Zestiria", "hero": "https://cdn2.steamgriddb.com/hero/7e406a2eafa2f5b558b134f67880b22b.png"},
   "steam:361420": {"name": "ASTRONEER", "hero": "https://cdn2.steamgriddb.com/hero/4d92c1c3a7e7084f9a9a6e35e11d08d3.png"},
-  "steam:372360": {"name": "Tales of Symphonia", "hero": "https://cdn2.steamgriddb.com/hero/d309cd6396e744600c943fada20f686a.jpg"},
   "steam:373420": {"name": "Divinity: Original Sin Enhanced Edition", "hero": "https://cdn2.steamgriddb.com/hero/66b708d452969d6b22e8b5eaeb029b0d.jpg"},
   "steam:416600": {"name": "Full Metal Furies", "middle": 0.4},
   "steam:441830": {"name": "I am Setsuna", "box": [0.5, 0, 0.84, 1], "look": [0.5, 30]},
