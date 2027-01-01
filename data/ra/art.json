@@ -1,7 +1,7 @@
 {
   "metadata": {
     "about": "Wide art for RA games from SteamGridDB, picked in the admin (RA Art). URLs only: thumb for rows and tiles, url behind sheet headers. `marked`: games worth picking art for, with why (admin filter); the site ignores it",
-    "updatedAt": "2026-12-29T11:09:06.328Z"
+    "updatedAt": "2027-01-01T15:12:55.949Z"
   },
   "games": {
     "270": {
@@ -1001,6 +1001,32 @@
         "width": 3840,
         "height": 1240,
         "focus": "48%"
+      }
+    },
+    "2923": {
+      "sgdbGameId": 35606,
+      "sgdbName": "Black Rock Shooter: The Game",
+      "grid": {
+        "id": 446917,
+        "url": "https://cdn2.steamgriddb.com/grid/ec4abed34445fb0b6b3b0bde0bab5200.png",
+        "thumb": "https://cdn2.steamgriddb.com/thumb/ec4abed34445fb0b6b3b0bde0bab5200.jpg",
+        "width": 920,
+        "height": 430
+      },
+      "hero": {
+        "id": 12551,
+        "url": "https://cdn2.steamgriddb.com/hero/8050f8f134054efddf34a0e90b21fcb4.jpg",
+        "thumb": "https://cdn2.steamgriddb.com/hero_thumb/8050f8f134054efddf34a0e90b21fcb4.jpg",
+        "width": 3840,
+        "height": 1240,
+        "focus": "61%"
+      },
+      "logo": {
+        "id": 14816,
+        "url": "https://cdn2.steamgriddb.com/logo/f663b8c9b8331a8c625007b4337601ec.png",
+        "thumb": "https://cdn2.steamgriddb.com/logo_thumb/f663b8c9b8331a8c625007b4337601ec.png",
+        "width": 924,
+        "height": 483
       }
     },
     "2992": {
