@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "generatedAt": "2027-01-01T15:17:10Z",
+        "year": 2027
+    },
+    "games": {
+        "4150720": {
+            "name": "Drunken Goddess Reflux",
+            "icon": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg"
+        }
+    },
+    "sessions": [
+        {
+            "start": "2027-01-01T08:02:12Z",
+            "end": "2027-01-01T09:20:25Z",
+            "gameId": 4150720,
+            "minutes": 78
+        },
+        {
+            "start": "2027-01-01T14:16:51Z",
+            "end": "2027-01-01T15:05:51Z",
+            "gameId": 4150720,
+            "minutes": 49
+        }
+    ]
+}

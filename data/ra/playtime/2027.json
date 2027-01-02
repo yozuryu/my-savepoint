@@ -1,0 +1,32 @@
+{
+    "metadata": {
+        "generatedAt": "2027-01-01T16:17:00Z",
+        "year": 2027
+    },
+    "games": {
+        "2646": {
+            "name": "Shin Megami Tensei: Digital Devil Saga",
+            "icon": "/Images/093350.png",
+            "console": "PlayStation 2"
+        },
+        "2923": {
+            "name": "Black Rock Shooter: The Game",
+            "icon": "/Images/047115.png",
+            "console": "PlayStation Portable"
+        }
+    },
+    "sessions": [
+        {
+            "start": "2027-01-01T10:53:24Z",
+            "end": "2027-01-01T11:13:24Z",
+            "gameId": 2923,
+            "minutes": 20
+        },
+        {
+            "start": "2027-01-01T15:30:26Z",
+            "end": "2027-01-01T15:55:26Z",
+            "gameId": 2646,
+            "minutes": 25
+        }
+    ]
+}
