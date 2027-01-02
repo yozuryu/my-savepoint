@@ -4,8 +4,8 @@
     "consoleId": 18,
     "consoleName": "Nintendo DS",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 157,
-    "numDistinctPlayersHardcore": 157,
+    "numDistinctPlayersCasual": 156,
+    "numDistinctPlayersHardcore": 156,
     "numAchievements": 128,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -26,8 +26,8 @@
             "trueRatio": 4,
             "type": "missable",
             "badgeName": "312746",
-            "numAwarded": 119,
-            "numAwardedHardcore": 98,
+            "numAwarded": 118,
+            "numAwardedHardcore": 97,
             "displayOrder": 1001
         },
         "282542": {
@@ -74,8 +74,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "312750",
-            "numAwarded": 123,
-            "numAwardedHardcore": 103,
+            "numAwarded": 122,
+            "numAwardedHardcore": 102,
             "displayOrder": 1005
         },
         "282546": {

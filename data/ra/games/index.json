@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2027-01-02T02:16:06.632Z"
+        "extractionTimestamp": "2027-01-02T03:16:01.189Z"
     },
     "games": {
         "449": {
@@ -1635,8 +1635,8 @@
             "consoleId": 18,
             "consoleName": "Nintendo DS",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 157,
-            "numDistinctPlayersHardcore": 157,
+            "numDistinctPlayersCasual": 156,
+            "numDistinctPlayersHardcore": 156,
             "numAchievements": 128,
             "numAwardedToUser": 0,
             "numAwardedToUserHardcore": 0,
