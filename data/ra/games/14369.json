@@ -278,7 +278,7 @@
             "trueRatio": 7,
             "type": "progression",
             "badgeName": "464797",
-            "numAwarded": 816,
+            "numAwarded": 817,
             "numAwardedHardcore": 450,
             "displayOrder": 4
         },
@@ -2150,7 +2150,7 @@
             "trueRatio": 12,
             "type": "missable",
             "badgeName": "469454",
-            "numAwarded": 225,
+            "numAwarded": 226,
             "numAwardedHardcore": 192,
             "displayOrder": 101
         },
@@ -2162,7 +2162,7 @@
             "trueRatio": 13,
             "type": "missable",
             "badgeName": "469455",
-            "numAwarded": 196,
+            "numAwarded": 197,
             "numAwardedHardcore": 171,
             "displayOrder": 103
         }

@@ -673,11 +673,11 @@
             "title": "Rushing Crosell",
             "description": "Defeat Crosell within 1 Minute and obtain a Trophy",
             "points": 5,
-            "trueRatio": 29,
+            "trueRatio": 28,
             "type": "missable",
             "badgeName": "511437",
-            "numAwarded": 124,
-            "numAwardedHardcore": 61,
+            "numAwarded": 125,
+            "numAwardedHardcore": 62,
             "displayOrder": 54
         },
         "451867": {
