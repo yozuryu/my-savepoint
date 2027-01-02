@@ -664,8 +664,8 @@
             "trueRatio": 30,
             "type": "missable",
             "badgeName": "511436",
-            "numAwarded": 109,
-            "numAwardedHardcore": 58,
+            "numAwarded": 110,
+            "numAwardedHardcore": 59,
             "displayOrder": 53
         },
         "451866": {
@@ -688,8 +688,8 @@
             "trueRatio": 49,
             "type": "progression",
             "badgeName": "511438",
-            "numAwarded": 154,
-            "numAwardedHardcore": 73,
+            "numAwarded": 155,
+            "numAwardedHardcore": 74,
             "displayOrder": 55
         },
         "451868": {
