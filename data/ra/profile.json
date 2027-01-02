@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2027-01-02T05:45:59.011Z"
+        "extractionTimestamp": "2027-01-02T06:15:59.410Z"
     },
     "username": "Yozuryu",
     "coreProfile": {
@@ -8,7 +8,7 @@
         "ulid": "01H8627JHT1CFHY27EYKD6K59D",
         "userPic": "/UserPic/Yozuryu.png",
         "memberSince": "2023-08-19 04:53:06",
-        "richPresenceMsg": "Serph Level: 11 | Heat Level: 10 | Argilla Level: 11 | Exploring Maribel Base",
+        "richPresenceMsg": "Serph Level: 11 | Heat Level: 11 | Argilla Level: 11 | Exploring Maribel Base",
         "lastGameId": 2646,
         "contribCount": 0,
         "contribYield": 0,
@@ -33,8 +33,8 @@
             "data": null,
             "data2": null
         },
-        "richPresenceMsg": "Serph Level: 11 | Heat Level: 10 | Argilla Level: 11 | Exploring Maribel Base",
-        "richPresenceMsgDate": "2027-01-02 05:44:02",
+        "richPresenceMsg": "Serph Level: 11 | Heat Level: 11 | Argilla Level: 11 | Exploring Maribel Base",
+        "richPresenceMsgDate": "2027-01-02 05:58:01",
         "lastGameId": 2646,
         "contribCount": 0,
         "contribYield": 0,
@@ -46,12 +46,12 @@
         "id": 533508,
         "userWallActive": true,
         "motto": "JRPG Maniac. Pixel Graphic Lover. Gaming for fun!",
-        "rank": 38966,
+        "rank": 38969,
         "recentlyPlayedCount": 0,
         "recentlyPlayed": [],
         "ulid": "01H8627JHT1CFHY27EYKD6K59D",
         "userPic": "/UserPic/Yozuryu.png",
-        "totalRanked": 178705,
+        "totalRanked": 178706,
         "awarded": {},
         "recentAchievements": {},
         "status": "Offline"
@@ -295,7 +295,7 @@
             "imageTitle": "/Images/132213.png",
             "imageIngame": "/Images/132214.png",
             "imageBoxArt": "/Images/036338.png",
-            "lastPlayed": "2027-01-02 05:46:01",
+            "lastPlayed": "2027-01-02 05:58:01",
             "achievementsTotal": 86,
             "numPossibleAchievements": 86,
             "possibleScore": 1000,
@@ -587,7 +587,7 @@
                 "mostRecentAwardedDate": "2026-12-30T12:56:30+00:00",
                 "highestAwardKind": null,
                 "highestAwardDate": null,
-                "playtime": 221
+                "playtime": 233
             },
             {
                 "gameId": 22693,
@@ -1866,7 +1866,7 @@
         "imageTitle": "/Images/132213.png",
         "imageIngame": "/Images/132214.png",
         "imageBoxArt": "/Images/036338.png",
-        "lastPlayed": "2027-01-02 05:46:01",
+        "lastPlayed": "2027-01-02 05:58:01",
         "achievementsTotal": 86,
         "numPossibleAchievements": 86,
         "possibleScore": 1000,
