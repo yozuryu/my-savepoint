@@ -1,5 +1,5 @@
 {
-    "total": 991,
+    "total": 993,
     "results": [
         {
             "id": 27,
@@ -8129,6 +8129,15 @@
             "achievementsPublished": 0
         },
         {
+            "id": 28644,
+            "title": "Final Fantasy Crystal Chronicles [Subset - Multiplayer]",
+            "consoleId": 16,
+            "consoleName": "GameCube",
+            "imageIcon": "/Images/089922.png",
+            "pointsTotal": 170,
+            "achievementsPublished": 28
+        },
+        {
             "id": 28798,
             "title": "Tales of Symphonia [Subset - Gung Ho Run]",
             "consoleId": 16,
@@ -8154,6 +8163,15 @@
             "imageIcon": "/Images/000001.png",
             "pointsTotal": 0,
             "achievementsPublished": 0
+        },
+        {
+            "id": 28855,
+            "title": "Final Fantasy Crystal Chronicles [Subset - Rare Drops & Crafts]",
+            "consoleId": 16,
+            "consoleName": "GameCube",
+            "imageIcon": "/Images/091496.png",
+            "pointsTotal": 300,
+            "achievementsPublished": 35
         },
         {
             "id": 29047,
