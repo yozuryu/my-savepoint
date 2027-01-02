@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2027-01-02T07:46:01.863Z"
+        "extractionTimestamp": "2027-01-02T13:57:00.257Z"
     },
     "username": "Yozuryu",
     "coreProfile": {
@@ -8,13 +8,13 @@
         "ulid": "01H8627JHT1CFHY27EYKD6K59D",
         "userPic": "/UserPic/Yozuryu.png",
         "memberSince": "2023-08-19 04:53:06",
-        "richPresenceMsg": "Serph Level: 11 | Heat Level: 11 | Argilla Level: 11 | Exploring Maribel Base",
+        "richPresenceMsg": "Serph Level: 13 | Heat Level: 12 | Argilla Level: 13 | Exploring Muladhara",
         "lastGameId": 2646,
         "contribCount": 0,
         "contribYield": 0,
-        "totalPoints": 3604,
+        "totalPoints": 3619,
         "totalSoftcorePoints": 0,
-        "totalTruePoints": 8991,
+        "totalTruePoints": 9011,
         "permissions": 1,
         "untracked": false,
         "id": 533508,
@@ -33,31 +33,31 @@
             "data": null,
             "data2": null
         },
-        "richPresenceMsg": "Serph Level: 11 | Heat Level: 11 | Argilla Level: 11 | Exploring Maribel Base",
-        "richPresenceMsgDate": "2027-01-02 05:58:01",
+        "richPresenceMsg": "Serph Level: 13 | Heat Level: 12 | Argilla Level: 13 | Exploring Muladhara",
+        "richPresenceMsgDate": "2027-01-02 13:37:56",
         "lastGameId": 2646,
         "contribCount": 0,
         "contribYield": 0,
-        "totalPoints": 3604,
+        "totalPoints": 3619,
         "totalSoftcorePoints": 0,
-        "totalTruePoints": 8991,
+        "totalTruePoints": 9011,
         "permissions": 1,
         "untracked": false,
         "id": 533508,
         "userWallActive": true,
         "motto": "JRPG Maniac. Pixel Graphic Lover. Gaming for fun!",
-        "rank": 38970,
+        "rank": 38834,
         "recentlyPlayedCount": 0,
         "recentlyPlayed": [],
         "ulid": "01H8627JHT1CFHY27EYKD6K59D",
         "userPic": "/UserPic/Yozuryu.png",
-        "totalRanked": 178716,
+        "totalRanked": 178738,
         "awarded": {},
         "recentAchievements": {},
         "status": "Offline"
     },
     "points": {
-        "points": 3604,
+        "points": 3619,
         "softcorePoints": 0
     },
     "pageAwards": {
@@ -295,14 +295,14 @@
             "imageTitle": "/Images/132213.png",
             "imageIngame": "/Images/132214.png",
             "imageBoxArt": "/Images/036338.png",
-            "lastPlayed": "2027-01-02 05:58:01",
+            "lastPlayed": "2027-01-02 13:37:56",
             "achievementsTotal": 86,
             "numPossibleAchievements": 86,
             "possibleScore": 1000,
-            "numAchieved": 3,
-            "scoreAchieved": 11,
-            "numAchievedHardcore": 3,
-            "scoreAchievedHardcore": 11
+            "numAchieved": 5,
+            "scoreAchieved": 26,
+            "numAchievedHardcore": 5,
+            "scoreAchievedHardcore": 26
         },
         {
             "gameId": 2923,
@@ -562,6 +562,20 @@
         "total": 91,
         "results": [
             {
+                "gameId": 2646,
+                "title": "Shin Megami Tensei: Digital Devil Saga",
+                "imageIcon": "/Images/093350.png",
+                "consoleId": 21,
+                "consoleName": "PlayStation 2",
+                "maxPossible": 86,
+                "numAwarded": 5,
+                "numAwardedHardcore": 5,
+                "mostRecentAwardedDate": "2027-01-02T13:34:19+00:00",
+                "highestAwardKind": null,
+                "highestAwardDate": null,
+                "playtime": 311
+            },
+            {
                 "gameId": 2923,
                 "title": "Black Rock Shooter: The Game",
                 "imageIcon": "/Images/047115.png",
@@ -574,20 +588,6 @@
                 "highestAwardKind": null,
                 "highestAwardDate": null,
                 "playtime": 28
-            },
-            {
-                "gameId": 2646,
-                "title": "Shin Megami Tensei: Digital Devil Saga",
-                "imageIcon": "/Images/093350.png",
-                "consoleId": 21,
-                "consoleName": "PlayStation 2",
-                "maxPossible": 86,
-                "numAwarded": 3,
-                "numAwardedHardcore": 3,
-                "mostRecentAwardedDate": "2026-12-30T12:56:30+00:00",
-                "highestAwardKind": null,
-                "highestAwardDate": null,
-                "playtime": 233
             },
             {
                 "gameId": 22693,
@@ -1838,24 +1838,24 @@
         ]
     },
     "mostRecentAchievement": {
-        "date": "2027-01-01 11:08:38",
+        "date": "2027-01-02 13:34:19",
         "hardcoreMode": true,
-        "achievementId": 176490,
-        "title": "First Challenge",
-        "description": "Finish First Challenge by winning 4 battles.  (Warning: you MUST make an attempt to save before any achievements will work.)",
-        "badgeName": "196783",
-        "points": 1,
-        "trueRatio": 1,
+        "achievementId": 309749,
+        "title": "Dying for a Snack",
+        "description": "Defeat Camazotz at the end of the Maribel's Base",
+        "badgeName": "373666",
+        "points": 5,
+        "trueRatio": 6,
         "type": "progression",
-        "author": "MGNS8M",
-        "authorUlid": "01AH7XP6Y1NWX59GZZXYG10MCM",
-        "gameTitle": "Black Rock Shooter: The Game",
-        "gameIcon": "/Images/047115.png",
-        "gameId": 2923,
-        "consoleName": "PlayStation Portable",
-        "cumulScore": 421,
-        "badgeUrl": "/Badge/196783.png",
-        "gameUrl": "/game/2923"
+        "author": "Pie345",
+        "authorUlid": "01B2MSAFT4FZZ4PNAXYE1MYXN2",
+        "gameTitle": "Shin Megami Tensei: Digital Devil Saga",
+        "gameIcon": "/Images/093350.png",
+        "gameId": 2646,
+        "consoleName": "PlayStation 2",
+        "cumulScore": 426,
+        "badgeUrl": "/Badge/373666.png",
+        "gameUrl": "/game/2646"
     },
     "mostRecentGame": {
         "gameId": 2646,
@@ -1866,15 +1866,15 @@
         "imageTitle": "/Images/132213.png",
         "imageIngame": "/Images/132214.png",
         "imageBoxArt": "/Images/036338.png",
-        "lastPlayed": "2027-01-02 05:58:01",
+        "lastPlayed": "2027-01-02 13:37:56",
         "achievementsTotal": 86,
         "numPossibleAchievements": 86,
         "possibleScore": 1000,
-        "numAchieved": 3,
-        "scoreAchieved": 11,
-        "numAchievedHardcore": 3,
-        "scoreAchievedHardcore": 11
+        "numAchieved": 5,
+        "scoreAchieved": 26,
+        "numAchievedHardcore": 5,
+        "scoreAchievedHardcore": 26
     },
-    "points7Days": 12,
-    "points30Days": 20
+    "points7Days": 27,
+    "points30Days": 35
 }

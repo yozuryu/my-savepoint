@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2027-01-02T07:46:01.863Z"
+        "extractionTimestamp": "2027-01-02T13:57:00.257Z"
     },
     "games": {
         "449": {
@@ -871,9 +871,9 @@
             "numDistinctPlayersCasual": 3879,
             "numDistinctPlayersHardcore": 3879,
             "numAchievements": 86,
-            "numAwardedToUser": 3,
-            "numAwardedToUserHardcore": 3,
-            "userTotalPlaytime": 13952,
+            "numAwardedToUser": 5,
+            "numAwardedToUserHardcore": 5,
+            "userTotalPlaytime": 18647,
             "imageIcon": "/Images/093350.png",
             "imageTitle": "/Images/132213.png",
             "imageIngame": "/Images/132214.png",
@@ -883,16 +883,16 @@
             "released": "2004-07-15",
             "summary": {
                 "count": 86,
-                "earned": 3,
+                "earned": 5,
                 "points": 1000,
-                "pointsEarned": 11,
+                "pointsEarned": 26,
                 "prog": 16,
-                "progEarned": 1,
+                "progEarned": 2,
                 "lastUnlock": {
-                    "id": 309748,
-                    "title": "Eat or be Eaten",
-                    "badgeName": "373664",
-                    "date": "2026-12-30 12:56:30"
+                    "id": 309749,
+                    "title": "Dying for a Snack",
+                    "badgeName": "373666",
+                    "date": "2027-01-02 13:34:19"
                 }
             }
         },
@@ -3441,8 +3441,8 @@
             "consoleId": 6,
             "consoleName": "Game Boy Color",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 1404,
-            "numDistinctPlayersHardcore": 1404,
+            "numDistinctPlayersCasual": 1406,
+            "numDistinctPlayersHardcore": 1406,
             "numAchievements": 31,
             "numAwardedToUser": 2,
             "numAwardedToUserHardcore": 2,

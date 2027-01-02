@@ -113,7 +113,7 @@
             "iconUrl": "862ce98ff2eb6befc3086915ec2da78d58bd4429.jpg",
             "iconGrayUrl": "ede0d6e60d1de6af709a3795831c7bc48ee3b34e.jpg",
             "hidden": false,
-            "globalPct": 14.1
+            "globalPct": 14
         },
         {
             "apiName": "ACHIEVEMENT_11",
@@ -124,7 +124,7 @@
             "iconUrl": "33af28e73c761867f31dbdb585e953b95b2137e8.jpg",
             "iconGrayUrl": "bbf362db485e5c558ab4744bf3bf066f821e1b13.jpg",
             "hidden": false,
-            "globalPct": 56.1
+            "globalPct": 56
         },
         {
             "apiName": "ACHIEVEMENT_12",
@@ -348,7 +348,7 @@
         }
     ],
     "playtimeForever": 350,
-    "lastPlayedTs": "2026-12-28T16:41:43.000Z",
+    "lastPlayedTs": "2027-01-02T12:09:19.000Z",
     "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2873080/7bd39257891274c4cc309268f665f5bfdb107fe6.jpg",
     "lastUnlockedAt": "2026-12-28T16:41:38.000Z",
     "lastUnlockName": "Farewell",

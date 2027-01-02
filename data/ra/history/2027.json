@@ -1,5 +1,7 @@
 {
-"metadata": {"generatedAt":"2027-01-01T11:16:54.338Z","year":2027,"count":1},
+"metadata": {"generatedAt":"2027-01-02T13:57:57.661Z","year":2027,"count":3},
 "unlocks": [
-{"t":"2027-01-01T11:08:38Z","g":2923,"a":176490,"n":"First Challenge","p":1,"r":82.8,"hc":true}
+{"t":"2027-01-01T11:08:38Z","g":2923,"a":176490,"n":"First Challenge","p":1,"r":82.8,"hc":true},
+{"t":"2027-01-02T13:34:19Z","g":2646,"a":309749,"n":"Dying for a Snack","p":5,"r":53.6,"hc":true},
+{"t":"2027-01-02T13:34:19Z","g":2646,"a":309812,"n":"Protection Patience","p":10,"r":34.5,"hc":true}
 ]}

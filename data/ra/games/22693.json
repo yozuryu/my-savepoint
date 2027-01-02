@@ -92,8 +92,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331426",
-            "numAwarded": 192,
-            "numAwardedHardcore": 179,
+            "numAwarded": 193,
+            "numAwardedHardcore": 180,
             "displayOrder": 0,
             "dateEarned": "2026-06-21 02:56:20",
             "dateEarnedHardcore": "2026-06-21 02:56:20"
@@ -270,8 +270,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331439",
-            "numAwarded": 236,
-            "numAwardedHardcore": 217,
+            "numAwarded": 237,
+            "numAwardedHardcore": 218,
             "displayOrder": 0,
             "dateEarned": "2026-05-13 01:05:33",
             "dateEarnedHardcore": "2026-05-13 01:05:33"
@@ -284,8 +284,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331440",
-            "numAwarded": 167,
-            "numAwardedHardcore": 159,
+            "numAwarded": 168,
+            "numAwardedHardcore": 160,
             "displayOrder": 0,
             "dateEarned": "2026-07-13 14:16:50",
             "dateEarnedHardcore": "2026-07-13 14:16:50"
@@ -488,8 +488,8 @@
             "trueRatio": 4,
             "type": null,
             "badgeName": "331455",
-            "numAwarded": 163,
-            "numAwardedHardcore": 154,
+            "numAwarded": 164,
+            "numAwardedHardcore": 155,
             "displayOrder": 0,
             "dateEarned": "2026-12-08 11:16:36",
             "dateEarnedHardcore": "2026-12-08 11:16:36"
@@ -516,8 +516,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331457",
-            "numAwarded": 255,
-            "numAwardedHardcore": 235,
+            "numAwarded": 256,
+            "numAwardedHardcore": 236,
             "displayOrder": 0,
             "dateEarned": "2026-06-17 13:42:08",
             "dateEarnedHardcore": "2026-06-17 13:42:08"
@@ -530,8 +530,8 @@
             "trueRatio": 1,
             "type": null,
             "badgeName": "331458",
-            "numAwarded": 308,
-            "numAwardedHardcore": 281,
+            "numAwarded": 309,
+            "numAwardedHardcore": 282,
             "displayOrder": 0,
             "dateEarned": "2026-05-29 01:10:22",
             "dateEarnedHardcore": "2026-05-29 01:10:22"
@@ -792,8 +792,8 @@
             "trueRatio": 5,
             "type": null,
             "badgeName": "331479",
-            "numAwarded": 129,
-            "numAwardedHardcore": 121,
+            "numAwarded": 130,
+            "numAwardedHardcore": 122,
             "displayOrder": 0
         },
         "298822": {
@@ -1044,8 +1044,8 @@
             "trueRatio": 6,
             "type": null,
             "badgeName": "331500",
-            "numAwarded": 104,
-            "numAwardedHardcore": 98,
+            "numAwarded": 105,
+            "numAwardedHardcore": 99,
             "displayOrder": 0
         },
         "298843": {
@@ -1164,8 +1164,8 @@
             "trueRatio": 3,
             "type": null,
             "badgeName": "331510",
-            "numAwarded": 105,
-            "numAwardedHardcore": 99,
+            "numAwarded": 106,
+            "numAwardedHardcore": 100,
             "displayOrder": 0
         },
         "298853": {
@@ -4704,8 +4704,8 @@
             "trueRatio": 18,
             "type": null,
             "badgeName": "331804",
-            "numAwarded": 51,
-            "numAwardedHardcore": 49,
+            "numAwarded": 52,
+            "numAwardedHardcore": 50,
             "displayOrder": 179
         },
         "299148": {
@@ -4740,8 +4740,8 @@
             "trueRatio": 18,
             "type": null,
             "badgeName": "331807",
-            "numAwarded": 51,
-            "numAwardedHardcore": 49,
+            "numAwarded": 52,
+            "numAwardedHardcore": 50,
             "displayOrder": 182
         },
         "299151": {
@@ -4749,11 +4749,11 @@
             "title": "Groudon",
             "description": "Obtain Groudon",
             "points": 5,
-            "trueRatio": 30,
+            "trueRatio": 31,
             "type": null,
             "badgeName": "331808",
-            "numAwarded": 52,
-            "numAwardedHardcore": 49,
+            "numAwarded": 53,
+            "numAwardedHardcore": 50,
             "displayOrder": 183
         }
     }

@@ -1,14 +1,14 @@
 {
     "metadata": {
-        "extractionTimestamp": "2027-01-02T00:05:46.196Z"
+        "extractionTimestamp": "2027-01-02T13:57:57.806Z"
     },
     "profile": {
         "steamId": "76561198188939413",
         "displayName": "Yozuryu",
         "avatar": "https://avatars.steamstatic.com/e1c2968a12f140b5f156d7bbabc77b17058b3528_full.jpg",
         "profileUrl": "https://steamcommunity.com/id/yozuryu/",
-        "status": 4,
-        "lastOnline": "2027-01-01T16:02:04.000Z",
+        "status": 1,
+        "lastOnline": "2027-01-02T13:40:53.000Z",
         "countryCode": "ID"
     },
     "stats": {
@@ -25,9 +25,20 @@
     },
     "recentlyPlayed": [
         {
+            "appId": 2873080,
+            "name": "The NOexistenceN of you AND me",
+            "playtime2Weeks": 350,
+            "playtimeForever": 350,
+            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2873080/7bd39257891274c4cc309268f665f5bfdb107fe6.jpg",
+            "storeUrl": "https://store.steampowered.com/app/2873080",
+            "lastPlayedTs": "2027-01-02T12:09:19.000Z",
+            "achUnlocked": 31,
+            "achTotal": 31
+        },
+        {
             "appId": 4150720,
             "name": "Drunken Goddess Reflux",
-            "playtime2Weeks": 342,
+            "playtime2Weeks": 288,
             "playtimeForever": 424,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
             "storeUrl": "https://store.steampowered.com/app/4150720",
@@ -39,24 +50,13 @@
         {
             "appId": 351970,
             "name": "Tales of Zestiria",
-            "playtime2Weeks": 138,
+            "playtime2Weeks": 116,
             "playtimeForever": 1874,
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/351970/898f35ca5e8c803df592779a723cc741d32814c9.jpg",
             "storeUrl": "https://store.steampowered.com/app/351970",
             "lastPlayedTs": "2026-12-31T15:59:40.000Z",
             "achUnlocked": 7,
             "achTotal": 56
-        },
-        {
-            "appId": 2873080,
-            "name": "The NOexistenceN of you AND me",
-            "playtime2Weeks": 350,
-            "playtimeForever": 350,
-            "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2873080/7bd39257891274c4cc309268f665f5bfdb107fe6.jpg",
-            "storeUrl": "https://store.steampowered.com/app/2873080",
-            "lastPlayedTs": "2026-12-28T16:41:43.000Z",
-            "achUnlocked": 31,
-            "achTotal": 31
         },
         {
             "appId": 1451810,
@@ -82,13 +82,13 @@
         }
     ],
     "mostRecentGame": {
-        "appId": 4150720,
-        "name": "Drunken Goddess Reflux",
-        "playtime2Weeks": 342,
-        "playtimeForever": 424,
-        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/4150720/304949b6288f749f7902203dd4b67a058766e60e.jpg",
-        "storeUrl": "https://store.steampowered.com/app/4150720",
-        "lastPlayedTs": "2027-01-01T15:05:51.000Z"
+        "appId": 2873080,
+        "name": "The NOexistenceN of you AND me",
+        "playtime2Weeks": 350,
+        "playtimeForever": 350,
+        "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2873080/7bd39257891274c4cc309268f665f5bfdb107fe6.jpg",
+        "storeUrl": "https://store.steampowered.com/app/2873080",
+        "lastPlayedTs": "2027-01-02T12:09:19.000Z"
     },
     "mostRecentUnlock": {
         "appId": 4150720,

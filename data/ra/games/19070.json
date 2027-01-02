@@ -54,7 +54,7 @@
             "trueRatio": 7,
             "type": "missable",
             "badgeName": "511387",
-            "numAwarded": 762,
+            "numAwarded": 763,
             "numAwardedHardcore": 320,
             "displayOrder": 3,
             "dateEarned": "2025-10-25 06:14:08",
@@ -110,7 +110,7 @@
             "trueRatio": 7,
             "type": "progression",
             "badgeName": "511391",
-            "numAwarded": 831,
+            "numAwarded": 832,
             "numAwardedHardcore": 328,
             "displayOrder": 7,
             "dateEarned": "2026-09-27 05:24:08",
@@ -172,8 +172,8 @@
             "trueRatio": 16,
             "type": "missable",
             "badgeName": "511396",
-            "numAwarded": 239,
-            "numAwardedHardcore": 116,
+            "numAwarded": 240,
+            "numAwardedHardcore": 117,
             "displayOrder": 12
         },
         "451825": {
@@ -181,11 +181,11 @@
             "title": "Untouchable by Giant Crab",
             "description": "Defeat Giant Crab without taking damage and obtain a Trophy",
             "points": 5,
-            "trueRatio": 19,
+            "trueRatio": 18,
             "type": "missable",
             "badgeName": "511397",
-            "numAwarded": 184,
-            "numAwardedHardcore": 99,
+            "numAwarded": 185,
+            "numAwardedHardcore": 100,
             "displayOrder": 13
         },
         "451826": {
@@ -196,8 +196,8 @@
             "trueRatio": 10,
             "type": "progression",
             "badgeName": "511398",
-            "numAwarded": 516,
-            "numAwardedHardcore": 205,
+            "numAwarded": 517,
+            "numAwardedHardcore": 206,
             "displayOrder": 14
         },
         "451827": {
@@ -616,7 +616,7 @@
             "trueRatio": 22,
             "type": "progression",
             "badgeName": "511432",
-            "numAwarded": 175,
+            "numAwarded": 176,
             "numAwardedHardcore": 80,
             "displayOrder": 49
         },
@@ -736,7 +736,7 @@
             "trueRatio": 25,
             "type": "progression",
             "badgeName": "511442",
-            "numAwarded": 142,
+            "numAwarded": 143,
             "numAwardedHardcore": 72,
             "displayOrder": 59
         },

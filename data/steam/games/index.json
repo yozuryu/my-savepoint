@@ -40393,7 +40393,7 @@
             "unlocked": 31,
             "gameName": "The NOexistenceN of you AND me",
             "playtimeForever": 350,
-            "lastPlayedTs": "2026-12-28T16:41:43.000Z",
+            "lastPlayedTs": "2027-01-02T12:09:19.000Z",
             "iconUrl": "https://shared.akamai.steamstatic.com/community_assets/images/apps/2873080/7bd39257891274c4cc309268f665f5bfdb107fe6.jpg",
             "lastUnlockedAt": "2026-12-28T16:41:38.000Z",
             "lastUnlockName": "Farewell",
@@ -40568,7 +40568,7 @@
                     "unlockedAt": "2027-01-01T14:22:50.000Z",
                     "iconUrl": "a3be109d591ed360d762c386572fe755e69cd02d.jpg",
                     "iconGrayUrl": "2345d7ef082a5c786b4884383fc0b8e564f95df6.jpg",
-                    "globalPct": 25.4
+                    "globalPct": 25.5
                 },
                 {
                     "apiName": "TROPHY_12",
@@ -40595,7 +40595,7 @@
                     "unlockedAt": "2027-01-01T09:04:00.000Z",
                     "iconUrl": "31d8f6ebbb3de20de8267c10a04f72ceee821216.jpg",
                     "iconGrayUrl": "b9503d4e3d470218f4108d4267b87c5980d1b3a5.jpg",
-                    "globalPct": 27.7
+                    "globalPct": 27.8
                 }
             ]
         }

@@ -4,8 +4,8 @@
     "consoleId": 6,
     "consoleName": "Game Boy Color",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 1404,
-    "numDistinctPlayersHardcore": 1404,
+    "numDistinctPlayersCasual": 1406,
+    "numDistinctPlayersHardcore": 1406,
     "numAchievements": 31,
     "numAwardedToUser": 2,
     "numAwardedToUserHardcore": 2,
@@ -26,8 +26,8 @@
             "trueRatio": 2,
             "type": "progression",
             "badgeName": "662982",
-            "numAwarded": 1019,
-            "numAwardedHardcore": 810,
+            "numAwarded": 1020,
+            "numAwardedHardcore": 811,
             "displayOrder": 0,
             "dateEarned": "2026-05-14 12:52:43",
             "dateEarnedHardcore": "2026-05-14 12:52:43"
@@ -40,8 +40,8 @@
             "trueRatio": 2,
             "type": "progression",
             "badgeName": "662983",
-            "numAwarded": 958,
-            "numAwardedHardcore": 761,
+            "numAwarded": 959,
+            "numAwardedHardcore": 762,
             "displayOrder": 0,
             "dateEarned": "2026-05-14 12:55:50",
             "dateEarnedHardcore": "2026-05-14 12:55:50"
@@ -54,8 +54,8 @@
             "trueRatio": 4,
             "type": "progression",
             "badgeName": "662984",
-            "numAwarded": 787,
-            "numAwardedHardcore": 648,
+            "numAwarded": 790,
+            "numAwardedHardcore": 650,
             "displayOrder": 0
         },
         "584515": {
@@ -66,8 +66,8 @@
             "trueRatio": 4,
             "type": "progression",
             "badgeName": "662985",
-            "numAwarded": 727,
-            "numAwardedHardcore": 601,
+            "numAwarded": 730,
+            "numAwardedHardcore": 602,
             "displayOrder": 0
         },
         "584516": {
@@ -78,8 +78,8 @@
             "trueRatio": 4,
             "type": "progression",
             "badgeName": "662986",
-            "numAwarded": 651,
-            "numAwardedHardcore": 544,
+            "numAwarded": 652,
+            "numAwardedHardcore": 545,
             "displayOrder": 0
         },
         "584517": {
@@ -150,8 +150,8 @@
             "trueRatio": 4,
             "type": "progression",
             "badgeName": "662992",
-            "numAwarded": 1020,
-            "numAwardedHardcore": 947,
+            "numAwarded": 1022,
+            "numAwardedHardcore": 949,
             "displayOrder": 0
         },
         "584523": {
@@ -174,8 +174,8 @@
             "trueRatio": 7,
             "type": "progression",
             "badgeName": "662994",
-            "numAwarded": 434,
-            "numAwardedHardcore": 367,
+            "numAwarded": 435,
+            "numAwardedHardcore": 368,
             "displayOrder": 0
         },
         "584525": {
@@ -246,8 +246,8 @@
             "trueRatio": 10,
             "type": "progression",
             "badgeName": "663000",
-            "numAwarded": 363,
-            "numAwardedHardcore": 313,
+            "numAwarded": 364,
+            "numAwardedHardcore": 314,
             "displayOrder": 0
         },
         "584531": {
@@ -258,8 +258,8 @@
             "trueRatio": 10,
             "type": "progression",
             "badgeName": "663001",
-            "numAwarded": 364,
-            "numAwardedHardcore": 313,
+            "numAwarded": 365,
+            "numAwardedHardcore": 314,
             "displayOrder": 0
         },
         "584532": {
@@ -270,8 +270,8 @@
             "trueRatio": 10,
             "type": "progression",
             "badgeName": "663002",
-            "numAwarded": 353,
-            "numAwardedHardcore": 305,
+            "numAwarded": 354,
+            "numAwardedHardcore": 306,
             "displayOrder": 0
         },
         "584533": {
@@ -330,8 +330,8 @@
             "trueRatio": 11,
             "type": "progression",
             "badgeName": "663007",
-            "numAwarded": 334,
-            "numAwardedHardcore": 289,
+            "numAwarded": 335,
+            "numAwardedHardcore": 290,
             "displayOrder": 0
         },
         "584538": {
@@ -342,8 +342,8 @@
             "trueRatio": 11,
             "type": "progression",
             "badgeName": "663008",
-            "numAwarded": 329,
-            "numAwardedHardcore": 287,
+            "numAwarded": 331,
+            "numAwardedHardcore": 289,
             "displayOrder": 0
         },
         "584539": {

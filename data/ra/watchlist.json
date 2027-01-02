@@ -1,5 +1,5 @@
 {
-    "total": 984,
+    "total": 991,
     "results": [
         {
             "id": 27,
@@ -1820,6 +1820,15 @@
             "achievementsPublished": 94
         },
         {
+            "id": 2998,
+            "title": "Tom Clancy's Splinter Cell",
+            "consoleId": 21,
+            "consoleName": "PlayStation 2",
+            "imageIcon": "/Images/065400.png",
+            "pointsTotal": 251,
+            "achievementsPublished": 26
+        },
+        {
             "id": 3008,
             "title": "Shin Megami Tensei: Persona 3",
             "consoleId": 21,
@@ -1836,6 +1845,15 @@
             "imageIcon": "/Images/114749.png",
             "pointsTotal": 1066,
             "achievementsPublished": 130
+        },
+        {
+            "id": 3031,
+            "title": "Tom Clancy's Splinter Cell: Chaos Theory",
+            "consoleId": 21,
+            "consoleName": "PlayStation 2",
+            "imageIcon": "/Images/108539.png",
+            "pointsTotal": 0,
+            "achievementsPublished": 0
         },
         {
             "id": 3033,
@@ -1881,6 +1899,15 @@
             "imageIcon": "/Images/124102.png",
             "pointsTotal": 1220,
             "achievementsPublished": 178
+        },
+        {
+            "id": 3056,
+            "title": "Tom Clancy's Splinter Cell: Pandora Tomorrow",
+            "consoleId": 21,
+            "consoleName": "PlayStation 2",
+            "imageIcon": "/Images/109264.png",
+            "pointsTotal": 0,
+            "achievementsPublished": 0
         },
         {
             "id": 3070,
@@ -2160,6 +2187,15 @@
             "imageIcon": "/Images/101838.png",
             "pointsTotal": 1172,
             "achievementsPublished": 201
+        },
+        {
+            "id": 3318,
+            "title": "Tom Clancy's Splinter Cell: Double Agent",
+            "consoleId": 21,
+            "consoleName": "PlayStation 2",
+            "imageIcon": "/Images/114512.png",
+            "pointsTotal": 0,
+            "achievementsPublished": 0
         },
         {
             "id": 3336,
@@ -7499,6 +7535,15 @@
             "achievementsPublished": 43
         },
         {
+            "id": 20721,
+            "title": "Harry Potter and the Chamber of Secrets",
+            "consoleId": 21,
+            "consoleName": "PlayStation 2",
+            "imageIcon": "/Images/076242.png",
+            "pointsTotal": 863,
+            "achievementsPublished": 153
+        },
+        {
             "id": 20852,
             "title": "Crash Tag Team Racing",
             "consoleId": 21,
@@ -7605,6 +7650,15 @@
             "imageIcon": "/Images/073283.png",
             "pointsTotal": 159,
             "achievementsPublished": 26
+        },
+        {
+            "id": 21736,
+            "title": "Harry Potter and the Sorcerer's Stone",
+            "consoleId": 21,
+            "consoleName": "PlayStation 2",
+            "imageIcon": "/Images/082051.png",
+            "pointsTotal": 525,
+            "achievementsPublished": 60
         },
         {
             "id": 21740,
@@ -7918,6 +7972,15 @@
             "consoleId": 21,
             "consoleName": "PlayStation 2",
             "imageIcon": "/Images/000001.png",
+            "pointsTotal": 0,
+            "achievementsPublished": 0
+        },
+        {
+            "id": 25059,
+            "title": "Tom Clancy's Splinter Cell: Essentials",
+            "consoleId": 41,
+            "consoleName": "PlayStation Portable",
+            "imageIcon": "/Images/105589.png",
             "pointsTotal": 0,
             "achievementsPublished": 0
         },
