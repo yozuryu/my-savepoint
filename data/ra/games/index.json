@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2027-01-02T00:01:37.530Z"
+        "extractionTimestamp": "2027-01-02T02:16:06.632Z"
     },
     "games": {
         "449": {
@@ -538,8 +538,8 @@
             "consoleId": 3,
             "consoleName": "SNES/Super Famicom",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 2028,
-            "numDistinctPlayersHardcore": 2028,
+            "numDistinctPlayersCasual": 2029,
+            "numDistinctPlayersHardcore": 2029,
             "numAchievements": 65,
             "numAwardedToUser": 0,
             "numAwardedToUserHardcore": 0,
