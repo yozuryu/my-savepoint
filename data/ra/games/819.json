@@ -4,8 +4,8 @@
     "consoleId": 3,
     "consoleName": "SNES/Super Famicom",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 2030,
-    "numDistinctPlayersHardcore": 2030,
+    "numDistinctPlayersCasual": 2029,
+    "numDistinctPlayersHardcore": 2029,
     "numAchievements": 65,
     "numAwardedToUser": 0,
     "numAwardedToUserHardcore": 0,
@@ -26,8 +26,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635182",
-            "numAwarded": 1900,
-            "numAwardedHardcore": 1351,
+            "numAwarded": 1899,
+            "numAwardedHardcore": 1350,
             "displayOrder": 1
         },
         "17850": {
@@ -38,8 +38,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635183",
-            "numAwarded": 1457,
-            "numAwardedHardcore": 1095,
+            "numAwarded": 1456,
+            "numAwardedHardcore": 1094,
             "displayOrder": 2
         },
         "17851": {
@@ -50,8 +50,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635184",
-            "numAwarded": 1454,
-            "numAwardedHardcore": 1095,
+            "numAwarded": 1453,
+            "numAwardedHardcore": 1094,
             "displayOrder": 3
         },
         "17891": {
@@ -62,8 +62,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635185",
-            "numAwarded": 1362,
-            "numAwardedHardcore": 1034,
+            "numAwarded": 1361,
+            "numAwardedHardcore": 1033,
             "displayOrder": 4
         },
         "17892": {
@@ -74,8 +74,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635186",
-            "numAwarded": 1302,
-            "numAwardedHardcore": 986,
+            "numAwarded": 1301,
+            "numAwardedHardcore": 985,
             "displayOrder": 5
         },
         "17893": {
@@ -86,8 +86,8 @@
             "trueRatio": 5,
             "type": "progression",
             "badgeName": "635187",
-            "numAwarded": 1289,
-            "numAwardedHardcore": 982,
+            "numAwarded": 1288,
+            "numAwardedHardcore": 981,
             "displayOrder": 6
         },
         "17894": {
@@ -383,7 +383,7 @@
             "title": "The Road of Neutral Intentions",
             "description": "Find a way into the Cathedral while both Haniel and Echidna are dead on the Neutral route",
             "points": 10,
-            "trueRatio": 41,
+            "trueRatio": 40,
             "type": null,
             "badgeName": "635212",
             "numAwarded": 208,
@@ -455,7 +455,7 @@
             "title": "The Flame of God",
             "description": "Defeat Uriel in the Cathedral on the Chaos or Neutral route",
             "points": 10,
-            "trueRatio": 41,
+            "trueRatio": 40,
             "type": null,
             "badgeName": "635219",
             "numAwarded": 210,

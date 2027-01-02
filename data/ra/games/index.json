@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "extractionTimestamp": "2027-01-02T16:15:59.838Z"
+        "extractionTimestamp": "2027-01-02T16:46:03.031Z"
     },
     "games": {
         "449": {
@@ -538,8 +538,8 @@
             "consoleId": 3,
             "consoleName": "SNES/Super Famicom",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 2030,
-            "numDistinctPlayersHardcore": 2030,
+            "numDistinctPlayersCasual": 2029,
+            "numDistinctPlayersHardcore": 2029,
             "numAchievements": 65,
             "numAwardedToUser": 0,
             "numAwardedToUserHardcore": 0,
@@ -2868,8 +2868,8 @@
             "consoleId": 21,
             "consoleName": "PlayStation 2",
             "parentGameId": null,
-            "numDistinctPlayersCasual": 1603,
-            "numDistinctPlayersHardcore": 1603,
+            "numDistinctPlayersCasual": 1604,
+            "numDistinctPlayersHardcore": 1604,
             "numAchievements": 217,
             "numAwardedToUser": 7,
             "numAwardedToUserHardcore": 7,

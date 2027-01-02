@@ -586,8 +586,8 @@
             "trueRatio": 7,
             "type": null,
             "badgeName": "331462",
-            "numAwarded": 158,
-            "numAwardedHardcore": 150,
+            "numAwarded": 159,
+            "numAwardedHardcore": 151,
             "displayOrder": 0
         },
         "298805": {
@@ -2337,11 +2337,11 @@
             "title": "Remoraid",
             "description": "Obtain Remoraid",
             "points": 1,
-            "trueRatio": 4,
+            "trueRatio": 5,
             "type": null,
             "badgeName": "331608",
-            "numAwarded": 64,
-            "numAwardedHardcore": 62,
+            "numAwarded": 65,
+            "numAwardedHardcore": 63,
             "displayOrder": 0
         },
         "298951": {
@@ -2361,11 +2361,11 @@
             "title": "Tangela",
             "description": "Obtain Tangela",
             "points": 1,
-            "trueRatio": 4,
+            "trueRatio": 5,
             "type": null,
             "badgeName": "331610",
-            "numAwarded": 64,
-            "numAwardedHardcore": 62,
+            "numAwarded": 65,
+            "numAwardedHardcore": 63,
             "displayOrder": 0
         },
         "298953": {
@@ -2385,11 +2385,11 @@
             "title": "Delibird",
             "description": "Obtain Delibird",
             "points": 1,
-            "trueRatio": 4,
+            "trueRatio": 5,
             "type": null,
             "badgeName": "331612",
-            "numAwarded": 66,
-            "numAwardedHardcore": 64,
+            "numAwarded": 67,
+            "numAwardedHardcore": 65,
             "displayOrder": 0
         },
         "298955": {
@@ -2397,11 +2397,11 @@
             "title": "Swinub",
             "description": "Obtain Swinub",
             "points": 1,
-            "trueRatio": 4,
+            "trueRatio": 5,
             "type": null,
             "badgeName": "331613",
-            "numAwarded": 67,
-            "numAwardedHardcore": 64,
+            "numAwarded": 68,
+            "numAwardedHardcore": 65,
             "displayOrder": 0
         },
         "298956": {
