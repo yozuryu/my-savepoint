@@ -4,8 +4,8 @@
     "consoleId": 6,
     "consoleName": "Game Boy Color",
     "parentGameId": null,
-    "numDistinctPlayersCasual": 1400,
-    "numDistinctPlayersHardcore": 1400,
+    "numDistinctPlayersCasual": 1401,
+    "numDistinctPlayersHardcore": 1401,
     "numAchievements": 31,
     "numAwardedToUser": 2,
     "numAwardedToUserHardcore": 2,
@@ -150,8 +150,8 @@
             "trueRatio": 4,
             "type": "progression",
             "badgeName": "662992",
-            "numAwarded": 1017,
-            "numAwardedHardcore": 944,
+            "numAwarded": 1019,
+            "numAwardedHardcore": 946,
             "displayOrder": 0
         },
         "584523": {
